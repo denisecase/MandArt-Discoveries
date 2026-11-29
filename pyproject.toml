@@ -1,0 +1,128 @@
+# ============================================================
+# pyproject.toml
+# ============================================================
+# Updated 2026-11-19 to follow Python packaging best practices.
+# See: https://packaging.python.org/en/latest/guides/writing-pyproject-toml/
+# Validate:
+# uvx --with packaging validate-pyproject pyproject.toml
+
+# ============================================================
+# === BUILD SYSTEM ===
+# ============================================================
+# REQ: A build system MUST be declared for package discovery and publishing.
+# REQ: All importable code MUST live under src/.
+# WHY src/ layout: Prevents accidental imports from the repo root and ensures
+# consistent behavior across IDEs, tests, CI, and PyPI.
+
+[build-system]
+requires = ["hatch-vcs", "hatchling"]
+build-backend = "hatchling.build"
+
+# ============================================================
+# === PROJECT ===
+# ============================================================
+# Standard [project] field order:
+# 1. Identity:     name, version (or dynamic), description, readme
+# 2. Attribution:  requires-python, license-files, authors
+# 3. Discovery:    keywords, classifiers
+# 4. Runtime:      dependencies, optional-dependencies
+# 5. Links:        urls.*
+# 6. Entry points: scripts.*
+
+[project]
+
+# === 1. PROJECT IDENTITY ===
+
+name = "mandart-catalog"
+version = "1.0.0"
+description = "Read-only, provenance-preserving MandArt discovery catalog generator"
+
+# === 2. PROJECT ATTRIBUTION ===
+
+requires-python = ">=3.15"
+authors = [{ name = "Denise Case" }]
+
+# === 3. PROJECT DISCOVERY ===
+
+keywords = [
+    "mandelbrot",
+    "fractal",
+    "fractal-art",
+    "mathematical-art",
+    "computational-art",
+    "generative-art",
+    "mathematical-discovery",
+    "mathematical-mapping",
+    "computational-mathematics",
+    "complex-dynamics",
+    "creative-computing",
+    "digital-preservation",
+    "data-provenance",
+    "reproducibility",
+    "open-data",
+    "open-source",
+    "mathematical-visualization",
+]
+
+# === 4. DEPENDENCIES ===
+
+dependencies = ["jsonschema"]
+
+# === 5. PROJECT URLS ===
+
+urls.Changelog = "https://github.com/denisecase/MandArt-Discoveries/blob/main/CHANGELOG.md"
+urls.Documentation = "https://denisecase.github.io/MandArt-Discoveries/"
+urls.Homepage = "https://github.com/denisecase/MandArt-Discoveries"
+urls.Issues = "https://github.com/denisecase/MandArt-Discoveries/issues"
+urls.Repository = "https://github.com/denisecase/MandArt-Discoveries"
+
+
+# === 6. PROJECT SCRIPTS ===
+
+scripts.mandart-catalog = "mandart_catalog.cli:main"
+
+
+# ============================================================
+# === DEPENDENCY GROUPS ===
+# ============================================================
+
+[dependency-groups]
+# WHY: Development dependencies support maintaining and validating the project
+# but are not runtime dependencies or optional features of the published package.
+dev = [
+  # REQ.DEV.DEPS: External packages used for linting, testing, type checking, etc.
+  "pytest",      # WHY: Test framework for unit and integration tests.
+  "pytest-cov",  # WHY: Test coverage reporting for quality metrics and CI gating.
+  "ruff",        # WHY: Fast linting and formatting for Python code.
+  "ty",          # WHY: Type checking for static analysis and type safety.
+]
+docs = [
+  # REQ.DOCS.DEPS: External packages used to generate project documentation.
+  "mkdocstrings[python]",  # WHY: Auto-generate API docs from docstrings.
+  "zensical",
+]
+
+# ============================================================
+# === TOOLS ===
+# ============================================================
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mandart_catalog"]
+
+# [tool.ruff]
+# target-version = "py315"
+# line-length = 100
+
+# [tool.ruff.lint]
+# select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ty.environment]
+python-version = "3.15"
+
+# === TOOL: UV ===
+
+[tool.uv]
+# WHY: Install all dependency groups defined by this repository by default.
+# This keeps the canonical setup command identical across project types while
+# allowing each repository to declare only the tooling it actually needs.
+default-groups = "all"

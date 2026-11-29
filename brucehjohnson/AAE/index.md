@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAE region. 
+These are taken from the AAE region.
 
 ![AAE](AAE.png)
 
@@ -40,4 +40,3 @@ These are taken from the AAE region.
 
 <a href="AAE5.mandart" download="AAE5.mandart">Click here to download</a><br>
 !["AAE5"](AAE5.png)
-

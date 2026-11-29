@@ -13,8 +13,8 @@
 
 This script will:
 
-1. Compare files in the FRAME_PIX_DIR, TBS_DIR, TEMP_DIR, TBP_DIR, TBP2_DIR, 
-and X_DIR directories against files in the SOURCE_DIR 
+1. Compare files in the FRAME_PIX_DIR, TBS_DIR, TEMP_DIR, TBP_DIR, TBP2_DIR,
+and X_DIR directories against files in the SOURCE_DIR
 (which is the to-be-sorted folder in this case).
 
 
@@ -24,9 +24,9 @@ and X_DIR directories against files in the SOURCE_DIR
 3. Move duplicate files (those already found in SOURCE_DIR) to the CAN_DELETE_DIR.
 
 
-4. The script uses a combination of find, md5sum, and awk to 
-identify duplicates based on file content rather than file names, 
-ensuring that even if two files have different names but identical content, 
+4. The script uses a combination of find, md5sum, and awk to
+identify duplicates based on file content rather than file names,
+ensuring that even if two files have different names but identical content,
 one will be considered a duplicate of the other.
 
 comment

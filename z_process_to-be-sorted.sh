@@ -5,9 +5,9 @@
 #!/bin/zsh
 
 # Source the lookup scripts
-source ./z_map_xy_to_folder.sh 
-source ./z_getxy_from_mandart.sh 
-source ./z_getxy_from_png.sh 
+source ./z_map_xy_to_folder.sh
+source ./z_getxy_from_mandart.sh
+source ./z_getxy_from_png.sh
 
 LOG_FILE="zlog_process_to-be-sorted.log"
 log_message() {
@@ -98,7 +98,7 @@ main() {
             log_message "Error: yCenter is empty"
             exit
         fi
-        
+
         # Debug output to check xCenter and yCenter values
         log_message "xCenter from .mandart: $xCenter"
         log_message "yCenter from .mandart: $yCenter"
@@ -115,8 +115,8 @@ main() {
             log_message "Found matching .png file: $png_fname"
             safely_move_file "$png_fname" "$BHJ_DIR/$folder"
         fi
-        
-    done 
+
+    done
 
     # After processing the mandart files and any associated .png files
     # Then process any .png files left in the SOURCE_DIR
@@ -126,7 +126,7 @@ main() {
         log_message "------"
         log_message "Processing file: $file"
         process_png_file "$file"
-    done 
+    done
 
     log_message "Completed main() function"
 }

@@ -13,14 +13,14 @@ getx_from_mandart() {
     local mandart_file="$1"
     local xCenter=$(jq -r '.xCenter' "$mandart_file")
     echo "$xCenter"
-} 
+}
 
 # Export this function
 gety_from_mandart() {
     local mandart_file="$1"
     local yCenter=$(jq -r '.yCenter' "$mandart_file")
     echo "$yCenter"
-} 
+}
 
 main() {
     log_message "Starting main() function"

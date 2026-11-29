@@ -63,4 +63,3 @@ Discoveries folder:
 !["Swirl1Frame"](Swirl1Frame.png)
 
 !["Swirl2Frame"](Swirl2Frame.png)
-

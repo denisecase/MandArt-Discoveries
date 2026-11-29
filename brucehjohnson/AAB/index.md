@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAB region. 
+These are taken from the AAB region.
 
 ![AAB](AAB.png)
 
@@ -30,4 +30,3 @@ These are taken from the AAB region.
 
 <a href="AAB3.mandart" download="AAB3.mandart">Click here to download</a><br>
 !["AAB3"](AAB3.png)
-

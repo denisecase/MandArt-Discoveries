@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAL region. 
+These are taken from the AAL region.
 
 ![AAL](AAL.png)
 

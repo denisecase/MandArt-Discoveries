@@ -1,0 +1,5747 @@
+{
+  "counts": {
+    "definitions": 385,
+    "images": 456,
+    "images_without_definition": 169,
+    "jpeg_named_png": 203,
+    "legacy_entries": 385,
+    "mapped_definitions": 142,
+    "mapped_regions": 15,
+    "missing_images": 98,
+    "pairs": 287,
+    "unique_definition_contents": 130,
+    "unique_image_contents": 145
+  },
+  "diagnostics": [
+    {
+      "code": "excluded-region-folder",
+      "detail": "Preserved; excluded from standard region classification",
+      "paths": [
+        "brucehjohnson/MAPPED/DbError2_90268339044/Frame19.png"
+      ]
+    },
+    {
+      "code": "excluded-region-folder",
+      "detail": "Preserved; excluded from standard region classification",
+      "paths": [
+        "brucehjohnson/MAPPED/DbError2_90268339044/Frame19_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA10.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA12.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA13.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA6.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA7.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA8.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA/AAA9.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA7.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAA8.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB/AAB1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB/AAB2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB/AAB3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB2_DUP_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAB3_DUP_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAC/AAC1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAC/AAC2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAE/AAE1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAE/AAE2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAE/AAE3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAE/AAE4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAE/AAE5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAF/AAF1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAF/AAF2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAF/AAF3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAF/AAF4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAG/AAG1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAG/AAG2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Bhj1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Bhj1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Diamond1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Diamond2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Diamond3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Dragon1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Dragon2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Dragons/Dragon1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Dragons/Dragon2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Dragons/Dragons3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Dragons3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Bhj1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MamdArt 6.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.png.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 7.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 8.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Image.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MamdArt 6.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 2.png.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 7.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 8.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Rectangle1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Rectangle2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Examplesstashed/dmc.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Image.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Lefts/Left1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Db01/AAC1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Db01/AAC1_bak.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Db01/AAC2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMamdArt06.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt01.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt02.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt03.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt04.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt05.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt07.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt08.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MamdArt06.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt01.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt02.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt02_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt03.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt04.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt05.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt07.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt08.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Seahorse.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Hb10/AAG1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Hb10/AAG2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Round1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/AAB1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/AAB2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/AAB3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Top1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA04.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA06.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA10.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA12.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA13.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA4copy.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA9.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAE1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAE2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAE3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAE4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAE5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAF1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAF2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAF3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAF4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Image.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MamdArt 6.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt 1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt 2.png.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt 3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt 4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt 5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt 7.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt 8.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt6.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt7.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/MandArt8.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangle1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangle1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangle2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangle2_DUP_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangle3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangle4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangle5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangle1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangle2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangle3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangle4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangle5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Rounds/Round1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Seahorse.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Seahorses/Seahorse.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Spiral.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Spiral1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Spirals/Spiral.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Spirals/Spiral1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Swirl1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Swirl2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Swirls/Swirl1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Swirls/Swirl2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Top1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Top1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/Tops/Top1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA04.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA06.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA10.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA12.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA13.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA4copy.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA6copy.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAA9.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAB1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAB2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAB3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAC1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAC2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAE1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAE2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAE3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAE4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAE5.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAF1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAF2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAF3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAF4.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAG1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/AAG2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/ExamplesMailMandArt02.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/Image.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/Left01.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/MandArt02.png.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/Rectangle1copy.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/Rectangle2copy.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/Round1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/Seahorse.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/Top1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/_/dmc.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/dmc.png"
+      ]
+    },
+    {
+      "code": "filename-content-collision",
+      "detail": "Rectangle1.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Rectangle1.png",
+        "brucehjohnson/Rectangle1.png",
+        "brucehjohnson/Rectangles/Rectangle1.png"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame56.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame57.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame58.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame59.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame60.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/G_10/AAB1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/G_10/AAB2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/G_10/AAB3.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/G_10/Top1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/P_01/AAJ1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/P_01/AAJ2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/P_01/AAJ3.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/P_01/Diamond1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/P_01/Diamond2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/P_01/Diamond3.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/Q_05/Rectangle4.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/Q_05/Rectangle5.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/AAL1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/AAL2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/AAL3.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/AAL4.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/AAL5.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/Dragon1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/Spiral.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/p_00/Spiral1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/q_00/AAK1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/q_00/AAK2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/q_01/Dragon2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/q_01/Rectangle1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/q_01/Rectangle2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/q_01/Rectangle3.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/q_03/Dragons3.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/x_02/Swirl1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/x_02/Swirl2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_00/Bhj1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/AAA7.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/AAA8.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/MamdArt 6.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/MandArt 1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/MandArt 3.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/MandArt 4.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/MandArt 5.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/MandArt 7.mandart"
+      ]
+    },
+    {
+      "code": "image-association-ambiguous",
+      "detail": "same stem elsewhere is insufficient evidence",
+      "paths": [
+        "working/to-be-resorted/y_01/MandArt 8.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/DMC1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Examplesstashed/DMC1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Examplesstashed/FourSinkholes4.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MA.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 2.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Lefts/Left.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MA.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame69.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame3316.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame3317.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame3318.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame3416.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame3417.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame3418.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame56_1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame57_1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame58_1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame59_1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame601.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame60_1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Round.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/AAB1 copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/AAB2 copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/AAB3 copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Top copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Top.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Top1 copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame2315.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame2316.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame2317.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame2318.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame611.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame4517.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame4518.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame70.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/MandArt2..mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangle5copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Rounds/Round.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Sea horse.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/Tops/Top.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/_/Round.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "brucehjohnson/_/Top.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "denisecase/DMC1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/G_10/Top.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/P_01/Diamond.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/Q_05/Rectangle5copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/q_01/Rectangle1 copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/q_01/Rectangle2 copy.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/y_00/DMC1.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/y_00/MA.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/y_01/FourSinkholes4.mandart"
+      ]
+    },
+    {
+      "code": "image-association-missing",
+      "detail": "no exact-stem image",
+      "paths": [
+        "working/to-be-resorted/y_01/MandArt 2.mandart"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "MandArtMap.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "_resources/download_icon.PNG"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/10Swirl0Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/10Swirl1Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/10Swirl2Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 10.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 11.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 12.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 13.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 14.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 15.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 16.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 17.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 18.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 19.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 20.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 21.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 22.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 3.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 4.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 5.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 6.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 7.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 8.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Frame 9.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Swirl1Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/2024-02/Swirl2Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAA/AAA.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAA/AAA4.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAA/AAA6.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAA7.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAA8.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAB/AAB.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAB1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAB1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAB2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAB2_DUP_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAB3.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAB3_DUP_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAC/AAC.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAE/AAE.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAF/AAF.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAG/AAG.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAJ1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAJ2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAJ3.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAK/AAK.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAK1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAK2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAL/AAL.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAL1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAL2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAL3.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAL4.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/AAL5.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Bhj1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Diamond1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Diamond2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Diamond3.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamonds.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Dragon1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Dragon2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Dragons/Dragons.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Dragons3.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.png.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Examplesscreenshots/Screenshot 2023-03-14 at 11.02.39 AM.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Image.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MandArt 2.png.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Examplesstashed/dmc.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Frame16.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Image.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Lefts/Lefts.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Db01/AAC.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Db01/AAC1_bak.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/DbError2_90268339044/Frame19.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/DbError2_90268339044/Frame19_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/MandArt02_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Seahorses.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Hb10/AAG.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Rounds.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/AAB.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Tops.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA04.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA06.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA4copy.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAAcopy.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAE.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAF.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/10Swirl0Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/10Swirl1Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/10Swirl2Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/AAJ.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/AAK.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/AAL.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame56.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame57.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame58.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame59.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame60.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Image.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M11.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M14.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M15.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M8.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M9.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MandArt 1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MandArt1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/MandArt2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Rectangle1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Rectangle2_DUP_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangles.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Rounds/Rounds.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Seahorse.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Seahorses/Seahorses.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Spiral.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Spiral1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Spirals/Spirals.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Swirl1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Swirl2.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Swirls/Swirls.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Top1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Top1_DUP_1.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/Tops/Tops.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/10Swirl0Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/10Swirl1Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/10Swirl2Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAA.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAA04.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAA06.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAA4copy.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAA6copy.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAAcopy.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAB.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAC.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAE.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAF.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAG.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAJ.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAK.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/AAL.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Diamonds.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Dragons.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/ExamplesMailMandArt02.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Image.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Left01.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Lefts.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/M11.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/M14.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/M15.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/M8.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/M9.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/MandArt02.png.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Rectangle1copy.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Rectangle2copy.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Rectangles.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Rounds.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Screenshot2023-03-14at11.02.39AM.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Seahorses.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Spirals.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Swirl1Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Swirl2Frame.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Swirls.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/Tops.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/_/dmc.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "brucehjohnson/dmc.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "10Swirl0Frame.png",
+      "paths": [
+        "brucehjohnson/2024-02/10Swirl0Frame.png",
+        "brucehjohnson/MAPPED_NOT/10Swirl0Frame.png",
+        "brucehjohnson/_/10Swirl0Frame.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "10Swirl1Frame.png",
+      "paths": [
+        "brucehjohnson/2024-02/10Swirl1Frame.png",
+        "brucehjohnson/MAPPED_NOT/10Swirl1Frame.png",
+        "brucehjohnson/_/10Swirl1Frame.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "10Swirl2Frame.png",
+      "paths": [
+        "brucehjohnson/2024-02/10Swirl2Frame.png",
+        "brucehjohnson/MAPPED_NOT/10Swirl2Frame.png",
+        "brucehjohnson/_/10Swirl2Frame.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Swirl1Frame.png",
+      "paths": [
+        "brucehjohnson/2024-02/Swirl1Frame.png",
+        "brucehjohnson/_/Swirl1Frame.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Swirl2Frame.png",
+      "paths": [
+        "brucehjohnson/2024-02/Swirl2Frame.png",
+        "brucehjohnson/_/Swirl2Frame.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA.png",
+        "brucehjohnson/MAPPED/Id11/AAA.png",
+        "brucehjohnson/_/AAA.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA1.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA1.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA1.mandart",
+        "brucehjohnson/_/AAA1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA1.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA1.png",
+        "brucehjohnson/MAPPED/Id11/AAA1.png",
+        "brucehjohnson/_/AAA1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA10.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA10.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA10.mandart",
+        "brucehjohnson/_/AAA10.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA10.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA10.png",
+        "brucehjohnson/MAPPED/Id11/AAA10.png",
+        "brucehjohnson/_/AAA10.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA12.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA12.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA12.mandart",
+        "brucehjohnson/_/AAA12.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA12.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA12.png",
+        "brucehjohnson/MAPPED/Id11/AAA12.png",
+        "brucehjohnson/_/AAA12.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA13.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA13.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA13.mandart",
+        "brucehjohnson/_/AAA13.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA13.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA13.png",
+        "brucehjohnson/MAPPED/Id11/AAA13.png",
+        "brucehjohnson/_/AAA13.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA2.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA2.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA2.mandart",
+        "brucehjohnson/_/AAA2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA2.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA2.png",
+        "brucehjohnson/MAPPED/Id11/AAA2.png",
+        "brucehjohnson/_/AAA2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA3.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA3.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA3.mandart",
+        "brucehjohnson/_/AAA3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA3.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA3.png",
+        "brucehjohnson/MAPPED/Id11/AAA3.png",
+        "brucehjohnson/_/AAA3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA5.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA5.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA5.mandart",
+        "brucehjohnson/_/AAA5.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA5.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA5.png",
+        "brucehjohnson/MAPPED/Id11/AAA5.png",
+        "brucehjohnson/_/AAA5.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA7.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA7.mandart",
+        "working/to-be-resorted/y_01/AAA7.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA7.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA7.png",
+        "brucehjohnson/AAA7.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA8.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA8.mandart",
+        "working/to-be-resorted/y_01/AAA8.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA8.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA8.png",
+        "brucehjohnson/AAA8.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA9.mandart",
+      "paths": [
+        "brucehjohnson/AAA/AAA9.mandart",
+        "brucehjohnson/MAPPED/Id11/AAA9.mandart",
+        "brucehjohnson/_/AAA9.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA9.png",
+      "paths": [
+        "brucehjohnson/AAA/AAA9.png",
+        "brucehjohnson/MAPPED/Id11/AAA9.png",
+        "brucehjohnson/_/AAA9.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAB.png",
+      "paths": [
+        "brucehjohnson/AAB/AAB.png",
+        "brucehjohnson/MAPPED/Ia11/AAB.png",
+        "brucehjohnson/_/AAB.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAB1.mandart",
+      "paths": [
+        "brucehjohnson/AAB/AAB1.mandart",
+        "brucehjohnson/MAPPED/Ia11/AAB1.mandart",
+        "brucehjohnson/_/AAB1.mandart",
+        "working/to-be-resorted/G_10/AAB1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAB1.png",
+      "paths": [
+        "brucehjohnson/AAB/AAB1.png",
+        "brucehjohnson/AAB1.png",
+        "brucehjohnson/MAPPED/Ia11/AAB1.png",
+        "brucehjohnson/_/AAB1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAB2.mandart",
+      "paths": [
+        "brucehjohnson/AAB/AAB2.mandart",
+        "brucehjohnson/MAPPED/Ia11/AAB2.mandart",
+        "brucehjohnson/_/AAB2.mandart",
+        "working/to-be-resorted/G_10/AAB2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAB2.png",
+      "paths": [
+        "brucehjohnson/AAB/AAB2.png",
+        "brucehjohnson/AAB2.png",
+        "brucehjohnson/MAPPED/Ia11/AAB2.png",
+        "brucehjohnson/_/AAB2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAB3.mandart",
+      "paths": [
+        "brucehjohnson/AAB/AAB3.mandart",
+        "brucehjohnson/MAPPED/Ia11/AAB3.mandart",
+        "brucehjohnson/_/AAB3.mandart",
+        "working/to-be-resorted/G_10/AAB3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAB3.png",
+      "paths": [
+        "brucehjohnson/AAB/AAB3.png",
+        "brucehjohnson/AAB3.png",
+        "brucehjohnson/MAPPED/Ia11/AAB3.png",
+        "brucehjohnson/_/AAB3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAC.png",
+      "paths": [
+        "brucehjohnson/AAC/AAC.png",
+        "brucehjohnson/MAPPED/Db01/AAC.png",
+        "brucehjohnson/_/AAC.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAC1.mandart",
+      "paths": [
+        "brucehjohnson/AAC/AAC1.mandart",
+        "brucehjohnson/MAPPED/Db01/AAC1.mandart",
+        "brucehjohnson/_/AAC1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAC1.png",
+      "paths": [
+        "brucehjohnson/AAC/AAC1.png",
+        "brucehjohnson/MAPPED/Db01/AAC1.png",
+        "brucehjohnson/_/AAC1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAC2.mandart",
+      "paths": [
+        "brucehjohnson/AAC/AAC2.mandart",
+        "brucehjohnson/MAPPED/Db01/AAC2.mandart",
+        "brucehjohnson/_/AAC2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAC2.png",
+      "paths": [
+        "brucehjohnson/AAC/AAC2.png",
+        "brucehjohnson/MAPPED/Db01/AAC2.png",
+        "brucehjohnson/_/AAC2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE.png",
+      "paths": [
+        "brucehjohnson/AAE/AAE.png",
+        "brucehjohnson/MAPPED/Id11/AAE.png",
+        "brucehjohnson/_/AAE.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE1.mandart",
+      "paths": [
+        "brucehjohnson/AAE/AAE1.mandart",
+        "brucehjohnson/MAPPED/Id11/AAE1.mandart",
+        "brucehjohnson/_/AAE1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE1.png",
+      "paths": [
+        "brucehjohnson/AAE/AAE1.png",
+        "brucehjohnson/MAPPED/Id11/AAE1.png",
+        "brucehjohnson/_/AAE1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE2.mandart",
+      "paths": [
+        "brucehjohnson/AAE/AAE2.mandart",
+        "brucehjohnson/MAPPED/Id11/AAE2.mandart",
+        "brucehjohnson/_/AAE2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE2.png",
+      "paths": [
+        "brucehjohnson/AAE/AAE2.png",
+        "brucehjohnson/MAPPED/Id11/AAE2.png",
+        "brucehjohnson/_/AAE2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE3.mandart",
+      "paths": [
+        "brucehjohnson/AAE/AAE3.mandart",
+        "brucehjohnson/MAPPED/Id11/AAE3.mandart",
+        "brucehjohnson/_/AAE3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE3.png",
+      "paths": [
+        "brucehjohnson/AAE/AAE3.png",
+        "brucehjohnson/MAPPED/Id11/AAE3.png",
+        "brucehjohnson/_/AAE3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE4.mandart",
+      "paths": [
+        "brucehjohnson/AAE/AAE4.mandart",
+        "brucehjohnson/MAPPED/Id11/AAE4.mandart",
+        "brucehjohnson/_/AAE4.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE4.png",
+      "paths": [
+        "brucehjohnson/AAE/AAE4.png",
+        "brucehjohnson/MAPPED/Id11/AAE4.png",
+        "brucehjohnson/_/AAE4.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE5.mandart",
+      "paths": [
+        "brucehjohnson/AAE/AAE5.mandart",
+        "brucehjohnson/MAPPED/Id11/AAE5.mandart",
+        "brucehjohnson/_/AAE5.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAE5.png",
+      "paths": [
+        "brucehjohnson/AAE/AAE5.png",
+        "brucehjohnson/MAPPED/Id11/AAE5.png",
+        "brucehjohnson/_/AAE5.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF.png",
+      "paths": [
+        "brucehjohnson/AAF/AAF.png",
+        "brucehjohnson/MAPPED/Id11/AAF.png",
+        "brucehjohnson/_/AAF.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF1.mandart",
+      "paths": [
+        "brucehjohnson/AAF/AAF1.mandart",
+        "brucehjohnson/MAPPED/Id11/AAF1.mandart",
+        "brucehjohnson/_/AAF1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF1.png",
+      "paths": [
+        "brucehjohnson/AAF/AAF1.png",
+        "brucehjohnson/MAPPED/Id11/AAF1.png",
+        "brucehjohnson/_/AAF1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF2.mandart",
+      "paths": [
+        "brucehjohnson/AAF/AAF2.mandart",
+        "brucehjohnson/MAPPED/Id11/AAF2.mandart",
+        "brucehjohnson/_/AAF2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF2.png",
+      "paths": [
+        "brucehjohnson/AAF/AAF2.png",
+        "brucehjohnson/MAPPED/Id11/AAF2.png",
+        "brucehjohnson/_/AAF2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF3.mandart",
+      "paths": [
+        "brucehjohnson/AAF/AAF3.mandart",
+        "brucehjohnson/MAPPED/Id11/AAF3.mandart",
+        "brucehjohnson/_/AAF3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF3.png",
+      "paths": [
+        "brucehjohnson/AAF/AAF3.png",
+        "brucehjohnson/MAPPED/Id11/AAF3.png",
+        "brucehjohnson/_/AAF3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF4.mandart",
+      "paths": [
+        "brucehjohnson/AAF/AAF4.mandart",
+        "brucehjohnson/MAPPED/Id11/AAF4.mandart",
+        "brucehjohnson/_/AAF4.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAF4.png",
+      "paths": [
+        "brucehjohnson/AAF/AAF4.png",
+        "brucehjohnson/MAPPED/Id11/AAF4.png",
+        "brucehjohnson/_/AAF4.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAG.png",
+      "paths": [
+        "brucehjohnson/AAG/AAG.png",
+        "brucehjohnson/MAPPED/Hb10/AAG.png",
+        "brucehjohnson/_/AAG.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAG1.mandart",
+      "paths": [
+        "brucehjohnson/AAG/AAG1.mandart",
+        "brucehjohnson/MAPPED/Hb10/AAG1.mandart",
+        "brucehjohnson/_/AAG1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAG1.png",
+      "paths": [
+        "brucehjohnson/AAG/AAG1.png",
+        "brucehjohnson/MAPPED/Hb10/AAG1.png",
+        "brucehjohnson/_/AAG1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAG2.mandart",
+      "paths": [
+        "brucehjohnson/AAG/AAG2.mandart",
+        "brucehjohnson/MAPPED/Hb10/AAG2.mandart",
+        "brucehjohnson/_/AAG2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAG2.png",
+      "paths": [
+        "brucehjohnson/AAG/AAG2.png",
+        "brucehjohnson/MAPPED/Hb10/AAG2.png",
+        "brucehjohnson/_/AAG2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAJ.png",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ.png",
+        "brucehjohnson/MAPPED_NOT/AAJ.png",
+        "brucehjohnson/_/AAJ.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAJ1.mandart",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ1.mandart",
+        "working/to-be-resorted/P_01/AAJ1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAJ1.png",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ1.png",
+        "brucehjohnson/AAJ1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAJ2.mandart",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ2.mandart",
+        "working/to-be-resorted/P_01/AAJ2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAJ2.png",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ2.png",
+        "brucehjohnson/AAJ2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAJ3.mandart",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ3.mandart",
+        "working/to-be-resorted/P_01/AAJ3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAJ3.png",
+      "paths": [
+        "brucehjohnson/AAJ/AAJ3.png",
+        "brucehjohnson/AAJ3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAK.png",
+      "paths": [
+        "brucehjohnson/AAK/AAK.png",
+        "brucehjohnson/MAPPED_NOT/AAK.png",
+        "brucehjohnson/_/AAK.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAK1.mandart",
+      "paths": [
+        "brucehjohnson/AAK/AAK1.mandart",
+        "working/to-be-resorted/q_00/AAK1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAK1.png",
+      "paths": [
+        "brucehjohnson/AAK/AAK1.png",
+        "brucehjohnson/AAK1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAK2.mandart",
+      "paths": [
+        "brucehjohnson/AAK/AAK2.mandart",
+        "working/to-be-resorted/q_00/AAK2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAK2.png",
+      "paths": [
+        "brucehjohnson/AAK/AAK2.png",
+        "brucehjohnson/AAK2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL.png",
+      "paths": [
+        "brucehjohnson/AAL/AAL.png",
+        "brucehjohnson/MAPPED_NOT/AAL.png",
+        "brucehjohnson/_/AAL.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL1.mandart",
+      "paths": [
+        "brucehjohnson/AAL/AAL1.mandart",
+        "working/to-be-resorted/p_00/AAL1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL1.png",
+      "paths": [
+        "brucehjohnson/AAL/AAL1.png",
+        "brucehjohnson/AAL1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL2.mandart",
+      "paths": [
+        "brucehjohnson/AAL/AAL2.mandart",
+        "working/to-be-resorted/p_00/AAL2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL2.png",
+      "paths": [
+        "brucehjohnson/AAL/AAL2.png",
+        "brucehjohnson/AAL2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL3.mandart",
+      "paths": [
+        "brucehjohnson/AAL/AAL3.mandart",
+        "working/to-be-resorted/p_00/AAL3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL3.png",
+      "paths": [
+        "brucehjohnson/AAL/AAL3.png",
+        "brucehjohnson/AAL3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL4.mandart",
+      "paths": [
+        "brucehjohnson/AAL/AAL4.mandart",
+        "working/to-be-resorted/p_00/AAL4.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL4.png",
+      "paths": [
+        "brucehjohnson/AAL/AAL4.png",
+        "brucehjohnson/AAL4.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL5.mandart",
+      "paths": [
+        "brucehjohnson/AAL/AAL5.mandart",
+        "working/to-be-resorted/p_00/AAL5.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAL5.png",
+      "paths": [
+        "brucehjohnson/AAL/AAL5.png",
+        "brucehjohnson/AAL5.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Bhj1.mandart",
+      "paths": [
+        "brucehjohnson/Bhj1.mandart",
+        "brucehjohnson/Examplesstashed/Bhj1.mandart",
+        "working/to-be-resorted/y_00/Bhj1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Bhj1.png",
+      "paths": [
+        "brucehjohnson/Bhj1.png",
+        "brucehjohnson/Examplesstashed/Bhj1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "DMC1.mandart",
+      "paths": [
+        "brucehjohnson/DMC1.mandart",
+        "brucehjohnson/Examplesstashed/DMC1.mandart",
+        "denisecase/DMC1.mandart",
+        "working/to-be-resorted/y_00/DMC1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamond1.png",
+      "paths": [
+        "brucehjohnson/Diamond1.png",
+        "brucehjohnson/Diamonds/Diamond1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamond2.png",
+      "paths": [
+        "brucehjohnson/Diamond2.png",
+        "brucehjohnson/Diamonds/Diamond2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamond3.png",
+      "paths": [
+        "brucehjohnson/Diamond3.png",
+        "brucehjohnson/Diamonds/Diamond3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamond.mandart",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond.mandart",
+        "working/to-be-resorted/P_01/Diamond.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamond1.mandart",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond1.mandart",
+        "working/to-be-resorted/P_01/Diamond1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamond2.mandart",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond2.mandart",
+        "working/to-be-resorted/P_01/Diamond2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamond3.mandart",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamond3.mandart",
+        "working/to-be-resorted/P_01/Diamond3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Diamonds.png",
+      "paths": [
+        "brucehjohnson/Diamonds/Diamonds.png",
+        "brucehjohnson/_/Diamonds.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Dragon1.png",
+      "paths": [
+        "brucehjohnson/Dragon1.png",
+        "brucehjohnson/Dragons/Dragon1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Dragon2.png",
+      "paths": [
+        "brucehjohnson/Dragon2.png",
+        "brucehjohnson/Dragons/Dragon2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Dragon1.mandart",
+      "paths": [
+        "brucehjohnson/Dragons/Dragon1.mandart",
+        "working/to-be-resorted/p_00/Dragon1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Dragon2.mandart",
+      "paths": [
+        "brucehjohnson/Dragons/Dragon2.mandart",
+        "working/to-be-resorted/q_01/Dragon2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Dragons.png",
+      "paths": [
+        "brucehjohnson/Dragons/Dragons.png",
+        "brucehjohnson/_/Dragons.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Dragons3.mandart",
+      "paths": [
+        "brucehjohnson/Dragons/Dragons3.mandart",
+        "working/to-be-resorted/q_03/Dragons3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Dragons3.png",
+      "paths": [
+        "brucehjohnson/Dragons/Dragons3.png",
+        "brucehjohnson/Dragons3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MamdArt 6.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MamdArt 6.mandart",
+        "brucehjohnson/Examplesstashed/MamdArt 6.mandart",
+        "brucehjohnson/MamdArt 6.mandart",
+        "working/to-be-resorted/y_01/MamdArt 6.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MamdArt 6.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MamdArt 6.png",
+        "brucehjohnson/Examplesstashed/MamdArt 6.png",
+        "brucehjohnson/MamdArt 6.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 1.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 1.mandart",
+        "brucehjohnson/Examplesstashed/MandArt 1.mandart",
+        "working/to-be-resorted/y_01/MandArt 1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 1.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 1.png",
+        "brucehjohnson/Examplesstashed/MandArt 1.png",
+        "brucehjohnson/MandArt 1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 2.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.mandart",
+        "brucehjohnson/Examplesstashed/MandArt 2.mandart",
+        "working/to-be-resorted/y_01/MandArt 2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 2.png.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.png.png",
+        "brucehjohnson/Examplesstashed/MandArt 2.png.png",
+        "brucehjohnson/MandArt 2.png.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 3.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 3.mandart",
+        "brucehjohnson/Examplesstashed/MandArt 3.mandart",
+        "brucehjohnson/MandArt 3.mandart",
+        "working/to-be-resorted/y_01/MandArt 3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 3.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 3.png",
+        "brucehjohnson/Examplesstashed/MandArt 3.png",
+        "brucehjohnson/MandArt 3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 4.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 4.mandart",
+        "brucehjohnson/Examplesstashed/MandArt 4.mandart",
+        "brucehjohnson/MandArt 4.mandart",
+        "working/to-be-resorted/y_01/MandArt 4.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 4.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 4.png",
+        "brucehjohnson/Examplesstashed/MandArt 4.png",
+        "brucehjohnson/MandArt 4.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 5.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 5.mandart",
+        "brucehjohnson/Examplesstashed/MandArt 5.mandart",
+        "brucehjohnson/MandArt 5.mandart",
+        "working/to-be-resorted/y_01/MandArt 5.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 5.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 5.png",
+        "brucehjohnson/Examplesstashed/MandArt 5.png",
+        "brucehjohnson/MandArt 5.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 7.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 7.mandart",
+        "brucehjohnson/Examplesstashed/MandArt 7.mandart",
+        "brucehjohnson/MandArt 7.mandart",
+        "working/to-be-resorted/y_01/MandArt 7.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 7.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 7.png",
+        "brucehjohnson/Examplesstashed/MandArt 7.png",
+        "brucehjohnson/MandArt 7.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 8.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 8.mandart",
+        "brucehjohnson/Examplesstashed/MandArt 8.mandart",
+        "brucehjohnson/MandArt 8.mandart",
+        "working/to-be-resorted/y_01/MandArt 8.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MandArt 8.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 8.png",
+        "brucehjohnson/Examplesstashed/MandArt 8.png",
+        "brucehjohnson/MandArt 8.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "FourSinkholes4.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/FourSinkholes4.mandart",
+        "working/to-be-resorted/y_01/FourSinkholes4.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Image.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Image.png",
+        "brucehjohnson/Image.png",
+        "brucehjohnson/MAPPED_NOT/Image.png",
+        "brucehjohnson/_/Image.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "MA.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/MA.mandart",
+        "brucehjohnson/MA.mandart",
+        "working/to-be-resorted/y_00/MA.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle1.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Rectangle1.mandart",
+        "brucehjohnson/Rectangle1.mandart",
+        "brucehjohnson/Rectangles/Rectangle1.mandart",
+        "working/to-be-resorted/q_01/Rectangle1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle2.mandart",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Rectangle2.mandart",
+        "brucehjohnson/Rectangle2.mandart",
+        "brucehjohnson/Rectangles/Rectangle2.mandart",
+        "working/to-be-resorted/q_01/Rectangle2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle2.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/Rectangle2.png",
+        "brucehjohnson/Rectangle2.png",
+        "brucehjohnson/Rectangles/Rectangle2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "dmc.png",
+      "paths": [
+        "brucehjohnson/Examplesstashed/dmc.png",
+        "brucehjohnson/_/dmc.png",
+        "brucehjohnson/dmc.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame16.png",
+      "paths": [
+        "brucehjohnson/Frame16.png",
+        "brucehjohnson/MAPPED/Ia11/Frame16.png",
+        "brucehjohnson/frame_pix/Frame16.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Lefts.png",
+      "paths": [
+        "brucehjohnson/Lefts/Lefts.png",
+        "brucehjohnson/_/Lefts.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame19.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Db01/Frame19.mandart",
+        "brucehjohnson/frame_pix/Frame19.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame19.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Db01/Frame19.png",
+        "brucehjohnson/MAPPED/DbError2_90268339044/Frame19.png",
+        "brucehjohnson/frame_pix/Frame19.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame35.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame35.mandart",
+        "brucehjohnson/frame_pix/Frame35.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame35.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame35.png",
+        "brucehjohnson/frame_pix/Frame35.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame36.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame36.mandart",
+        "brucehjohnson/frame_pix/Frame36.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame36.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame36.png",
+        "brucehjohnson/frame_pix/Frame36.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame37.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame37.mandart",
+        "brucehjohnson/frame_pix/Frame37.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame37.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame37.png",
+        "brucehjohnson/frame_pix/Frame37.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame38.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame38.mandart",
+        "brucehjohnson/frame_pix/Frame38.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame38.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame38.png",
+        "brucehjohnson/frame_pix/Frame38.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame39.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame39.mandart",
+        "brucehjohnson/frame_pix/Frame39.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame39.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame39.png",
+        "brucehjohnson/frame_pix/Frame39.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame54.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame54.mandart",
+        "brucehjohnson/frame_pix/Frame54.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame54.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Dd01/Frame54.png",
+        "brucehjohnson/frame_pix/Frame54.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame33.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame33.mandart",
+        "brucehjohnson/frame_pix/Frame33.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame33.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame33.png",
+        "brucehjohnson/frame_pix/Frame33.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame34.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame34.mandart",
+        "brucehjohnson/frame_pix/Frame34.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame34.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea01/Frame34.png",
+        "brucehjohnson/frame_pix/Frame34.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame47.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea02/Frame47.mandart",
+        "brucehjohnson/frame_pix/Frame47.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame47.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ea02/Frame47.png",
+        "brucehjohnson/frame_pix/Frame47.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame01.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame01.mandart",
+        "brucehjohnson/frame_pix/Frame01.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame01.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame01.png",
+        "brucehjohnson/frame_pix/Frame01.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame02.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame02.mandart",
+        "brucehjohnson/frame_pix/Frame02.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame02.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame02.png",
+        "brucehjohnson/frame_pix/Frame02.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame03.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame03.mandart",
+        "brucehjohnson/frame_pix/Frame03.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame03.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame03.png",
+        "brucehjohnson/frame_pix/Frame03.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame04.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame04.mandart",
+        "brucehjohnson/frame_pix/Frame04.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame04.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame04.png",
+        "brucehjohnson/frame_pix/Frame04.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame05.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame05.mandart",
+        "brucehjohnson/frame_pix/Frame05.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame05.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame05.png",
+        "brucehjohnson/frame_pix/Frame05.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame56.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame56.mandart",
+        "brucehjohnson/frame_pix/Frame56.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame57.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame57.mandart",
+        "brucehjohnson/frame_pix/Frame57.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame58.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame58.mandart",
+        "brucehjohnson/frame_pix/Frame58.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame59.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame59.mandart",
+        "brucehjohnson/frame_pix/Frame59.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame60.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Fd03/Frame60.mandart",
+        "brucehjohnson/frame_pix/Frame60.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "ExamplesMailMandArt02.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt02.png",
+        "brucehjohnson/_/ExamplesMailMandArt02.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame10.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/Frame10.mandart",
+        "brucehjohnson/frame_pix/Frame10.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame10.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/Frame10.png",
+        "brucehjohnson/frame_pix/Frame10.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame11.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/Frame11.mandart",
+        "brucehjohnson/frame_pix/Frame11.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame11.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga02/Frame11.png",
+        "brucehjohnson/frame_pix/Frame11.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame40.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame40.mandart",
+        "brucehjohnson/frame_pix/Frame40.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame40.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame40.png",
+        "brucehjohnson/frame_pix/Frame40.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame41.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame41.mandart",
+        "brucehjohnson/frame_pix/Frame41.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame41.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame41.png",
+        "brucehjohnson/frame_pix/Frame41.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame42.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame42.mandart",
+        "brucehjohnson/frame_pix/Frame42.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame42.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame42.png",
+        "brucehjohnson/frame_pix/Frame42.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame43.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame43.mandart",
+        "brucehjohnson/frame_pix/Frame43.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame43.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Frame43.png",
+        "brucehjohnson/frame_pix/Frame43.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Seahorse.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Seahorse.mandart",
+        "brucehjohnson/Seahorses/Seahorse.mandart",
+        "brucehjohnson/_/Seahorse.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Seahorse.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Seahorse.png",
+        "brucehjohnson/Seahorse.png",
+        "brucehjohnson/Seahorses/Seahorse.png",
+        "brucehjohnson/_/Seahorse.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Seahorses.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ga03/Seahorses.png",
+        "brucehjohnson/Seahorses/Seahorses.png",
+        "brucehjohnson/_/Seahorses.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame55.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Gd09/Frame55.mandart",
+        "brucehjohnson/frame_pix/Frame55.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame55.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Gd09/Frame55.png",
+        "brucehjohnson/frame_pix/Frame55.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame27.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Hb10/Frame27.mandart",
+        "brucehjohnson/frame_pix/Frame27.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame27.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Hb10/Frame27.png",
+        "brucehjohnson/frame_pix/Frame27.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame28.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Hb10/Frame28.mandart",
+        "brucehjohnson/frame_pix/Frame28.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame28.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Hb10/Frame28.png",
+        "brucehjohnson/frame_pix/Frame28.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame53.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Frame53.mandart",
+        "brucehjohnson/frame_pix/Frame53.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame53.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Frame53.png",
+        "brucehjohnson/frame_pix/Frame53.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Round.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Round.mandart",
+        "brucehjohnson/Rounds/Round.mandart",
+        "brucehjohnson/_/Round.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Round1.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Round1.mandart",
+        "brucehjohnson/Rounds/Round1.mandart",
+        "brucehjohnson/_/Round1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Round1.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Round1.png",
+        "brucehjohnson/Rounds/Round1.png",
+        "brucehjohnson/_/Round1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rounds.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Hc11/Rounds.png",
+        "brucehjohnson/Rounds/Rounds.png",
+        "brucehjohnson/_/Rounds.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame16.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Frame16.mandart",
+        "brucehjohnson/frame_pix/Frame16.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame17.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Frame17.mandart",
+        "brucehjohnson/frame_pix/Frame17.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame17.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Frame17.png",
+        "brucehjohnson/frame_pix/Frame17.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame18.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Frame18.mandart",
+        "brucehjohnson/frame_pix/Frame18.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame18.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Frame18.png",
+        "brucehjohnson/frame_pix/Frame18.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Top.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Top.mandart",
+        "brucehjohnson/Tops/Top.mandart",
+        "brucehjohnson/_/Top.mandart",
+        "working/to-be-resorted/G_10/Top.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Top1.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Top1.mandart",
+        "brucehjohnson/Tops/Top1.mandart",
+        "brucehjohnson/_/Top1.mandart",
+        "working/to-be-resorted/G_10/Top1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Top1.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Top1.png",
+        "brucehjohnson/Top1.png",
+        "brucehjohnson/Tops/Top1.png",
+        "brucehjohnson/_/Top1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Tops.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Ia11/Tops.png",
+        "brucehjohnson/Tops/Tops.png",
+        "brucehjohnson/_/Tops.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA04.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA04.png",
+        "brucehjohnson/_/AAA04.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA06.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA06.png",
+        "brucehjohnson/_/AAA06.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAA4copy.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAA4copy.png",
+        "brucehjohnson/_/AAA4copy.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "AAAcopy.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/AAAcopy.png",
+        "brucehjohnson/_/AAAcopy.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame06.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame06.mandart",
+        "brucehjohnson/frame_pix/Frame06.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame06.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame06.png",
+        "brucehjohnson/frame_pix/Frame06.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame07.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame07.mandart",
+        "brucehjohnson/frame_pix/Frame07.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame07.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame07.png",
+        "brucehjohnson/frame_pix/Frame07.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame08.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame08.mandart",
+        "brucehjohnson/frame_pix/Frame08.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame08.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame08.png",
+        "brucehjohnson/frame_pix/Frame08.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame09.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame09.mandart",
+        "brucehjohnson/frame_pix/Frame09.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame09.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame09.png",
+        "brucehjohnson/frame_pix/Frame09.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame12.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame12.mandart",
+        "brucehjohnson/frame_pix/Frame12.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame12.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame12.png",
+        "brucehjohnson/frame_pix/Frame12.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame13.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame13.mandart",
+        "brucehjohnson/frame_pix/Frame13.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame13.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame13.png",
+        "brucehjohnson/frame_pix/Frame13.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame14.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame14.mandart",
+        "brucehjohnson/frame_pix/Frame14.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame14.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame14.png",
+        "brucehjohnson/frame_pix/Frame14.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame15.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame15.mandart",
+        "brucehjohnson/frame_pix/Frame15.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame15.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame15.png",
+        "brucehjohnson/frame_pix/Frame15.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame20.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame20.mandart",
+        "brucehjohnson/frame_pix/Frame20.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame20.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame20.png",
+        "brucehjohnson/frame_pix/Frame20.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame21.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame21.mandart",
+        "brucehjohnson/frame_pix/Frame21.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame21.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame21.png",
+        "brucehjohnson/frame_pix/Frame21.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame22.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame22.mandart",
+        "brucehjohnson/frame_pix/Frame22.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame22.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame22.png",
+        "brucehjohnson/frame_pix/Frame22.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame23.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame23.mandart",
+        "brucehjohnson/frame_pix/Frame23.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame23.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame23.png",
+        "brucehjohnson/frame_pix/Frame23.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame24.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame24.mandart",
+        "brucehjohnson/frame_pix/Frame24.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame24.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame24.png",
+        "brucehjohnson/frame_pix/Frame24.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame25.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame25.mandart",
+        "brucehjohnson/frame_pix/Frame25.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame25.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame25.png",
+        "brucehjohnson/frame_pix/Frame25.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame26.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame26.mandart",
+        "brucehjohnson/frame_pix/Frame26.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame26.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Id11/Frame26.png",
+        "brucehjohnson/frame_pix/Frame26.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame29.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame29.mandart",
+        "brucehjohnson/frame_pix/Frame29.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame29.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame29.png",
+        "brucehjohnson/frame_pix/Frame29.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame30.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame30.mandart",
+        "brucehjohnson/frame_pix/Frame30.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame30.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame30.png",
+        "brucehjohnson/frame_pix/Frame30.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame31.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame31.mandart",
+        "brucehjohnson/frame_pix/Frame31.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame31.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame31.png",
+        "brucehjohnson/frame_pix/Frame31.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame32.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame32.mandart",
+        "brucehjohnson/frame_pix/Frame32.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame32.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame32.png",
+        "brucehjohnson/frame_pix/Frame32.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame44.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame44.mandart",
+        "brucehjohnson/frame_pix/Frame44.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame44.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame44.png",
+        "brucehjohnson/frame_pix/Frame44.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame45.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame45.mandart",
+        "brucehjohnson/frame_pix/Frame45.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame45.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame45.png",
+        "brucehjohnson/frame_pix/Frame45.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame46.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame46.mandart",
+        "brucehjohnson/frame_pix/Frame46.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame46.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kb02/Frame46.png",
+        "brucehjohnson/frame_pix/Frame46.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame48.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc02/Frame48.mandart",
+        "brucehjohnson/frame_pix/Frame48.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame48.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc02/Frame48.png",
+        "brucehjohnson/frame_pix/Frame48.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame49.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc02/Frame49.mandart",
+        "brucehjohnson/frame_pix/Frame49.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame49.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc02/Frame49.png",
+        "brucehjohnson/frame_pix/Frame49.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame50.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc02/Frame50.mandart",
+        "brucehjohnson/frame_pix/Frame50.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame50.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc02/Frame50.png",
+        "brucehjohnson/frame_pix/Frame50.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame51.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc06/Frame51.mandart",
+        "brucehjohnson/frame_pix/Frame51.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame51.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc06/Frame51.png",
+        "brucehjohnson/frame_pix/Frame51.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame52.mandart",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc06/Frame52.mandart",
+        "brucehjohnson/frame_pix/Frame52.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame52.png",
+      "paths": [
+        "brucehjohnson/MAPPED/Kc06/Frame52.png",
+        "brucehjohnson/frame_pix/Frame52.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame56.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame56.png",
+        "brucehjohnson/frame_pix/Frame56.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame57.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame57.png",
+        "brucehjohnson/frame_pix/Frame57.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame58.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame58.png",
+        "brucehjohnson/frame_pix/Frame58.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame59.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame59.png",
+        "brucehjohnson/frame_pix/Frame59.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Frame60.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/Frame60.png",
+        "brucehjohnson/frame_pix/Frame60.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "M11.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M11.png",
+        "brucehjohnson/_/M11.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "M14.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M14.png",
+        "brucehjohnson/_/M14.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "M15.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M15.png",
+        "brucehjohnson/_/M15.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "M8.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M8.png",
+        "brucehjohnson/_/M8.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "M9.png",
+      "paths": [
+        "brucehjohnson/MAPPED_NOT/M9.png",
+        "brucehjohnson/_/M9.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle3.mandart",
+      "paths": [
+        "brucehjohnson/Rectangle3.mandart",
+        "brucehjohnson/Rectangles/Rectangle3.mandart",
+        "working/to-be-resorted/q_01/Rectangle3.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle3.png",
+      "paths": [
+        "brucehjohnson/Rectangle3.png",
+        "brucehjohnson/Rectangles/Rectangle3.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle4.mandart",
+      "paths": [
+        "brucehjohnson/Rectangle4.mandart",
+        "brucehjohnson/Rectangles/Rectangle4.mandart",
+        "working/to-be-resorted/Q_05/Rectangle4.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle4.png",
+      "paths": [
+        "brucehjohnson/Rectangle4.png",
+        "brucehjohnson/Rectangles/Rectangle4.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle5.mandart",
+      "paths": [
+        "brucehjohnson/Rectangle5.mandart",
+        "brucehjohnson/Rectangles/Rectangle5.mandart",
+        "working/to-be-resorted/Q_05/Rectangle5.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle5.png",
+      "paths": [
+        "brucehjohnson/Rectangle5.png",
+        "brucehjohnson/Rectangles/Rectangle5.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangle5copy.mandart",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangle5copy.mandart",
+        "working/to-be-resorted/Q_05/Rectangle5copy.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Rectangles.png",
+      "paths": [
+        "brucehjohnson/Rectangles/Rectangles.png",
+        "brucehjohnson/_/Rectangles.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Spiral.png",
+      "paths": [
+        "brucehjohnson/Spiral.png",
+        "brucehjohnson/Spirals/Spiral.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Spiral1.png",
+      "paths": [
+        "brucehjohnson/Spiral1.png",
+        "brucehjohnson/Spirals/Spiral1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Spiral.mandart",
+      "paths": [
+        "brucehjohnson/Spirals/Spiral.mandart",
+        "working/to-be-resorted/p_00/Spiral.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Spiral1.mandart",
+      "paths": [
+        "brucehjohnson/Spirals/Spiral1.mandart",
+        "working/to-be-resorted/p_00/Spiral1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Spirals.png",
+      "paths": [
+        "brucehjohnson/Spirals/Spirals.png",
+        "brucehjohnson/_/Spirals.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Swirl1.png",
+      "paths": [
+        "brucehjohnson/Swirl1.png",
+        "brucehjohnson/Swirls/Swirl1.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Swirl2.png",
+      "paths": [
+        "brucehjohnson/Swirl2.png",
+        "brucehjohnson/Swirls/Swirl2.png"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Swirl1.mandart",
+      "paths": [
+        "brucehjohnson/Swirls/Swirl1.mandart",
+        "working/to-be-resorted/x_02/Swirl1.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Swirl2.mandart",
+      "paths": [
+        "brucehjohnson/Swirls/Swirl2.mandart",
+        "working/to-be-resorted/x_02/Swirl2.mandart"
+      ]
+    },
+    {
+      "code": "repeated-filename",
+      "detail": "Swirls.png",
+      "paths": [
+        "brucehjohnson/Swirls/Swirls.png",
+        "brucehjohnson/_/Swirls.png"
+      ]
+    }
+  ],
+  "schema_version": "2.0.0"
+}

@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAK region. 
+These are taken from the AAK region.
 
 ![AAK](AAK.png)
 

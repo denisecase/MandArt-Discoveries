@@ -20,4 +20,3 @@ These are taken from the Seahorses region.
 
 <a href="Seahorse.mandart" download="Seahorse.mandart">Click here to download</a><br>
 !["Seahorse"](Seahorse.png)
-

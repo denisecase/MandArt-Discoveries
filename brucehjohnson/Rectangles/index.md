@@ -40,4 +40,3 @@ These are taken from the Rectangles region.
 
 <a href="Rectangle5.mandart" download="Rectangle5.mandart">Click here to download</a><br>
 !["Rectangle5"](Rectangle5.png)
-

@@ -1,0 +1,81 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# REQ: Professional open projects SHOULD include this file.
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+message: "If you use this collection, please cite it using the information in CITATION.cff."
+type: dataset
+
+title: "MandArt Discoveries"
+version: "1.0.0"
+date-released: "2026-11-29"
+
+authors:
+  - family-names: Johnson
+    given-names: Bruce H.
+    affiliation: "Applied Physics Engineering"
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, USA"
+
+repository-code: "https://github.com/denisecase/MandArt-Discoveries"
+url: "https://github.com/denisecase/MandArt-Discoveries"
+license: MIT
+
+abstract: |
+  MandArt Discoveries is a curated collection of mathematical
+  discoveries and artistic representations of fractal structures
+  found through exploration of the Mandelbrot set and related
+  mathematical spaces.
+
+  The collection originates from the extensive mathematical and
+  artistic exploration of Bruce H. Johnson, creator of the
+  original MandArt artistic and computational system, with
+  preservation, cataloging, and implementation contributions
+  from Denise M. Case.
+
+  Discoveries are preserved as reusable MandArt picture
+  definitions, associated artwork images, human-assigned
+  artistic classifications, named collections, and mathematical
+  region assignments.
+
+  Bruce H. Johnson's original MandArt Map provides a structured
+  coordinate system for locating discoveries and navigating
+  mathematical space.
+
+  The collection includes a reproducible, provenance-preserving
+  catalog that distinguishes human-assigned classifications
+  from computationally derived mathematical locations.
+
+  Catalog generation preserves original file occurrences,
+  mathematical precision, source organization, contributor
+  attribution, and content identity through SHA-256 hashes.
+
+  The project supports mathematical exploration, artistic
+  experimentation, reproducible computational discovery,
+  education, and long-term preservation of mathematical artwork.
+
+keywords:
+  - mandart
+  - mandelbrot
+  - fractals
+  - fractal-art
+  - mathematical-art
+  - mathematical-discovery
+  - mathematical-mapping
+  - computational-mathematics
+  - complex-dynamics
+  - generative-art
+  - creative-computing
+  - digital-preservation
+  - data-provenance
+  - reproducibility
+  - open-data
+  - open-source
+  - computational-art
+  - mathematical-visualization

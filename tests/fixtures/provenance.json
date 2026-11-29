@@ -1,0 +1,9 @@
+{
+  "repository": "mandart-web",
+  "commit": "2721ddae7244dff7dbe330d396b054009683965b",
+  "files": {
+    "web-variant-1.json": "assets/MandArt_Catalog/AAA1.mandart",
+    "web-variant-2.json": "assets/MandArt_Catalog/darkpurplered2.mandart",
+    "web-variant-3.json": "examples/bright.mandart"
+  }
+}

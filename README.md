@@ -1,5 +1,16 @@
 # MandArt Discoveries
 
+[![Live App](https://img.shields.io/badge/Live%20App-MandArt-blue)](https://denisecase.github.io/mandart-web/)
+[![Documentation](https://img.shields.io/badge/Documentation-MandArt-blue)](https://denisecase.github.io/MandArt-Discoveries/)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![uv](https://img.shields.io/badge/uv-261230?logo=uv&logoColor=white)](https://docs.astral.sh/uv/)
+[![JSON Schema](https://img.shields.io/badge/JSON%20Schema-003B57?logo=jsonschema&logoColor=white)](https://json-schema.org/)
+[![License](https://img.shields.io/github/license/denisecase/MandArt-Discoveries)](LICENSE)
+
+[![Discovery Catalog](https://img.shields.io/badge/Catalog-Discoveries-blue)](generated/catalog/catalog.json)
+[![Citation](https://img.shields.io/badge/Citation-CFF-blue)](CITATION.cff)
+[![Links](https://github.com/denisecase/MandArt-Discoveries/actions/workflows/links.yml/badge.svg)](https://github.com/denisecase/MandArt-Discoveries/actions/workflows/links.yml)
+
 Welcome to the MandArt Discoveries repository!
 This repository is a shared space for storing and sharing discoveries
 made by exploring the Mandelbrot set, and its complement, and boundary using MandArt.
@@ -14,9 +25,9 @@ We can explore the collections of MandArt by location.
 Each region has its own unique discoveries.
 
 This map shows the locations of the discoveries in this repository.
-Vertical space is divided into 12 primary regions, lettered A through L.
-Vertical space is further divided into 4 subregions, lettered a through d.
-Horizontal space is divided into 20 primary regions, numbered 01 through 12.
+Horizontal space is divided into 12 primary regions, lettered A through L.
+Each primary region is divided into 4 subregions, lettered a through d.
+Vertical space is divided into 20 regions per hemisphere, numbered 01 through 20.
 The bottom space reflects the top space;
 discoveries in the lower half of the map are reflections of discoveries in the upper half.
 
@@ -114,144 +125,90 @@ Click on the links below to view more from each region:
 
 ---
 
------
-
 ## MandArt (the App)
 
-These discoveries were made using MandArt, available at the link below.
+Discoveries were made using MandArt, available at the links below.
 
-- [MandArt (App Store)](https://apps.apple.com/us/app/mandart/id6445924588?mt=12) - runs on MacOS (v12+) - _Released!_
+- [MandArt (App Store)](https://apps.apple.com/us/app/mandart/id6445924588?mt=12) - runs on MacOS (v12+)
+  The original MandArt is a SwiftUI app for creating custom art with the Mandelbrot set.
+  It is available for macOS (v12+) from the Apple App Store.
 
-MandArt is s SwiftUI app for creating custom art with the Mandelbrot set.
-It'a available for macOS (v12+) devices for download from the Apple App Store.
-MandArt is not currently available for Windows or other non-compatible devices.
-Documentation about MandArt, the Mandelbrot set, and how to create custom MandArt
-is available on the web.
+- [MandArt Web](https://denisecase.github.io/mandart-web/)
+  brings the MandArt experience to modern web browsers on Windows, macOS,
+  Linux, and mobile devices.
 
 - [MandArt Documentation (website)](https://denisecase.github.io/MandArt-Docs/documentation/mandart/)
 
 ## Infinite MandArt Discovery Space
 
 The Mandelbrot set has been called one of "the most complex objects" known.
-We could look forever and stil find new things.
+Explorers can search forever and still find new things.
 
-Use the following site to explore some of the interesting patterns discovered so far.
-You can use this site to download the examples, color them as you like,
-or use them to start new journeys.
-If you make a new discovery or create custom art, we'd love to see it!
+## Developer: Discovery Catalog Generation
 
-- [MandArt Discoveries](https://github.com/denisecase/MandArt-Discoveries)
+From the repository root, use uv for dependency management and run:
 
------
+```powershell
+uv sync --locked
+uv run mandart-catalog build
+uv run mandart-catalog check
+uv run pytest
+```
 
-## Download Discoveries to Open them in MandArt
+The catalog is generated from current repository contents.
+The original map image remains authoritative for geometry.
 
-You can explore any of these discoveries in MandArt on your Mac.
-To open the document on your machine for further exploration, follow these steps.
+- [Catalog tooling and boundary policy](docs/catalog-tooling.md)
+- [Web integration contract](docs/catalog-integration.md)
+- [Catalog JSON Schema](schemas/catalog.schema.json)
 
-1. In GitHub, click the "Click here to download" link above an image to jump to the associated .mandart document file in GitHub.
-2. When viewing the GitHub page for the .mandart document:
-   1. If using Chrome, click the download icon in the upper right corner to download the .mandart document to your machine.
-   2. If using Safari, click "Raw", then use the Safari menu and click File / Save As and select the location where you'd like to save the .mandart document.
-3. On your Mac, double-click the .mandart document on your machine (use Finder as needed) to open the document in MandArt.
-4. In MandArt, you can use the various inputs to zoom out (-) and see where the landscape is located, modify the colors, or explore further.
+---
 
-With Chrome browser: when viewing the .mandart document file in GitHub, the download icon in the upper right of the document window looks like this:
+## Annotations
 
-![GitHub download icon](_resources/download_icon.PNG)
+[.annotations/annotations.md](https://github.com/denisecase/MandArt-Discoveries/blob/main/.annotations/annotations.md)
 
------
+## Changelog
 
-## Contributing
+[CHANGELOG.md](https://github.com/denisecase/MandArt-Discoveries/blob/main/CHANGELOG.md)
 
-We welcome contributions from anyone interested in sharing their MandArt discoveries with the community.
+## Citation
 
-![MandArt](brucehjohnson/Bhj1.png)
-
-Before contributing, please review the following guidelines and requirements:
-
-- Ensure that your .mandart document is valid and can be opened by the MandArt application.
-- If your file contains confidential information, please do not include it in the repository.
-
-We organize contributions by contributor.
-We'll ask for the following in addition to your .mandart document:
-
-- Contributor username. Your GitHub account name works great.
-- Your document should have a descriptive name with a .mandart extension.
-- If you like, include a brief description when you share.
-
-There are several ways to contribute.
-
-### Contributing by Creating an Issue (Recommended)
-
-If you would like to contribute to this repository,
-create a new issue (it's a lot like creating a new item on a task list)
-and attach your .mandart document to the issue.
-
-To create a new issue:
-
-1. Click the "Issues" tab at the top of this GitHub repository page.
-2. Click the "New issue" button.
-3. Provide a **title** for your issue.
-4. In the issue description, include comments or a description as desired.
-5. Attach your .mandart document to the issue.
-6. Click the "Submit new issue" button.
-
-We'll review your contribution, and on acceptance, merge it into the repository.
-
-### Contributing by Forking and Making a Pull Request (Advanced)
-
-If you would like to contribute to this repository by
-adding a .mandart document,
-you can fork this repository and make a pull request with your changes.
-
-To make a pull request:
-
-1. Fork this repository by clicking on the "Fork" button at the top of the repository page.
-2. Clone your forked repository to your local machine.
-3. Make your changes to the .mandart documents.
-4. Commit your changes with a clear and descriptive commit message.
-5. Push your changes to your forked repository.
-6. Click on the "New pull request" button on the original repository page.
-7. Select your forked repository and the branch containing your changes.
-8. Provide a clear and descriptive title and description for your pull request.
-9. Click on the "Create pull request" button.
-
-We will review your pull request, and on acceptance, merge it into the repository.
-
------
-
-## License
-
-Content is licensed under the [MIT License](LICENSE).
-By contributing, you agree to license your contributions under the same.
+[CITATION.cff](https://github.com/denisecase/MandArt-Discoveries/blob/main/CITATION.cff)
 
 ## Code of Conduct
 
-We strive to maintain a welcoming and inclusive community for all contributors.
-We ask that all contributors follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+[Code of Conduct](CODE_OF_CONDUCT.md)
 
 ## Contact
 
 If you have any questions or feedback about this repository,
 please visit our [GitHub Discussions](https://github.com/denisecase/MandArt-Discoveries/discussions) page.
-We look forward to hearing from you!
 
------
+## Discovery Catalogs
 
-## Source
+- [Enhanced Discovery Catalog](generated/catalog/catalog.json)
+- [Gallery Catalog](generated/catalog/gallery-catalog.json)
+- [Catalog Diagnostics](generated/catalog/diagnostics.json)
+- [Web Integration Contract](docs/catalog-integration.md)
 
-- [MandArt source repo](https://github.com/brucehjohnson/MandArt)
-- [MandArt-Docs source repo](https://github.com/denisecase/MandArt-Docs)
+## Documentation
 
------
+- [Documentation](https://denisecase.github.io/MandArt-Discoveries/)
 
 ## See Also
 
-If you like MandArt, you might enjoy these resources as well.
-
 - [Mandelmap (Poster)](https://www.mandelmap.com/)
-- [Mandelbrot Set (Wikipedia](https://en.wikipedia.org/wiki/Mandelbrot_set)
+- [Mandelbrot Set (Wikipedia)](https://en.wikipedia.org/wiki/Mandelbrot_set)
 - [The Hardest Trip - Mandelbrot Zoom (YouTube](https://www.youtube.com/watch?v=LhOSM6uCWxk) and others from [Maths Town](https://www.youtube.com/@MathsTown)
 
-(c) 2020-2024 All rights reserved
+## Source
+
+- [MandArt](https://github.com/brucehjohnson/MandArt) - Original macOS application.
+- [MandArt Web](https://github.com/denisecase/mandart-web) - Interactive web application.
+- [MandArt Engine Rust](https://github.com/denisecase/mandart-engine-rust) - Mathematical computation engine.
+- [MandArt Docs](https://github.com/denisecase/MandArt-Docs) - Original MandArt documentation.
+
+---
+
+(c) 2020-2026 All rights reserved

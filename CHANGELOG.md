@@ -1,0 +1,147 @@
+# Changelog
+
+<!-- markdownlint-disable MD024 -->
+
+All notable changes to this project will be documented in this file.
+
+The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/)**
+and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0.0.html)**.
+
+---
+
+## [Unreleased]
+
+---
+
+## [1.0.0] - 2026-11-29
+
+Initial catalog release of MandArt Discoveries,
+providing the mathematical and artistic discoveries of Bruce H. Johnson
+and supporting interactive exploration through MandArt Web.
+
+### Added
+
+- Python project using uv and standard src layout.
+- Automated catalog generation and validation commands.
+- Versioned JSON Schema for machine-readable discovery metadata.
+- Comprehensive discovery catalog with mathematical definitions,
+  artwork associations, and contributor attribution.
+- Lightweight Gallery catalog for interactive web applications.
+- Catalog diagnostics for missing, ambiguous, or inconsistent source information.
+- Stable repository-relative occurrence identifiers.
+- SHA-256 content hashes and duplicate occurrence relationships.
+- Exact mathematical numeric representations and preservation of unknown fields.
+- Human-assigned artistic forms and named collection metadata.
+- Classification provenance and contributor attribution evidence.
+- Explicit, configurable artwork and definition associations.
+- Support for PNG and JPEG artwork.
+- Independent human-assigned and computationally derived mathematical regions.
+- Exact decimal coordinate mapping using the original MandArt Map.
+- Explicit mathematical grid boundary ownership conventions.
+- Regression tests covering 142 previously mapped discoveries across 15 regions.
+- Deterministic catalog generation from current repository contents.
+- Catalog-relative source URLs and explicit thumbnail associations.
+- Schema validation and internal catalog consistency checks.
+- Automated tests using pytest and pytest-cov.
+- Code formatting and linting using Ruff.
+- Static type checking using ty.
+- Reusable catalog tooling documentation and web integration contract.
+- Machine-readable citation metadata in CITATION.cff.
+- Linked README badges and catalog resources.
+- Integration links for MandArt Web and MandArt Engine Rust.
+
+### Changed
+
+- Clarified the mathematical coordinate system of the original MandArt Map.
+- Updated documentation to include cross-platform access through MandArt Web.
+- Improved navigation to discovery catalogs and related MandArt projects.
+
+---
+
+## Notes on Versioning and Releases
+
+- We use **SemVer**:
+  - **MAJOR** - breaking changes
+  - **MINOR** - backward-compatible additions
+  - **PATCH** - fixes, documentation, tooling
+- Versions are driven by git tags.
+- Tag `vX.Y.Z` to release.
+
+## Release Procedure
+
+Follow these steps when creating a new release.
+
+### Task 1. Update release metadata
+
+1. Update `CITATION.cff`: version and release date.
+2. Update `CHANGELOG.md`: move from unreleased, add entry, update links
+3. Update `pyproject.toml`: version
+
+```powershell
+uvx cffconvert --validate
+```
+
+### Task 2. Validate
+
+```shell
+# forward slash for cross-platform
+./sit.ps1
+
+# OR
+
+uv self update
+uv python install
+uv lock --upgrade
+uv sync
+uv audit
+
+# set up and run git hooks
+uvx prek install --force
+uvx prek update
+
+git add -A
+uvx prek run --all-files
+# repeat if changes were made
+uvx prek run --all-files
+
+# run common chores
+uv run ruff format .
+uv run ruff check . --fix
+uv run ty check
+uv run python -m pytest
+uv run python -m zensical build
+
+# recommended
+uvx gha-tools autoupdate --pin=all --write .github/workflows
+uvx zizmor@latest .github/ --fix=all
+npx markdownlint-cli2 --fix
+```
+
+### Task 3. Commit, push, tag
+
+```shell
+git add -A
+git commit -m "Prepare X.Y.Z"
+git push -u origin main
+```
+
+Verify actions run on GitHub. After success:
+
+```shell
+git tag vX.Y.Z -m "X.Y.Z"
+git push origin vX.Y.Z
+```
+
+## Only As Needed (delete a tag)
+
+```shell
+git tag -d vX.Y.Z
+git push origin :refs/tags/vX.Y.Z
+```
+
+## Links
+
+[Unreleased]: https://github.com/denisecase/MandArt-Discoveries/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/denisecase/MandArt-Discoveries/releases/tag/v0.1.0
+
+<!-- markdownlint-enable MD024 -->

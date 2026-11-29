@@ -44,7 +44,7 @@ test_files() {
     for file in "${files[@]}"; do
         # Determine the file type and extract xCenter and yCenter
         if [[ "$file" =~ \.mandart$ ]]; then
-            xCenter=$(jq -r '.xCenter' "$file")      
+            xCenter=$(jq -r '.xCenter' "$file")
             yCenter=$(jq -r '.yCenter' "$file")
         elif [[ "$file" =~ \.png$ ]]; then
             # For PNG files, assume get_description_from_png returns a string from which xCenter and yCenter can be parsed

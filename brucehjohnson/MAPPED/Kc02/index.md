@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Kc02 region. 
+These are taken from the brucehjohnson/MAPPED/Kc02 region.
 
 
 ## Frame48
@@ -29,4 +29,3 @@ These are taken from the brucehjohnson/MAPPED/Kc02 region.
 
 <a href="Frame50.mandart" download="Frame50.mandart">Click here to download</a><br>
 !["Frame50"](Frame50.png)
-

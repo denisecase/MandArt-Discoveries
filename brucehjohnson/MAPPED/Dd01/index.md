@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Dd01 region. 
+These are taken from the brucehjohnson/MAPPED/Dd01 region.
 
 
 ## Frame35
@@ -47,4 +47,3 @@ These are taken from the brucehjohnson/MAPPED/Dd01 region.
 
 <a href="Frame54.mandart" download="Frame54.mandart">Click here to download</a><br>
 !["Frame54"](Frame54.png)
-

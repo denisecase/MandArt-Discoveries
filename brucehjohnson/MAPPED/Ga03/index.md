@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Ga03 region. 
+These are taken from the brucehjohnson/MAPPED/Ga03 region.
 
 
 ## Frame40
@@ -47,4 +47,3 @@ These are taken from the brucehjohnson/MAPPED/Ga03 region.
 
 Not available for download
 !["Seahorses"](Seahorses.png)
-

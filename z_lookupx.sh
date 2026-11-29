@@ -13,7 +13,7 @@ fi
 
 test_values=(-2.26 -2.25 -2.24999 -1.0 0.0 0.749 0.75 -2.25 -2.00 -1.75 -1.50 -1.25 -1.00 -0.75 -0.50 -0.25 0.00 0.25 0.50 0.75 -2.25 -2.0 0.0 0.05 0.10 0.15 0.20 0.249999)
 primary_bucket_bounds=(-2.25 -2.0 -1.75 -1.5 -1.25 -1.0 -0.75 -0.5 -0.25 0.0 0.25 0.5 0.75)
-primary_bucket_letters=('A' 'B' 'C' 'D' 'E' 'F' 'G' 'H' 'I' 'J' 'K' 'L')  
+primary_bucket_letters=('A' 'B' 'C' 'D' 'E' 'F' 'G' 'H' 'I' 'J' 'K' 'L')
 secondary_bucket_letters=('a' 'b' 'c' 'd')
 secondary_bucket_bounds=(0.0  0.0625 0.125 0.1875)
 test_secondary=(-2.25 -2.0 0.0 0.05 0.10 0.15 0.20 0.249999)

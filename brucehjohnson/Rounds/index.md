@@ -25,4 +25,3 @@ No image available
 
 <a href="Round1.mandart" download="Round1.mandart">Click here to download</a><br>
 !["Round1"](Round1.png)
-

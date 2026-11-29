@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the Diamonds region. 
+These are taken from the Diamonds region.
 
 ![Diamonds](Diamonds.png)
 
@@ -30,4 +30,3 @@ These are taken from the Diamonds region.
 
 <a href="Diamond3.mandart" download="Diamond3.mandart">Click here to download</a><br>
 !["Diamond3"](Diamond3.png)
-

@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Db01 region. 
+These are taken from the brucehjohnson/MAPPED/Db01 region.
 
 
 ## AAC
@@ -41,4 +41,3 @@ Not available for download
 
 <a href="Frame19.mandart" download="Frame19.mandart">Click here to download</a><br>
 !["Frame19"](Frame19.png)
-

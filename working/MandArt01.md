@@ -1,6 +1,6 @@
 # ``MandArt``
 
-MandArt is the ultimate app for creating custom art from the Mandelbrot set. 
+MandArt is the ultimate app for creating custom art from the Mandelbrot set.
 
 ## Overview
 
@@ -42,7 +42,6 @@ It has Mini-Mands, swirls, and regions that look like bull's-eyes.
 
 - <doc:B6-InputLimits>
 
-### API Reference 
+### API Reference
 
 - <doc:C1-API>
-

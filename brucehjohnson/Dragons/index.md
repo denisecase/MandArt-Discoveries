@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the Dragons region. 
+These are taken from the Dragons region.
 
 ![Dragons](Dragons.png)
 

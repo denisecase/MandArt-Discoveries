@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Hc11 region. 
+These are taken from the brucehjohnson/MAPPED/Hc11 region.
 
 
 ## Frame53
@@ -29,4 +29,3 @@ These are taken from the brucehjohnson/MAPPED/Hc11 region.
 
 Not available for download
 !["Rounds"](Rounds.png)
-

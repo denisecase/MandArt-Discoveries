@@ -27,7 +27,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the $FOLDER_NAME region. 
+These are taken from the $FOLDER_NAME region.
 
 EOF
 

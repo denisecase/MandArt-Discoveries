@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Ga02 region. 
+These are taken from the brucehjohnson/MAPPED/Ga02 region.
 
 
 ## ExamplesMailMamdArt06
@@ -125,4 +125,3 @@ Not available for download
 
 <a href="MandArt08.mandart" download="MandArt08.mandart">Click here to download</a><br>
 !["MandArt08"](MandArt08.png)
-

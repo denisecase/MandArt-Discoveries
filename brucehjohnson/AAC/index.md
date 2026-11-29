@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAC region. 
+These are taken from the AAC region.
 
 ![AAC](AAC.png)
 
@@ -25,4 +25,3 @@ These are taken from the AAC region.
 
 <a href="AAC2.mandart" download="AAC2.mandart">Click here to download</a><br>
 !["AAC2"](AAC2.png)
-

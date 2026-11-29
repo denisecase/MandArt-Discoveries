@@ -1,0 +1,48 @@
+{
+  "forms": [
+    "Diamonds",
+    "Dragons",
+    "Lefts",
+    "Rectangles",
+    "Rounds",
+    "Seahorses",
+    "Spirals",
+    "Swirls",
+    "Tops"
+  ],
+  "collections": [
+    "AAA",
+    "AAB",
+    "AAC",
+    "AAE",
+    "AAF",
+    "AAG",
+    "AAJ",
+    "AAK",
+    "AAL"
+  ],
+  "contributors": {
+    "brucehjohnson": {
+      "name": "Bruce H. Johnson",
+      "evidence": "brucehjohnson/index.md",
+      "basis": "contributor directory and original contributor index"
+    },
+    "denisecase": {
+      "name": "Denise M. Case",
+      "evidence": "denisecase",
+      "basis": "contributor directory; no attribution inferred for working copies"
+    }
+  },
+  "organization_labels": [
+    "2024-02",
+    "Examplesstashed",
+    "ExamplesMail",
+    "Examplesscreenshots",
+    "frame_pix",
+    "_",
+    "MAPPED_NOT",
+    "working",
+    "to-be-resorted"
+  ],
+  "image_associations": {}
+}

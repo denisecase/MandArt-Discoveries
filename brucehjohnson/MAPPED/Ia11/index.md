@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Ia11 region. 
+These are taken from the brucehjohnson/MAPPED/Ia11 region.
 
 
 ## AAB
@@ -71,4 +71,3 @@ Not available for download
 
 Not available for download
 !["Tops"](Tops.png)
-

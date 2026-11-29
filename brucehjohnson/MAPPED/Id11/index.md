@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Id11 region. 
+These are taken from the brucehjohnson/MAPPED/Id11 region.
 
 
 ## AAA
@@ -251,4 +251,3 @@ Not available for download
 
 <a href="Frame26_1.mandart" download="Frame26_1.mandart">Click here to download</a><br>
 !["Frame26_1"](Frame26_1.png)
-

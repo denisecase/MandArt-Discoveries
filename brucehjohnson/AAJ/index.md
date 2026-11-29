@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAJ region. 
+These are taken from the AAJ region.
 
 ![AAJ](AAJ.png)
 
@@ -30,4 +30,3 @@ These are taken from the AAJ region.
 
 <a href="AAJ3.mandart" download="AAJ3.mandart">Click here to download</a><br>
 !["AAJ3"](AAJ3.png)
-

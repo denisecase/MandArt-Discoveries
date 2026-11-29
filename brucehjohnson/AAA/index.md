@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAA region. 
+These are taken from the AAA region.
 
 ![AAA](AAA.png)
 
@@ -75,4 +75,3 @@ Not available for download
 
 <a href="AAA13.mandart" download="AAA13.mandart">Click here to download</a><br>
 !["AAA13"](AAA13.png)
-

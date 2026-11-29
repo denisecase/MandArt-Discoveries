@@ -1,0 +1,652 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "generator_version": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "repository": {
+          "type": "string"
+        },
+        "asset_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "map": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "const": "MandArtMap.png"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "method": {
+              "const": "mandart-map-decimal-v1"
+            }
+          },
+          "required": [
+            "path",
+            "sha256",
+            "method"
+          ],
+          "additionalProperties": false
+        },
+        "annotations_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "notice_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "url_resolution": {
+          "const": "relative-to-catalog"
+        }
+      },
+      "required": [
+        "repository",
+        "asset_manifest_sha256",
+        "map",
+        "annotations_sha256",
+        "notice_paths",
+        "url_resolution"
+      ],
+      "additionalProperties": false
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "definitions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "images": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "images_without_definition": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "jpeg_named_png": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "legacy_entries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mapped_definitions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mapped_regions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing_images": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pairs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_definition_contents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_image_contents": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "definitions",
+        "images",
+        "images_without_definition",
+        "jpeg_named_png",
+        "legacy_entries",
+        "mapped_definitions",
+        "mapped_regions",
+        "missing_images",
+        "pairs",
+        "unique_definition_contents",
+        "unique_image_contents"
+      ],
+      "additionalProperties": false
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset"
+      }
+    },
+    "discoveries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/discovery"
+      }
+    },
+    "duplicate_content_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "definition",
+              "image"
+            ]
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "occurrence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "kind",
+          "sha256",
+          "occurrence_ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "generator_version",
+    "source",
+    "counts",
+    "assets",
+    "discoveries",
+    "duplicate_content_groups"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mandart:discovery-catalog:2.0.0",
+  "$defs": {
+    "label": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "basis": {
+          "const": "original-directory"
+        },
+        "source_path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "label",
+        "basis",
+        "source_path"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "type": "object",
+      "properties": {
+        "forms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/label"
+          }
+        },
+        "collections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/label"
+          }
+        },
+        "source_organization": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "organization_labels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/label"
+          }
+        },
+        "contributor": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string"
+                },
+                "basis": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "evidence",
+                "basis"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "assigned_region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assigned_source_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assigned_region_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "forms",
+        "collections",
+        "source_organization",
+        "organization_labels",
+        "contributor",
+        "assigned_region",
+        "assigned_source_label",
+        "assigned_region_evidence"
+      ],
+      "additionalProperties": false
+    },
+    "node": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "number"
+            },
+            "value": {
+              "type": "string",
+              "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?([eE][+-]?[0-9]+)?$"
+            }
+          },
+          "required": [
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "string"
+            },
+            "value": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "boolean"
+            },
+            "value": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "null"
+            },
+            "value": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "object"
+            },
+            "value": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/node"
+              }
+            }
+          },
+          "required": [
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "array"
+            },
+            "value": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/node"
+              }
+            }
+          },
+          "required": [
+            "type",
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "asset": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "filename": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "definition",
+            "image"
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "byte_size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "url": {
+          "type": "string"
+        },
+        "media_type": {
+          "enum": [
+            "application/json",
+            "image/png",
+            "image/jpeg",
+            "application/octet-stream"
+          ]
+        },
+        "annotations": {
+          "$ref": "#/$defs/annotations"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "filename",
+        "kind",
+        "sha256",
+        "byte_size",
+        "url",
+        "media_type",
+        "annotations"
+      ],
+      "additionalProperties": false
+    },
+    "location": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "const": "mandart-map-decimal-v1"
+        },
+        "assigned_region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assigned_source_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "computed_region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exponent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exponent_basis": {
+          "enum": [
+            "explicit",
+            "legacy-default-2"
+          ]
+        },
+        "hemisphere": {
+          "enum": [
+            "upper",
+            "lower",
+            "axis",
+            null
+          ]
+        },
+        "status": {
+          "enum": [
+            "invalid-parameters",
+            "excluded-source-folder",
+            "unsupported-exponent",
+            "mapped",
+            "outside-extent"
+          ]
+        },
+        "agrees": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "method",
+        "assigned_region",
+        "assigned_source_label",
+        "computed_region",
+        "exponent",
+        "exponent_basis",
+        "hemisphere",
+        "status",
+        "agrees"
+      ],
+      "additionalProperties": false
+    },
+    "thumbnail": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "same-directory-stem",
+            "ambiguous",
+            "missing",
+            "explicit",
+            "invalid-explicit"
+          ]
+        },
+        "image_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "candidate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "image_id",
+        "url",
+        "candidate_ids",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "discovery": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "definition_asset_id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "definition_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "definition_url": {
+          "type": "string"
+        },
+        "definition_tree": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/node"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "numeric_parameters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?([eE][+-]?[0-9]+)?$"
+          }
+        },
+        "format_keys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "parse_status": {
+          "enum": [
+            "valid",
+            "invalid"
+          ]
+        },
+        "annotations": {
+          "$ref": "#/$defs/annotations"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/location"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "thumbnail": {
+          "$ref": "#/$defs/thumbnail"
+        }
+      },
+      "required": [
+        "id",
+        "definition_asset_id",
+        "name",
+        "definition_sha256",
+        "definition_url",
+        "definition_tree",
+        "numeric_parameters",
+        "format_keys",
+        "parse_status",
+        "annotations",
+        "location",
+        "thumbnail"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

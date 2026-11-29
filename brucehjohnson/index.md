@@ -15,7 +15,7 @@ Discoveries folder:
 
 - See all [AAA](AAA/index.md)
 
-These are taken from the AAA region. 
+These are taken from the AAA region.
 
 ![AAA](AAA/AAA.png)
 
@@ -29,7 +29,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAB](AAB/index.md)
 
-These are taken from the AAB region. 
+These are taken from the AAB region.
 
 ![AAB](AAB/AAB.png)
 
@@ -42,7 +42,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAC](AAC/index.md)
 
-These are taken from the AAC region. 
+These are taken from the AAC region.
 
 ![AAC](AAC/AAC.png)
 
@@ -55,7 +55,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAD](AAD/index.md)
 
-These are taken from the AAD region. 
+These are taken from the AAD region.
 
 ![AAD](AAD/AAD.png)
 
@@ -68,7 +68,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAE](AAE/index.md)
 
-These are taken from the AAE region. 
+These are taken from the AAE region.
 
 ![AAE](AAE/AAE.png)
 
@@ -81,7 +81,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAF](AAF/index.md)
 
-These are taken from the AAF region. 
+These are taken from the AAF region.
 
 ![AAF](AAF/AAF.png)
 
@@ -94,7 +94,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAG](AAG/index.md)
 
-These are taken from the AAG region. 
+These are taken from the AAG region.
 
 ![AAG](AAG/AAG.png)
 
@@ -107,7 +107,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAJ](AAJ/index.md)
 
-These are taken from the AAJ region. 
+These are taken from the AAJ region.
 
 ![AAJ](AAJ/AAJ.png)
 
@@ -120,7 +120,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAK](AAK/index.md)
 
-These are taken from the AAK region. 
+These are taken from the AAK region.
 
 ![AAK](AAK/AAK.png)
 
@@ -133,7 +133,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [AAL](AAL/index.md)
 
-These are taken from the AAL region. 
+These are taken from the AAL region.
 
 ![AAL](AAL/AAL.png)
 
@@ -148,7 +148,7 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 - See all [Diamonds](Diamonds/index.md)
 
-These are taken from the Diamonds region. 
+These are taken from the Diamonds region.
 
 ![Diamonds](Diamonds/Diamonds.png)
 
@@ -161,7 +161,7 @@ These are taken from the Diamonds region.
 
 - See all [Dragons](Dragons/index.md)
 
-These are taken from the  region. 
+These are taken from the  region.
 
 ![Dragons](Dragons/Dragons.png)
 
@@ -173,13 +173,13 @@ These are taken from the  region.
 ## [Lefts](Lefts/index.md)
 
 - See all [Lefts](Lefts/index.md)
-- 
-These are taken from the Lefts region. 
+-
+These are taken from the Lefts region.
 
 ![Lefts](Lefts/Lefts.png)
 
 The "Left" examples (see the one shown below), may look like the main Mandlebrot set.
-Surprisingly, they are not. This example below is actually showing the very far _left_ of the landscape. 
+Surprisingly, they are not. This example below is actually showing the very far _left_ of the landscape.
 
 <a href="Lefts/Left1.mandart" download="Left1.mandart">Click here to download</a><br>
 !["Left1"](Lefts/Left1.png)
@@ -190,7 +190,7 @@ Surprisingly, they are not. This example below is actually showing the very far 
 
 - See all [Rectangles](Rectangles/index.md)
 
-These are taken from the Rectangles region. 
+These are taken from the Rectangles region.
 
 ![Rectangles](Rectangles/Rectangles.png)
 
@@ -216,7 +216,7 @@ These are taken from the Rounds region.
 
 - See all [Seahorses](Seahorses/index.md)
 
-These are taken from the Seahorses region. 
+These are taken from the Seahorses region.
 
 ![Seahorses](Seahorses/Seahorses.png)
 
@@ -229,7 +229,7 @@ These are taken from the Seahorses region.
 
 - See all [Spirals](Spirals/index.md)
 
-These are taken from the Spirals region. 
+These are taken from the Spirals region.
 
 ![Spirals](Spirals/Spirals.png)
 
@@ -242,7 +242,7 @@ These are taken from the Spirals region.
 
 - See all [Swirls](Swirls/index.md)
 
-These are taken from the Swirls region. 
+These are taken from the Swirls region.
 
 ![Swirls](Swirls/Swirls.png)
 
@@ -255,7 +255,7 @@ These are taken from the Swirls region.
 
 - See all [Tops](Tops/index.md)
 
-These are taken from the Tops region. 
+These are taken from the Tops region.
 
 ![Tops](Tops/Tops.png)
 
@@ -336,4 +336,3 @@ No image available
 
 <a href="Seahorse.mandart" download="Seahorse.mandart">Click here to download</a><br>
 !["Seahorse"](Seahorse.png)
-

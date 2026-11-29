@@ -108,22 +108,22 @@ struct ArtImage {
     var dIter = 0.0
     var gGML = 0.0
     var gGL = 0.0
-    
+
     var fIter = [[Double]](repeating: [Double](repeating: 0.0, count: imageHeight), count: imageWidth)
-    
+
     var fIterLeft = [Double](repeating: 0.0, count: imageHeight)
     var fIterRight = [Double](repeating: 0.0, count: imageHeight)
     var fIterMinLeft = 0.0
     var fIterMinRight = 0.0
-    
+
     var fIterBottom = [Double](repeating: 0.0, count: imageWidth)
     var fIterTop = [Double](repeating: 0.0, count: imageWidth)
     var fIterMinBottom = 0.0
     var fIterMinTop = 0.0
-    
+
     var fIterMins = [Double](repeating: 0.0, count: 4)
     var fIterMin = 0.0
-    
+
     var p = 0.0
     var test1 = 0.0
     var test2 = 0.0
@@ -187,7 +187,7 @@ struct ArtImage {
       fIterBottom[u] = fIter[u][0]
       fIterTop[u] = fIter[u][imageHeight - 1]
     } // end second for u
-    
+
     for v in 0 ... imageHeight - 1 {
       fIterLeft[v] = fIter[0][v]
       fIterRight[v] = fIter[imageWidth - 1][v]
@@ -197,17 +197,17 @@ struct ArtImage {
     fIterMinRight = fIterRight.min()!
     fIterMinBottom = fIterBottom.min()!
     fIterMinTop = fIterTop.min()!
-    
+
     fIterMins = [fIterMinLeft, fIterMinRight, fIterMinBottom, fIterMinTop]
     fIterMin = fIterMins.min()!
-    
+
     print("fIterMinLeft", fIterMinLeft)
     print("fIterMinRight", fIterMinRight)
     print("fIterMinBottom", fIterMinBottom)
     print("fIterMinTop", fIterMinTop)
     print("")
     print("fIterMin", fIterMin)
-    
+
 
     fIterMin = fIterMin - shapeInputs.dFIterMin
 
@@ -493,8 +493,8 @@ struct ArtImage {
     let yStarting = 0
     let width: Int = imageWidth
     let height: Int = imageHeight
- /*   
-//  zzzzzzzzzzzzzzzzzzzzzzzz  Our code for finding max slope   
+ /*
+//  zzzzzzzzzzzzzzzzzzzzzzzz  Our code for finding max slope
 
     var fIterGlobalCenter = [Double]()
     var fIterGlobalNeighbors = [[Double]]()
@@ -504,38 +504,38 @@ struct ArtImage {
     var dFIterGlobalMax = 0.0
     var u = 0
     var v = 0
-        
-        
+
+
  //       print()
  //      print("fIterGlobalCenter", fIterGlobalCenter)
-        
+
         for v in 1...(imageHeight - 1)  {
           for u in 1...(imageHeight - 1) {
-        
+
         fIterGlobalCenter = [Double(u), Double(v), fIterGlobal[u][v]]
 
         fIterGlobalNeighbors = [
-        [Double(u), Double(v+1), fIterGlobal[u][v+1]], 
-        [Double(u), Double(v-1), fIterGlobal[u][v-1]], 
-        [Double(u+1), Double(v), fIterGlobal[u+1][v]], 
-        [Double(u-1), Double(v), fIterGlobal[u-1][v]], 
+        [Double(u), Double(v+1), fIterGlobal[u][v+1]],
+        [Double(u), Double(v-1), fIterGlobal[u][v-1]],
+        [Double(u+1), Double(v), fIterGlobal[u+1][v]],
+        [Double(u-1), Double(v), fIterGlobal[u-1][v]],
         ]
-        
+
         fIterGlobalNeighborsSorted = fIterGlobalNeighbors.sorted(){ $0[2] > $1[2] }
-        
+
         if (fIterGlobalCenter[2] == iterationsMax) || (fIterGlobalNeighborsSorted[0][2] == iterationsMax){
           break
         }
-                
+
         fIterGlobalNeighborsMax = fIterGlobalNeighborsSorted[0]
-        
+
         if fIterGlobalNeighborsMax[2] > fIterGlobalCenter[2] {
           dFIterGlobal = fIterGlobalNeighborsMax[2] - fIterGlobalCenter[2]
           if dFIterGlobal > dFIterGlobalMax {
             dFIterGlobalMax = dFIterGlobal
           }
-          } 
-        
+          }
+
   //      print()
    //     print("fIterGlobalCenter", fIterGlobalCenter)
   //      print("dFIterGlobal", dFIterGlobal)
@@ -544,19 +544,19 @@ struct ArtImage {
 //        print(fIterGlobalNeighborsSorted)
 //        print("fIterGlobalNeighborsSorted[0][2]", fIterGlobalNeighborsSorted[0][2])
  //       print("fIterGlobalNeighborsMax", fIterGlobalNeighborsMax)
-        
+
         } // end u
         } // end v
-        
+
         print()
         print("dFIterGlobalMax", dFIterGlobalMax)
-        
+
 
 
 
 //  zzzzzzzzzzzzzzzzzzzzzzzz  Our code for finding max slope
 */
-/*    
+/*
  // xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx   Our code for finding flow path.
 
     var fIterGlobalPresent = [Double]()
@@ -567,45 +567,45 @@ struct ArtImage {
     var u = 417
     var v = 997
     var distance = 0.0
-        
+
         fIterGlobalPresent = [distance, Double(u), Double(v), fIterGlobal[u][v]]
         print()
         print("fIterGlobalPresent", fIterGlobalPresent)
-        
+
         repeat  {
-        
+
         // Find the location of the neighbor with the max value of fIterGlobal.
 
         fIterGlobalNeighbors = [
-        [distance, Double(u), Double(v+1), fIterGlobal[u][v+1]], 
-        [distance, Double(u), Double(v-1), fIterGlobal[u][v-1]], 
-        [distance, Double(u+1), Double(v), fIterGlobal[u+1][v]], 
-        [distance, Double(u-1), Double(v), fIterGlobal[u-1][v]], 
-        
-        [distance, Double(u+1), Double(v+2), fIterGlobal[u+1][v+2]], 
+        [distance, Double(u), Double(v+1), fIterGlobal[u][v+1]],
+        [distance, Double(u), Double(v-1), fIterGlobal[u][v-1]],
+        [distance, Double(u+1), Double(v), fIterGlobal[u+1][v]],
+        [distance, Double(u-1), Double(v), fIterGlobal[u-1][v]],
+
+        [distance, Double(u+1), Double(v+2), fIterGlobal[u+1][v+2]],
         [distance, Double(u+1), Double(v-2), fIterGlobal[u+1][v-2]],
-        [distance, Double(u-1), Double(v+2), fIterGlobal[u-1][v+2]], 
-        [distance, Double(u-1), Double(v-2), fIterGlobal[u-1][v-2]], 
-        [distance, Double(u+2), Double(v+1), fIterGlobal[u+2][v+1]], 
+        [distance, Double(u-1), Double(v+2), fIterGlobal[u-1][v+2]],
+        [distance, Double(u-1), Double(v-2), fIterGlobal[u-1][v-2]],
+        [distance, Double(u+2), Double(v+1), fIterGlobal[u+2][v+1]],
         [distance, Double(u+2), Double(v-1), fIterGlobal[u+2][v-1]],
-        [distance, Double(u-2), Double(v+1), fIterGlobal[u-2][v+1]], 
+        [distance, Double(u-2), Double(v+1), fIterGlobal[u-2][v+1]],
         [distance, Double(u-2), Double(v-1), fIterGlobal[u-2][v-1]]
         ]
-        
+
         fIterGlobalNeighborsSorted = fIterGlobalNeighbors.sorted { $0[3] > $1[3] }
-        
+
         fIterGlobalNeighborsMax = fIterGlobalNeighborsSorted[0]
-        
+
         if fIterGlobalNeighborsMax[3] > fIterGlobalPresent[3] {
           dFIterGlobal = fIterGlobalNeighborsMax[3] - fIterGlobalPresent[3]
           distance = distance + 2
           u = Int(fIterGlobalNeighborsMax[1])
           v = Int(fIterGlobalNeighborsMax[2])
-          fIterGlobalPresent = fIterGlobalNeighborsMax 
+          fIterGlobalPresent = fIterGlobalNeighborsMax
           } else {
             break
           }
-        
+
         print()
         print("fIterGlobalPresent", fIterGlobalPresent)
         print("dFIterGlobal", dFIterGlobal)
@@ -614,15 +614,15 @@ struct ArtImage {
 //        print(fIterGlobalNeighborsSorted)
 //        print("fIterGlobalNeighborsSorted[0][2]", fIterGlobalNeighborsSorted[0][2])
  //       print("fIterGlobalNeighborsMax", fIterGlobalNeighborsMax)
-        
+
         } while dFIterGlobal > 0.0
-   
-   
+
+
     // xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  Our code for finding flow path
 */
-      
+
     // yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy ChatGPT
-      
+
  /*     From ChatGPT:
    let array1 = [1, 2, 2.7]
 let array2 = [3, 7, 42.1]
@@ -644,8 +644,8 @@ print(sortedArrayDescending)
 */
 
 
- 
- 
+
+
 
     // iterate over all rows for the entire height of the square
     for v in 0 ... (height - 1) {

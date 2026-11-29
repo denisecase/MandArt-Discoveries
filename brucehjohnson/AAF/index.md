@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAF region. 
+These are taken from the AAF region.
 
 ![AAF](AAF.png)
 
@@ -37,4 +37,3 @@ This spiral has three arms. Embedded in each arm is one of the following areas. 
 
 <a href="AAF4.mandart" download="AAF4.mandart">Click here to download</a><br>
 !["AAF4"](AAF4.png)
-

@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the AAG region. 
+These are taken from the AAG region.
 
 ![AAG](AAG.png)
 
@@ -25,4 +25,3 @@ These are taken from the AAG region.
 
 <a href="AAG2.mandart" download="AAG2.mandart">Click here to download</a><br>
 !["AAG2"](AAG2.png)
-

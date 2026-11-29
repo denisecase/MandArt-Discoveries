@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the brucehjohnson/MAPPED/Hb10 region. 
+These are taken from the brucehjohnson/MAPPED/Hb10 region.
 
 
 ## AAG
@@ -41,4 +41,3 @@ Not available for download
 
 <a href="Frame28.mandart" download="Frame28.mandart">Click here to download</a><br>
 !["Frame28"](Frame28.png)
-

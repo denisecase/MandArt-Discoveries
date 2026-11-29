@@ -10,7 +10,7 @@ Discoveries folder:
 
 -----
 
-These are taken from the n_00 region. 
+These are taken from the n_00 region.
 
 -----
 
