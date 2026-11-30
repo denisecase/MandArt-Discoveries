@@ -166,15 +166,15 @@ The original map image remains authoritative for geometry.
 
 ## Annotations
 
-[.annotations/annotations.md](https://github.com/denisecase/MandArt-Discoveries/blob/main/.annotations/annotations.md)
+[.annotations/annotations.md](.annotations/annotations.md)
 
 ## Changelog
 
-[CHANGELOG.md](https://github.com/denisecase/MandArt-Discoveries/blob/main/CHANGELOG.md)
+[CHANGELOG.md](CHANGELOG.md)
 
 ## Citation
 
-[CITATION.cff](https://github.com/denisecase/MandArt-Discoveries/blob/main/CITATION.cff)
+[CITATION.cff](CITATION.cff)
 
 ## Code of Conduct
 
@@ -200,7 +200,7 @@ please visit our [GitHub Discussions](https://github.com/denisecase/MandArt-Disc
 
 Software and catalog tooling in this repository are licensed
 under the
-[MIT License](https://github.com/denisecase/MandArt-Discoveries/blob/main/LICENSE).
+[MIT License](LICENSE).
 
 Artwork and artistic discoveries are copyrighted by their respective
 creators.
