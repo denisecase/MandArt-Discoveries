@@ -136,7 +136,7 @@ Explorers can search forever and still find new things.
 ## Discovery Catalogs
 
 - [Enhanced Discovery Catalog](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/generated/catalog/catalog.json)
-- [Gallery Catalog](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/generated/catalog/gallery-catalog.json)
+- [Gallery Catalog](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/generated/catalog/catalog.json)
 - [Catalog Diagnostics](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/generated/catalog/diagnostics.json)
 - [Catalog Generation Tooling](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/docs/catalog-tooling.md)
 - [Web Integration Contract](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/docs/catalog-integration.md)

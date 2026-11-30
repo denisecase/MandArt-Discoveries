@@ -11,6 +11,12 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Restored
+
+- Restored Bruce H. Johnson's historical AAD collection: four definitions and
+  their original artwork, with attribution, historical context, repaired links,
+  and AAD collection metadata separate from the computed Ga01 center region.
+
 ### Changed
 
 - Removed 88 byte-identical definition copies in favor of unambiguous named
@@ -159,6 +165,6 @@ git push origin :refs/tags/vX.Y.Z
 ## Links
 
 [Unreleased]: https://github.com/denisecase/MandArt-Discoveries/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/denisecase/MandArt-Discoveries/releases/tag/v0.1.0
+[1.0.0]: https://github.com/denisecase/MandArt-Discoveries/releases/tag/v1.0.0
 
 <!-- markdownlint-enable MD024 -->

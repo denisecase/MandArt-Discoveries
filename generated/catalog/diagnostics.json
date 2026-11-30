@@ -1,16 +1,16 @@
 {
   "counts": {
-    "definitions": 297,
-    "images": 350,
-    "images_without_definition": 119,
-    "jpeg_named_png": 118,
-    "legacy_entries": 297,
+    "definitions": 301,
+    "images": 355,
+    "images_without_definition": 120,
+    "jpeg_named_png": 122,
+    "legacy_entries": 301,
     "mapped_definitions": 114,
     "mapped_regions": 15,
     "missing_images": 66,
-    "pairs": 231,
-    "unique_definition_contents": 129,
-    "unique_image_contents": 145
+    "pairs": 235,
+    "unique_definition_contents": 133,
+    "unique_image_contents": 148
   },
   "diagnostics": [
     {
@@ -144,6 +144,34 @@
       "detail": "image/jpeg",
       "paths": [
         "brucehjohnson/AAC/AAC2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAD/AAD1.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAD/AAD2.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAD/AAD3.png"
+      ]
+    },
+    {
+      "code": "extension-media-mismatch",
+      "detail": "image/jpeg",
+      "paths": [
+        "brucehjohnson/AAD/AAD4.png"
       ]
     },
     {
@@ -1566,6 +1594,13 @@
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
+        "brucehjohnson/AAD/AAE.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
         "brucehjohnson/AAE/AAE.png"
       ]
     },
@@ -2222,6 +2257,7 @@
       "code": "repeated-filename",
       "detail": "AAE.png",
       "paths": [
+        "brucehjohnson/AAD/AAE.png",
         "brucehjohnson/AAE/AAE.png",
         "brucehjohnson/MAPPED/Id11/AAE.png",
         "brucehjohnson/_/AAE.png"

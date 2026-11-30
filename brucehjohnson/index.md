@@ -46,15 +46,12 @@ Then click "Raw", then from Safari menu, File / Save As...
 
 ## [AAD](AAD/index.md)
 
-- See all [AAD](AAD/index.md)
+- See all [AAD discoveries and collection history](AAD/index.md).
 
-These are taken from the AAD region.
+Bruce H. Johnson's historical AAD collection has been restored from repository
+history. AAD remains its collection label; the computed center region is Ga01.
 
-![AAD](AAD/AAD.png)
-
-<a href="AAD/AAD1.mandart" download="AAD1.mandart">Click here to download</a><br>
-Then click "Raw", then from Safari menu, File / Save As...
-!["AAD1"](AAD/AAD1.png)
+![AAD1](AAD/AAD1.png)
 
 ## [AAE](AAE/index.md)
 
@@ -160,7 +157,8 @@ These are taken from the Lefts region.
 ![Lefts](Lefts/Lefts.png)
 
 The "Left" examples (see the one shown below), may look like the main Mandlebrot set.
-Surprisingly, they are not. This example below is actually showing the very far _left_ of the landscape.
+Surprisingly, they are not.
+This example below is actually showing the very far _left_ of the landscape.
 
 <a href="Lefts/Left1.mandart" download="Left1.mandart">Click here to download</a><br>
 !["Left1"](Lefts/Left1.png)
@@ -240,7 +238,7 @@ These are taken from the Tops region.
 
 ### MandArt 2
 
-<a href="MandArt2.mandart" download="MandArt2.mandart">Click here to download</a><br>
+<a href="MandArt2..mandart" download="MandArt2.mandart">Click here to download</a><br>
 !["MandArt2"](MandArt2.png)
 
 ### MandArt 3
@@ -300,5 +298,5 @@ No image available
 
 ### Sea Horse
 
-<a href="Seahorse.mandart" download="Seahorse.mandart">Click here to download</a><br>
+<a href="Seahorses/Seahorse.mandart" download="Seahorse.mandart">Click here to download</a><br>
 !["Seahorse"](Seahorses/Seahorse.png)
