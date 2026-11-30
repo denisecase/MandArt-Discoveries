@@ -196,11 +196,20 @@ please visit our [GitHub Discussions](https://github.com/denisecase/MandArt-Disc
 
 - [Documentation](https://denisecase.github.io/MandArt-Discoveries/)
 
+## License
+
+Software and catalog tooling in this repository are licensed
+under the
+[MIT License](https://github.com/denisecase/MandArt-Discoveries/blob/main/LICENSE).
+
+Artwork and artistic discoveries are copyrighted by their respective
+creators.
+
 ## See Also
 
 - [Mandelmap (Poster)](https://www.mandelmap.com/)
 - [Mandelbrot Set (Wikipedia)](https://en.wikipedia.org/wiki/Mandelbrot_set)
-- [The Hardest Trip - Mandelbrot Zoom (YouTube](https://www.youtube.com/watch?v=LhOSM6uCWxk) and others from [Maths Town](https://www.youtube.com/@MathsTown)
+- [The Hardest Trip - Mandelbrot Zoom (YouTube)](https://www.youtube.com/watch?v=LhOSM6uCWxk) and others from [Maths Town](https://www.youtube.com/@MathsTown)
 
 ## Source
 
@@ -211,4 +220,4 @@ please visit our [GitHub Discussions](https://github.com/denisecase/MandArt-Disc
 
 ---
 
-(c) 2020-2026 All rights reserved
+Original artwork © 2020–2026. All rights reserved.
