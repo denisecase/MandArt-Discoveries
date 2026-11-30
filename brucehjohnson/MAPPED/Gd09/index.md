@@ -8,16 +8,12 @@ Discoveries folder:
 
 - [MandArt-Discoveries/brucehjohnson](https://github.com/denisecase/MandArt-Discoveries/tree/main/brucehjohnson)
 
------
-
 These are taken from the brucehjohnson/MAPPED/Gd09 region.
-
 
 ## Frame55
 
 <a href="Frame55.mandart" download="Frame55.mandart">Click here to download</a><br>
 !["Frame55"](Frame55.png)
-
 
 ## Frame55_1
 

@@ -118,10 +118,13 @@ Geometry follows original MandArtMap.png; boundary ownership is an explicit
 implementation convention documented in [catalog tooling](catalog-tooling.md).
 Only exponent 2 is mapped; absent `mandPowerReal` is labeled `legacy-default-2`.
 Statuses are `mapped`, `outside-extent`, `unsupported-exponent`,
-`invalid-parameters`, or `excluded-source-folder`. Hemisphere is `upper`, `lower`,
-`axis`, or null. `DbError2_90268339044` is not a standard assigned region.
+`invalid-parameters`, or `excluded-source-folder`.
+Hemisphere is `upper`, `lower`,
+`axis`, or null. `DbError2_90268339044`
+is not a standard assigned region.
 
-Every `numeric_parameters` value is the exact original JSON numeric token string,
+Every `numeric_parameters` value is the exact
+original JSON numeric token string,
 including exponent spelling, trailing zeroes, and negative zero. `definition_tree`
 recursively preserves unknown fields with unambiguous typed nodes:
 
@@ -134,9 +137,12 @@ recursively preserves unknown fields with unambiguous typed nodes:
 {type: "object", value: mapping of original field names to nodes}
 ```
 
-Do not use JavaScript Number to round-trip exact definitions. Approximate display
-coordinates are acceptable for drawing; retain exact values and fetch original
-bytes for engine input or download. Parse errors keep the asset URL and hash,
+Do not use JavaScript Number to round-trip exact definitions.
+Approximate display
+coordinates are acceptable for drawing;
+retain exact values and fetch original
+bytes for engine input or download.
+Parse errors keep the asset URL and hash,
 with null parsed tree/location and a diagnostic.
 
 ## Images and Gallery behavior
@@ -147,20 +153,28 @@ thumbnail
 ```
 
 Statuses are `same-directory-stem`, `explicit`, `ambiguous`, `missing`, and
-`invalid-explicit`. A unique same-directory exact-stem image is a path-based
-association, not visual verification. Maintainer-specified `image_associations`
+`invalid-explicit`.
+A unique same-directory exact-stem image is a path-based
+association, not visual verification.
+Maintainer-specified `image_associations`
 in config override matching and retain the configuration path as evidence.
 Missing explicit targets are diagnosed without silently selecting a replacement.
 
-Use explicit URLs. Never construct `${name}.png`, select the first ambiguous
-candidate, or rename images in the consumer. PNG/JPEG type is determined from
-actual bytes; extension mismatches are diagnostics, not conversions. Images without
-definitions remain assets and may be resources or collection illustrations.
+Use explicit URLs.
+Never construct `${name}.png`, select the first ambiguous
+candidate, or rename images in the consumer.
+PNG/JPEG type is determined from
+actual bytes; extension mismatches are diagnostics,
+not conversions.
+Images without definitions remain assets
+and may be resources or collection illustrations.
 
 Unclassified entries stay visible; missing thumbnails get a neutral placeholder
 while preserving the definition action. Gallery grouping by definition SHA-256 is
-optional presentation behavior: retain every member ID, path, association,
-attribution, and per-occurrence classification. Do not silently merge labels.
+optional presentation behavior:
+retain every member ID, path, association,
+attribution, and per-occurrence classification.
+Do not silently merge labels.
 
 ## Migration from 1.0.0
 

@@ -8,11 +8,7 @@ Discoveries folder:
 
 - [MandArt-Discoveries/brucehjohnson](https://github.com/denisecase/MandArt-Discoveries/tree/main/brucehjohnson)
 
------
-
 These are taken from the J_10 region.
-
------
 
 ## AAA1
 

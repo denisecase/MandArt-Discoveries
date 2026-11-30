@@ -8,15 +8,11 @@ Discoveries folder:
 
 - [MandArt-Discoveries/brucehjohnson](https://github.com/denisecase/MandArt-Discoveries/tree/main/brucehjohnson)
 
------
-
 These are taken from the Dragons region.
 
 ![Dragons](Dragons.png)
 
------
-
-##  Dragon1
+## Dragon1
 
 <a href="Dragon1.mandart" download="Dragon1.mandart">Click here to download</a><br>
 !["Dragon1"](Dragon1.png)

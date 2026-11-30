@@ -7,7 +7,7 @@ assignees: denisecase
 
 ---
 
-### Sharing My MandArt Discovery
+# Sharing My MandArt Discovery
 
 Welcome! To contribute, please:
 
@@ -16,7 +16,7 @@ Welcome! To contribute, please:
 
 We group documents by user. If you don't offer a username, we'll organize it under "unknown".
 
-### Checklist
+## Checklist
 
 Please check the 3 boxes below by adding a X between the braces.
 It'll look like `[X]`:

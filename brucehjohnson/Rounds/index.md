@@ -8,13 +8,9 @@ Discoveries folder:
 
 - [MandArt-Discoveries/brucehjohnson](https://github.com/denisecase/MandArt-Discoveries/tree/main/brucehjohnson)
 
------
-
 These are taken from the Rounds region.
 
 ![Rounds](Rounds.png)
-
------
 
 ## Round
 

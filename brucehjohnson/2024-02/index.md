@@ -8,8 +8,6 @@ Discoveries folder:
 
 - [MandArt-Discoveries/brucehjohnson](https://github.com/denisecase/MandArt-Discoveries/tree/main/brucehjohnson)
 
------
-
 ## Various
 
 !["10Swirl0Frame"](10Swirl0Frame.png)

@@ -13,7 +13,6 @@ It has Mini-Mands, swirls, and regions that look like bull's-eyes.
 
 ## Topics
 
-
 ### Background
 
 - <doc:B0-Background>
