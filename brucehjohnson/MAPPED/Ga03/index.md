@@ -38,4 +38,4 @@ These are taken from the brucehjohnson/MAPPED/Ga03 region.
 ## Seahorses
 
 Not available for download
-!["Seahorses"](Seahorses.png)
+!["Seahorses"](../../Seahorses/Seahorses.png)

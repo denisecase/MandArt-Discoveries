@@ -17,8 +17,8 @@ These are taken from the brucehjohnson/MAPPED/Hc11 region.
 
 ## Round1
 
-<a href="Round1.mandart" download="Round1.mandart">Click here to download</a><br>
-!["Round1"](Round1.png)
+<a href="../../Rounds/Round1.mandart" download="Round1.mandart">Click here to download</a><br>
+!["Round1"](../../Rounds/Round1.png)
 
 ## Rounds
 

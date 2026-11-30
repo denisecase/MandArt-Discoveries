@@ -19,6 +19,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Removed 19 redundant auxiliary definitions and nine duplicate images in favor
+  of their original form directories; repaired ten links and removed two obsolete
+  explicit image associations. Retained original form-directory filenames,
+  distinct artwork, and both contributor-specific DMC1 occurrences.
 - Consolidated repeated examples around the original `Examplesstashed/ExamplesMail`
   source and retained contributor-root examples: removed 53 byte-identical
   definitions and 47 duplicate images, and repaired 49 link destinations.

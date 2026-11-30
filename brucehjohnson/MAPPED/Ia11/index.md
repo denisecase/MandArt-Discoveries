@@ -13,7 +13,7 @@ These are taken from the brucehjohnson/MAPPED/Ia11 region.
 ## AAB
 
 Not available for download
-!["AAB"](AAB.png)
+!["AAB"](../../Tops/Tops.png)
 
 ## AAB1
 
@@ -52,10 +52,10 @@ Not available for download
 
 ## Top1
 
-<a href="Top1.mandart" download="Top1.mandart">Click here to download</a><br>
-!["Top1"](Top1.png)
+<a href="../../Tops/Top1.mandart" download="Top1.mandart">Click here to download</a><br>
+!["Top1"](../../Tops/Top1.png)
 
 ## Tops
 
 Not available for download
-!["Tops"](Tops.png)
+!["Tops"](../../Tops/Tops.png)

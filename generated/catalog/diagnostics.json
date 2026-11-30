@@ -1,14 +1,14 @@
 {
   "counts": {
-    "definitions": 159,
-    "images": 172,
-    "images_without_definition": 41,
-    "jpeg_named_png": 67,
-    "legacy_entries": 159,
-    "mapped_definitions": 9,
-    "mapped_regions": 5,
-    "missing_images": 26,
-    "pairs": 133,
+    "definitions": 140,
+    "images": 163,
+    "images_without_definition": 35,
+    "jpeg_named_png": 62,
+    "legacy_entries": 140,
+    "mapped_definitions": 3,
+    "mapped_regions": 3,
+    "missing_images": 12,
+    "pairs": 128,
     "unique_definition_contents": 133,
     "unique_image_contents": 148
   },
@@ -360,28 +360,7 @@
       "code": "extension-media-mismatch",
       "detail": "image/jpeg",
       "paths": [
-        "brucehjohnson/MAPPED/Hc11/Round1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Top1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
         "brucehjohnson/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Rectangle5.png"
       ]
     },
     {
@@ -437,20 +416,6 @@
       "code": "extension-media-mismatch",
       "detail": "image/jpeg",
       "paths": [
-        "brucehjohnson/Spiral.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Spiral1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
         "brucehjohnson/Spirals/Spiral.png"
       ]
     },
@@ -488,41 +453,6 @@
       "paths": [
         "brucehjohnson/Rectangle1.png",
         "brucehjohnson/Rectangles/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/G_10/Top1.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/P_01/Diamond3.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/Q_05/Rectangle5.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/p_00/Spiral.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/p_00/Spiral1.mandart"
       ]
     },
     {
@@ -571,34 +501,6 @@
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
-        "brucehjohnson/MAPPED/Hc11/Round.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Top copy.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Top.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Top1 copy.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
         "brucehjohnson/MAPPED/Id11/Frame611.mandart"
       ]
     },
@@ -634,42 +536,7 @@
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
-        "brucehjohnson/_/Round.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/_/Top.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
         "denisecase/DMC1.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "working/to-be-resorted/G_10/Top.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "working/to-be-resorted/P_01/Diamond.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "working/to-be-resorted/Q_05/Rectangle5copy.mandart"
       ]
     },
     {
@@ -809,27 +676,6 @@
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
-        "brucehjohnson/MAPPED/Ga03/Seahorses.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/AAB.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Tops.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
         "brucehjohnson/MAPPED/Id11/AAA.png"
       ]
     },
@@ -852,13 +698,6 @@
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
         "brucehjohnson/MAPPED/Id11/AAF.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/MAPPED_NOT/AAJ.png"
       ]
     },
     {
@@ -928,20 +767,6 @@
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
-        "brucehjohnson/Spiral.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/Spiral1.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
         "brucehjohnson/Spirals/Spirals.png"
       ]
     },
@@ -969,14 +794,6 @@
     },
     {
       "code": "repeated-filename",
-      "detail": "AAB.png",
-      "paths": [
-        "brucehjohnson/AAB/AAB.png",
-        "brucehjohnson/MAPPED/Ia11/AAB.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
       "detail": "AAE.png",
       "paths": [
         "brucehjohnson/AAD/AAE.png",
@@ -994,161 +811,10 @@
     },
     {
       "code": "repeated-filename",
-      "detail": "AAJ.png",
-      "paths": [
-        "brucehjohnson/AAJ/AAJ.png",
-        "brucehjohnson/MAPPED_NOT/AAJ.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
       "detail": "DMC1.mandart",
       "paths": [
         "brucehjohnson/DMC1.mandart",
         "denisecase/DMC1.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Diamond.mandart",
-      "paths": [
-        "brucehjohnson/Diamonds/Diamond.mandart",
-        "working/to-be-resorted/P_01/Diamond.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Diamond3.mandart",
-      "paths": [
-        "brucehjohnson/Diamonds/Diamond3.mandart",
-        "working/to-be-resorted/P_01/Diamond3.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Seahorses.png",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga03/Seahorses.png",
-        "brucehjohnson/Seahorses/Seahorses.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Round.mandart",
-      "paths": [
-        "brucehjohnson/MAPPED/Hc11/Round.mandart",
-        "brucehjohnson/Rounds/Round.mandart",
-        "brucehjohnson/_/Round.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Round1.mandart",
-      "paths": [
-        "brucehjohnson/MAPPED/Hc11/Round1.mandart",
-        "brucehjohnson/Rounds/Round1.mandart",
-        "brucehjohnson/_/Round1.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Round1.png",
-      "paths": [
-        "brucehjohnson/MAPPED/Hc11/Round1.png",
-        "brucehjohnson/Rounds/Round1.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Top.mandart",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Top.mandart",
-        "brucehjohnson/Tops/Top.mandart",
-        "brucehjohnson/_/Top.mandart",
-        "working/to-be-resorted/G_10/Top.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Top1.mandart",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Top1.mandart",
-        "brucehjohnson/Tops/Top1.mandart",
-        "brucehjohnson/_/Top1.mandart",
-        "working/to-be-resorted/G_10/Top1.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Top1.png",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Top1.png",
-        "brucehjohnson/Tops/Top1.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Tops.png",
-      "paths": [
-        "brucehjohnson/MAPPED/Ia11/Tops.png",
-        "brucehjohnson/Tops/Tops.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Rectangle5.mandart",
-      "paths": [
-        "brucehjohnson/Rectangle5.mandart",
-        "brucehjohnson/Rectangles/Rectangle5.mandart",
-        "working/to-be-resorted/Q_05/Rectangle5.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Rectangle5.png",
-      "paths": [
-        "brucehjohnson/Rectangle5.png",
-        "brucehjohnson/Rectangles/Rectangle5.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Rectangle5copy.mandart",
-      "paths": [
-        "brucehjohnson/Rectangles/Rectangle5copy.mandart",
-        "working/to-be-resorted/Q_05/Rectangle5copy.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Spiral.png",
-      "paths": [
-        "brucehjohnson/Spiral.png",
-        "brucehjohnson/Spirals/Spiral.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Spiral1.png",
-      "paths": [
-        "brucehjohnson/Spiral1.png",
-        "brucehjohnson/Spirals/Spiral1.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Spiral.mandart",
-      "paths": [
-        "brucehjohnson/Spirals/Spiral.mandart",
-        "working/to-be-resorted/p_00/Spiral.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Spiral1.mandart",
-      "paths": [
-        "brucehjohnson/Spirals/Spiral1.mandart",
-        "working/to-be-resorted/p_00/Spiral1.mandart"
       ]
     }
   ],

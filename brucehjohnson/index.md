@@ -293,7 +293,7 @@ No image available
 
 ### Rectangle 5
 
-<a href="Rectangle5.mandart" download="Rectangle5.mandart">Click here to download</a><br>
+<a href="Rectangles/Rectangle5.mandart" download="Rectangle5.mandart">Click here to download</a><br>
 No image available
 
 ### Sea Horse

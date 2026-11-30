@@ -27,10 +27,10 @@ These are taken from the G_10 region.
 
 ## Top
 
-<a href="Top.mandart" download="Top.mandart">Click here to download</a><br>
+<a href="../../../brucehjohnson/Tops/Top.mandart" download="Top.mandart">Click here to download</a><br>
 Original image unavailable in the repository (`Top.png`).
 
 ## Top1
 
-<a href="Top1.mandart" download="Top1.mandart">Click here to download</a><br>
+<a href="../../../brucehjohnson/Tops/Top1.mandart" download="Top1.mandart">Click here to download</a><br>
 !["Top1"](../../../brucehjohnson/Tops/Top1.png)
