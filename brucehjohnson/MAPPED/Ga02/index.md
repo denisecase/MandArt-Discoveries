@@ -12,43 +12,43 @@ These are taken from the brucehjohnson/MAPPED/Ga02 region.
 
 ## ExamplesMailMamdArt06
 
-<a href="ExamplesMailMamdArt06.mandart" download="ExamplesMailMamdArt06.mandart">Click here to download</a><br>
-!["ExamplesMailMamdArt06"](ExamplesMailMamdArt06.png)
+<a href="../../Examplesstashed/ExamplesMail/MamdArt%206.mandart" download="ExamplesMailMamdArt06.mandart">Click here to download</a><br>
+!["ExamplesMailMamdArt06"](../../Examplesstashed/ExamplesMail/MamdArt%206.png)
 
 ## ExamplesMailMandArt01
 
-<a href="ExamplesMailMandArt01.mandart" download="ExamplesMailMandArt01.mandart">Click here to download</a><br>
-!["ExamplesMailMandArt01"](ExamplesMailMandArt01.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%201.mandart" download="ExamplesMailMandArt01.mandart">Click here to download</a><br>
+!["ExamplesMailMandArt01"](../../Examplesstashed/ExamplesMail/MandArt%201.png)
 
 ## ExamplesMailMandArt02
 
-<a href="ExamplesMailMandArt02.mandart" download="ExamplesMailMandArt02.mandart">Click here to download</a><br>
-!["ExamplesMailMandArt02"](ExamplesMailMandArt02.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%202.mandart" download="ExamplesMailMandArt02.mandart">Click here to download</a><br>
+!["ExamplesMailMandArt02"](../../Examplesstashed/ExamplesMail/MandArt%202.png.png)
 
 ## ExamplesMailMandArt03
 
-<a href="ExamplesMailMandArt03.mandart" download="ExamplesMailMandArt03.mandart">Click here to download</a><br>
-!["ExamplesMailMandArt03"](ExamplesMailMandArt03.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%203.mandart" download="ExamplesMailMandArt03.mandart">Click here to download</a><br>
+!["ExamplesMailMandArt03"](../../Examplesstashed/ExamplesMail/MandArt%203.png)
 
 ## ExamplesMailMandArt04
 
-<a href="ExamplesMailMandArt04.mandart" download="ExamplesMailMandArt04.mandart">Click here to download</a><br>
-!["ExamplesMailMandArt04"](ExamplesMailMandArt04.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%204.mandart" download="ExamplesMailMandArt04.mandart">Click here to download</a><br>
+!["ExamplesMailMandArt04"](../../Examplesstashed/ExamplesMail/MandArt%204.png)
 
 ## ExamplesMailMandArt05
 
-<a href="ExamplesMailMandArt05.mandart" download="ExamplesMailMandArt05.mandart">Click here to download</a><br>
-!["ExamplesMailMandArt05"](ExamplesMailMandArt05.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%205.mandart" download="ExamplesMailMandArt05.mandart">Click here to download</a><br>
+!["ExamplesMailMandArt05"](../../Examplesstashed/ExamplesMail/MandArt%205.png)
 
 ## ExamplesMailMandArt07
 
-<a href="ExamplesMailMandArt07.mandart" download="ExamplesMailMandArt07.mandart">Click here to download</a><br>
-!["ExamplesMailMandArt07"](ExamplesMailMandArt07.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%207.mandart" download="ExamplesMailMandArt07.mandart">Click here to download</a><br>
+!["ExamplesMailMandArt07"](../../Examplesstashed/ExamplesMail/MandArt%207.png)
 
 ## ExamplesMailMandArt08
 
-<a href="ExamplesMailMandArt08.mandart" download="ExamplesMailMandArt08.mandart">Click here to download</a><br>
-!["ExamplesMailMandArt08"](ExamplesMailMandArt08.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%208.mandart" download="ExamplesMailMandArt08.mandart">Click here to download</a><br>
+!["ExamplesMailMandArt08"](../../Examplesstashed/ExamplesMail/MandArt%208.png)
 
 ## Frame10
 
@@ -62,45 +62,45 @@ These are taken from the brucehjohnson/MAPPED/Ga02 region.
 
 ## MamdArt06
 
-<a href="MamdArt06.mandart" download="MamdArt06.mandart">Click here to download</a><br>
-!["MamdArt06"](MamdArt06.png)
+<a href="../../Examplesstashed/ExamplesMail/MamdArt%206.mandart" download="MamdArt06.mandart">Click here to download</a><br>
+!["MamdArt06"](../../Examplesstashed/ExamplesMail/MamdArt%206.png)
 
 ## MandArt01
 
-<a href="MandArt01.mandart" download="MandArt01.mandart">Click here to download</a><br>
-!["MandArt01"](MandArt01.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%201.mandart" download="MandArt01.mandart">Click here to download</a><br>
+!["MandArt01"](../../Examplesstashed/ExamplesMail/MandArt%201.png)
 
 ## MandArt02
 
-<a href="MandArt02.mandart" download="MandArt02.mandart">Click here to download</a><br>
-!["MandArt02"](MandArt02.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%202.mandart" download="MandArt02.mandart">Click here to download</a><br>
+!["MandArt02"](../../Examplesstashed/ExamplesMail/MandArt%202.png.png)
 
 ## MandArt02_1
 
 Not available for download
-!["MandArt02_1"](MandArt02_1.png)
+!["MandArt02_1"](../../Examplesstashed/ExamplesMail/MandArt%202.png.png)
 
 ## MandArt03
 
-<a href="MandArt03.mandart" download="MandArt03.mandart">Click here to download</a><br>
-!["MandArt03"](MandArt03.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%203.mandart" download="MandArt03.mandart">Click here to download</a><br>
+!["MandArt03"](../../Examplesstashed/ExamplesMail/MandArt%203.png)
 
 ## MandArt04
 
-<a href="MandArt04.mandart" download="MandArt04.mandart">Click here to download</a><br>
-!["MandArt04"](MandArt04.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%204.mandart" download="MandArt04.mandart">Click here to download</a><br>
+!["MandArt04"](../../Examplesstashed/ExamplesMail/MandArt%204.png)
 
 ## MandArt05
 
-<a href="MandArt05.mandart" download="MandArt05.mandart">Click here to download</a><br>
-!["MandArt05"](MandArt05.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%205.mandart" download="MandArt05.mandart">Click here to download</a><br>
+!["MandArt05"](../../Examplesstashed/ExamplesMail/MandArt%205.png)
 
 ## MandArt07
 
-<a href="MandArt07.mandart" download="MandArt07.mandart">Click here to download</a><br>
-!["MandArt07"](MandArt07.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%207.mandart" download="MandArt07.mandart">Click here to download</a><br>
+!["MandArt07"](../../Examplesstashed/ExamplesMail/MandArt%207.png)
 
 ## MandArt08
 
-<a href="MandArt08.mandart" download="MandArt08.mandart">Click here to download</a><br>
-!["MandArt08"](MandArt08.png)
+<a href="../../Examplesstashed/ExamplesMail/MandArt%208.mandart" download="MandArt08.mandart">Click here to download</a><br>
+!["MandArt08"](../../Examplesstashed/ExamplesMail/MandArt%208.png)

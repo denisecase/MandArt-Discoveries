@@ -245,16 +245,6 @@
     "png_path": "../../brucehjohnson/Dragons/Dragons3.png"
   },
   {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/Bhj1.mandart",
-    "name": "Bhj1",
-    "png_path": "../../brucehjohnson/Examplesstashed/Bhj1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/DMC1.mandart",
-    "name": "DMC1",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../brucehjohnson/Examplesstashed/ExamplesMail/MamdArt%206.mandart",
     "name": "MamdArt 6",
     "png_path": "../../brucehjohnson/Examplesstashed/ExamplesMail/MamdArt%206.png"
@@ -267,7 +257,7 @@
   {
     "mandart_url": "../../brucehjohnson/Examplesstashed/ExamplesMail/MandArt%202.mandart",
     "name": "MandArt 2",
-    "png_path": null
+    "png_path": "../../brucehjohnson/Examplesstashed/ExamplesMail/MandArt%202.png.png"
   },
   {
     "mandart_url": "../../brucehjohnson/Examplesstashed/ExamplesMail/MandArt%203.mandart",
@@ -300,51 +290,6 @@
     "png_path": null
   },
   {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MA.mandart",
-    "name": "MA",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MamdArt%206.mandart",
-    "name": "MamdArt 6",
-    "png_path": "../../brucehjohnson/Examplesstashed/MamdArt%206.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MandArt%201.mandart",
-    "name": "MandArt 1",
-    "png_path": "../../brucehjohnson/Examplesstashed/MandArt%201.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MandArt%202.mandart",
-    "name": "MandArt 2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MandArt%203.mandart",
-    "name": "MandArt 3",
-    "png_path": "../../brucehjohnson/Examplesstashed/MandArt%203.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MandArt%204.mandart",
-    "name": "MandArt 4",
-    "png_path": "../../brucehjohnson/Examplesstashed/MandArt%204.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MandArt%205.mandart",
-    "name": "MandArt 5",
-    "png_path": "../../brucehjohnson/Examplesstashed/MandArt%205.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MandArt%207.mandart",
-    "name": "MandArt 7",
-    "png_path": "../../brucehjohnson/Examplesstashed/MandArt%207.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/MandArt%208.mandart",
-    "name": "MandArt 8",
-    "png_path": "../../brucehjohnson/Examplesstashed/MandArt%208.png"
-  },
-  {
     "mandart_url": "../../brucehjohnson/Lefts/Left.mandart",
     "name": "Left",
     "png_path": null
@@ -363,86 +308,6 @@
     "mandart_url": "../../brucehjohnson/MAPPED/Dd01/Frame69.mandart",
     "name": "Frame69",
     "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMamdArt06.mandart",
-    "name": "ExamplesMailMamdArt06",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMamdArt06.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt01.mandart",
-    "name": "ExamplesMailMandArt01",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt01.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt02.mandart",
-    "name": "ExamplesMailMandArt02",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt02.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt03.mandart",
-    "name": "ExamplesMailMandArt03",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt03.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt04.mandart",
-    "name": "ExamplesMailMandArt04",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt04.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt05.mandart",
-    "name": "ExamplesMailMandArt05",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt05.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt07.mandart",
-    "name": "ExamplesMailMandArt07",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt07.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt08.mandart",
-    "name": "ExamplesMailMandArt08",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt08.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MamdArt06.mandart",
-    "name": "MamdArt06",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MamdArt06.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MandArt01.mandart",
-    "name": "MandArt01",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MandArt01.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MandArt02.mandart",
-    "name": "MandArt02",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MandArt02.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MandArt03.mandart",
-    "name": "MandArt03",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MandArt03.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MandArt04.mandart",
-    "name": "MandArt04",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MandArt04.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MandArt05.mandart",
-    "name": "MandArt05",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MandArt05.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MandArt07.mandart",
-    "name": "MandArt07",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MandArt07.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga02/MandArt08.mandart",
-    "name": "MandArt08",
-    "png_path": "../../brucehjohnson/MAPPED/Ga02/MandArt08.png"
   },
   {
     "mandart_url": "../../brucehjohnson/MAPPED/Hc11/Round.mandart",
@@ -483,76 +348,6 @@
     "mandart_url": "../../brucehjohnson/MAPPED/Kb02/Frame70.mandart",
     "name": "Frame70",
     "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MamdArt%206.mandart",
-    "name": "MamdArt 6",
-    "png_path": "../../brucehjohnson/MamdArt%206.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt%202.png.mandart",
-    "name": "MandArt 2.png",
-    "png_path": "../../brucehjohnson/MandArt%202.png.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt%203.mandart",
-    "name": "MandArt 3",
-    "png_path": "../../brucehjohnson/MandArt%203.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt%204.mandart",
-    "name": "MandArt 4",
-    "png_path": "../../brucehjohnson/MandArt%204.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt%205.mandart",
-    "name": "MandArt 5",
-    "png_path": "../../brucehjohnson/MandArt%205.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt%207.mandart",
-    "name": "MandArt 7",
-    "png_path": "../../brucehjohnson/MandArt%207.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt%208.mandart",
-    "name": "MandArt 8",
-    "png_path": "../../brucehjohnson/MandArt%208.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt2..mandart",
-    "name": "MandArt2.",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt3.mandart",
-    "name": "MandArt3",
-    "png_path": "../../brucehjohnson/MandArt3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt4.mandart",
-    "name": "MandArt4",
-    "png_path": "../../brucehjohnson/MandArt4.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt5.mandart",
-    "name": "MandArt5",
-    "png_path": "../../brucehjohnson/MandArt5.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt6.mandart",
-    "name": "MandArt6",
-    "png_path": "../../brucehjohnson/MandArt6.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt7.mandart",
-    "name": "MandArt7",
-    "png_path": "../../brucehjohnson/MandArt7.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MandArt8.mandart",
-    "name": "MandArt8",
-    "png_path": "../../brucehjohnson/MandArt8.png"
   },
   {
     "mandart_url": "../../brucehjohnson/Rectangle5.mandart",
@@ -997,66 +792,6 @@
   {
     "mandart_url": "../../working/to-be-resorted/p_00/Spiral1.mandart",
     "name": "Spiral1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_00/Bhj1.mandart",
-    "name": "Bhj1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_00/DMC1.mandart",
-    "name": "DMC1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_00/MA.mandart",
-    "name": "MA",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/FourSinkholes4.mandart",
-    "name": "FourSinkholes4",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MamdArt%206.mandart",
-    "name": "MamdArt 6",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MandArt%201.mandart",
-    "name": "MandArt 1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MandArt%202.mandart",
-    "name": "MandArt 2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MandArt%203.mandart",
-    "name": "MandArt 3",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MandArt%204.mandart",
-    "name": "MandArt 4",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MandArt%205.mandart",
-    "name": "MandArt 5",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MandArt%207.mandart",
-    "name": "MandArt 7",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/MandArt%208.mandart",
-    "name": "MandArt 8",
     "png_path": null
   }
 ]

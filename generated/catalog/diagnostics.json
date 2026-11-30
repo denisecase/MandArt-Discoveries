@@ -1,14 +1,14 @@
 {
   "counts": {
-    "definitions": 212,
-    "images": 219,
-    "images_without_definition": 52,
-    "jpeg_named_png": 114,
-    "legacy_entries": 212,
-    "mapped_definitions": 25,
-    "mapped_regions": 6,
-    "missing_images": 43,
-    "pairs": 169,
+    "definitions": 159,
+    "images": 172,
+    "images_without_definition": 41,
+    "jpeg_named_png": 67,
+    "legacy_entries": 159,
+    "mapped_definitions": 9,
+    "mapped_regions": 5,
+    "missing_images": 26,
+    "pairs": 133,
     "unique_definition_contents": 133,
     "unique_image_contents": 148
   },
@@ -290,13 +290,6 @@
       "code": "extension-media-mismatch",
       "detail": "image/jpeg",
       "paths": [
-        "brucehjohnson/Examplesstashed/Bhj1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
         "brucehjohnson/Examplesstashed/ExamplesMail/MamdArt 6.png"
       ]
     },
@@ -353,83 +346,6 @@
       "code": "extension-media-mismatch",
       "detail": "image/jpeg",
       "paths": [
-        "brucehjohnson/Examplesstashed/Image.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MamdArt 6.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 2.png.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 3.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 4.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 5.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 7.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 8.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Examplesstashed/dmc.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
         "brucehjohnson/Image.png"
       ]
     },
@@ -444,125 +360,6 @@
       "code": "extension-media-mismatch",
       "detail": "image/jpeg",
       "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMamdArt06.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt01.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt02.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt03.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt04.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt05.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt07.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt08.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MamdArt06.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt01.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt02.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt02_1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt03.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt04.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt05.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt07.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt08.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
         "brucehjohnson/MAPPED/Hc11/Round1.png"
       ]
     },
@@ -571,125 +368,6 @@
       "detail": "image/jpeg",
       "paths": [
         "brucehjohnson/MAPPED/Ia11/Top1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MAPPED_NOT/Image.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MamdArt 6.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt 1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt 2.png.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt 3.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt 4.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt 5.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt 7.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt 8.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt2.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt3.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt4.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt5.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt6.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt7.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/MandArt8.png"
       ]
     },
     {
@@ -805,17 +483,9 @@
       ]
     },
     {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/dmc.png"
-      ]
-    },
-    {
       "code": "filename-content-collision",
       "detail": "Rectangle1.png",
       "paths": [
-        "brucehjohnson/Examplesstashed/Rectangle1.png",
         "brucehjohnson/Rectangle1.png",
         "brucehjohnson/Rectangles/Rectangle1.png"
       ]
@@ -856,62 +526,6 @@
       ]
     },
     {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_00/Bhj1.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_01/MamdArt 6.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_01/MandArt 1.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_01/MandArt 3.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_01/MandArt 4.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_01/MandArt 5.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_01/MandArt 7.mandart"
-      ]
-    },
-    {
-      "code": "image-association-ambiguous",
-      "detail": "same stem elsewhere is insufficient evidence",
-      "paths": [
-        "working/to-be-resorted/y_01/MandArt 8.mandart"
-      ]
-    },
-    {
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
@@ -929,35 +543,7 @@
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
-        "brucehjohnson/Examplesstashed/DMC1.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
         "brucehjohnson/Examplesstashed/FourSinkholes4.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MA.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 2.mandart"
       ]
     },
     {
@@ -1027,13 +613,6 @@
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
-        "brucehjohnson/MandArt2..mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
         "brucehjohnson/Rectangles/Rectangle5copy.mandart"
       ]
     },
@@ -1091,34 +670,6 @@
       "detail": "no exact-stem image",
       "paths": [
         "working/to-be-resorted/Q_05/Rectangle5copy.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "working/to-be-resorted/y_00/DMC1.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "working/to-be-resorted/y_00/MA.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "working/to-be-resorted/y_01/FourSinkholes4.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "working/to-be-resorted/y_01/MandArt 2.mandart"
       ]
     },
     {
@@ -1237,42 +788,7 @@
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.png.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
         "brucehjohnson/Examplesstashed/Examplesscreenshots/Screenshot 2023-03-14 at 11.02.39 AM.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/Examplesstashed/Image.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MandArt 2.png.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/Examplesstashed/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/Examplesstashed/dmc.png"
       ]
     },
     {
@@ -1287,13 +803,6 @@
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
         "brucehjohnson/Lefts/Lefts.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/MandArt02_1.png"
       ]
     },
     {
@@ -1356,13 +865,6 @@
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
-        "brucehjohnson/MAPPED_NOT/Image.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
         "brucehjohnson/MAPPED_NOT/M11.png"
       ]
     },
@@ -1392,27 +894,6 @@
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
         "brucehjohnson/MAPPED_NOT/M9.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/MandArt 1.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/MandArt1.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/MandArt2.png"
       ]
     },
     {
@@ -1479,13 +960,6 @@
       ]
     },
     {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/dmc.png"
-      ]
-    },
-    {
       "code": "repeated-filename",
       "detail": "AAA.png",
       "paths": [
@@ -1528,29 +1002,10 @@
     },
     {
       "code": "repeated-filename",
-      "detail": "Bhj1.mandart",
-      "paths": [
-        "brucehjohnson/Bhj1.mandart",
-        "brucehjohnson/Examplesstashed/Bhj1.mandart",
-        "working/to-be-resorted/y_00/Bhj1.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Bhj1.png",
-      "paths": [
-        "brucehjohnson/Bhj1.png",
-        "brucehjohnson/Examplesstashed/Bhj1.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
       "detail": "DMC1.mandart",
       "paths": [
         "brucehjohnson/DMC1.mandart",
-        "brucehjohnson/Examplesstashed/DMC1.mandart",
-        "denisecase/DMC1.mandart",
-        "working/to-be-resorted/y_00/DMC1.mandart"
+        "denisecase/DMC1.mandart"
       ]
     },
     {
@@ -1567,190 +1022,6 @@
       "paths": [
         "brucehjohnson/Diamonds/Diamond3.mandart",
         "working/to-be-resorted/P_01/Diamond3.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MamdArt 6.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MamdArt 6.mandart",
-        "brucehjohnson/Examplesstashed/MamdArt 6.mandart",
-        "brucehjohnson/MamdArt 6.mandart",
-        "working/to-be-resorted/y_01/MamdArt 6.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MamdArt 6.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MamdArt 6.png",
-        "brucehjohnson/Examplesstashed/MamdArt 6.png",
-        "brucehjohnson/MamdArt 6.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 1.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 1.mandart",
-        "brucehjohnson/Examplesstashed/MandArt 1.mandart",
-        "working/to-be-resorted/y_01/MandArt 1.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 1.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 1.png",
-        "brucehjohnson/Examplesstashed/MandArt 1.png",
-        "brucehjohnson/MandArt 1.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 2.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.mandart",
-        "brucehjohnson/Examplesstashed/MandArt 2.mandart",
-        "working/to-be-resorted/y_01/MandArt 2.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 2.png.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.png.png",
-        "brucehjohnson/Examplesstashed/MandArt 2.png.png",
-        "brucehjohnson/MandArt 2.png.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 3.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 3.mandart",
-        "brucehjohnson/Examplesstashed/MandArt 3.mandart",
-        "brucehjohnson/MandArt 3.mandart",
-        "working/to-be-resorted/y_01/MandArt 3.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 3.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 3.png",
-        "brucehjohnson/Examplesstashed/MandArt 3.png",
-        "brucehjohnson/MandArt 3.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 4.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 4.mandart",
-        "brucehjohnson/Examplesstashed/MandArt 4.mandart",
-        "brucehjohnson/MandArt 4.mandart",
-        "working/to-be-resorted/y_01/MandArt 4.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 4.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 4.png",
-        "brucehjohnson/Examplesstashed/MandArt 4.png",
-        "brucehjohnson/MandArt 4.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 5.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 5.mandart",
-        "brucehjohnson/Examplesstashed/MandArt 5.mandart",
-        "brucehjohnson/MandArt 5.mandart",
-        "working/to-be-resorted/y_01/MandArt 5.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 5.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 5.png",
-        "brucehjohnson/Examplesstashed/MandArt 5.png",
-        "brucehjohnson/MandArt 5.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 7.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 7.mandart",
-        "brucehjohnson/Examplesstashed/MandArt 7.mandart",
-        "brucehjohnson/MandArt 7.mandart",
-        "working/to-be-resorted/y_01/MandArt 7.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 7.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 7.png",
-        "brucehjohnson/Examplesstashed/MandArt 7.png",
-        "brucehjohnson/MandArt 7.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 8.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 8.mandart",
-        "brucehjohnson/Examplesstashed/MandArt 8.mandart",
-        "brucehjohnson/MandArt 8.mandart",
-        "working/to-be-resorted/y_01/MandArt 8.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MandArt 8.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/ExamplesMail/MandArt 8.png",
-        "brucehjohnson/Examplesstashed/MandArt 8.png",
-        "brucehjohnson/MandArt 8.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "FourSinkholes4.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/FourSinkholes4.mandart",
-        "working/to-be-resorted/y_01/FourSinkholes4.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Image.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/Image.png",
-        "brucehjohnson/Image.png",
-        "brucehjohnson/MAPPED_NOT/Image.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "MA.mandart",
-      "paths": [
-        "brucehjohnson/Examplesstashed/MA.mandart",
-        "brucehjohnson/MA.mandart",
-        "working/to-be-resorted/y_00/MA.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "dmc.png",
-      "paths": [
-        "brucehjohnson/Examplesstashed/dmc.png",
-        "brucehjohnson/dmc.png"
       ]
     },
     {

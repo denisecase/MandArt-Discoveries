@@ -19,6 +19,12 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Consolidated repeated examples around the original `Examplesstashed/ExamplesMail`
+  source and retained contributor-root examples: removed 53 byte-identical
+  definitions and 47 duplicate images, and repaired 49 link destinations.
+  Preserved all distinct content and contributor-specific DMC1 occurrences.
+  Explicitly associated the mailed `MandArt 2` definition with its original
+  double-extension image without renaming either file.
 - Removed redundant `Examplesstashed/Examples Mail.zip` after extracting and
   comparing its contents: all eight images are byte-identical to existing
   assets, and all eight definitions match existing parsed contents including
