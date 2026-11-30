@@ -1,0 +1,64 @@
+{
+  "id": "d1834fc5-e546-43b5-814b-ec0a8810e07b",
+  "scale": 3600000000,
+  "huesOptimizedForPrinter": [],
+  "yCenter": 0.0000290268339044,
+  "imageWidth": 1000,
+  "nImage": 0,
+  "spacingColorFar": 1,
+  "hues": [
+    {
+      "id": "c81c4afc-e268-47e4-8da1-772b06e62675",
+      "num": 1,
+      "r": 23,
+      "g": 37,
+      "b": 84,
+      "color": {
+        "red": 0.0902,
+        "green": 0.1451,
+        "blue": 0.3294
+      }
+    },
+    {
+      "id": "37e8f449-0485-45cf-abfe-7fd17836ce84",
+      "num": 2,
+      "r": 0,
+      "g": 139,
+      "b": 139,
+      "color": {
+        "red": 0,
+        "green": 0.5451,
+        "blue": 0.5451
+      }
+    },
+    {
+      "id": "9410ef6d-47de-4346-9ea5-92ca8023c711",
+      "num": 3,
+      "r": 203,
+      "g": 163,
+      "b": 68,
+      "color": {
+        "red": 0.7961,
+        "green": 0.6392,
+        "blue": 0.2667
+      }
+    }
+  ],
+  "leftNumber": 1,
+  "theta": 126,
+  "rSqLimit": 400,
+  "iterationsMax": 12000,
+  "yY": 0.5,
+  "dFIterMin": 0,
+  "spacingColorNear": 40,
+  "imageHeight": 1000,
+  "nBlocks": 60,
+  "xCenter": -1.40119972190211,
+  "huesEstimatedPrintPreview": [],
+  "mandColor": [
+    0,
+    0,
+    0
+  ],
+  "mandPowerReal": 2
+}
