@@ -115,17 +115,23 @@ uvx prek run --all-files
 # repeat if changes were made
 uvx prek run --all-files
 
-# run common chores
+# finish automated fixes
 uv run ruff format .
 uv run ruff check . --fix
-uv run ty check
-uv run python -m pytest
-uv run python -m zensical build
 
-# recommended
+# recommended automated fixes
 uvx gha-tools autoupdate --pin=all --write .github/workflows
 uvx zizmor@latest .github/ --fix=all
 npx markdownlint-cli2 --fix
+
+# regenerate and validate catalogs from current source contents
+uv run mandart-catalog build
+uv run mandart-catalog check
+
+# validate code and documentation
+uv run ty check
+uv run python -m pytest
+uv run python -m zensical build
 ```
 
 ### Task 3. Commit, push, tag
