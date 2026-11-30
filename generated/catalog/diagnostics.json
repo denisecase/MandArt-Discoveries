@@ -1,13 +1,13 @@
 {
   "counts": {
-    "definitions": 137,
+    "definitions": 136,
     "images": 165,
     "images_without_definition": 35,
     "jpeg_named_png": 61,
-    "legacy_entries": 137,
+    "legacy_entries": 136,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 7,
+    "missing_images": 6,
     "pairs": 130,
     "unique_definition_contents": 136,
     "unique_image_contents": 151
@@ -491,13 +491,6 @@
       ]
     },
     {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "denisecase/DMC1.mandart"
-      ]
-    },
-    {
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
@@ -765,14 +758,6 @@
       "paths": [
         "brucehjohnson/AAF/AAF.png",
         "brucehjohnson/MAPPED/Id11/AAF.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "DMC1.mandart",
-      "paths": [
-        "brucehjohnson/DMC1.mandart",
-        "denisecase/DMC1.mandart"
       ]
     }
   ],
