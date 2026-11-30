@@ -27,10 +27,10 @@ Not available for download
 
 ## Frame27
 
-<a href="Frame27.mandart" download="Frame27.mandart">Click here to download</a><br>
-!["Frame27"](Frame27.png)
+<a href="../../frame_pix/Frame27.mandart" download="Frame27.mandart">Click here to download</a><br>
+!["Frame27"](../../frame_pix/Frame27.png)
 
 ## Frame28
 
-<a href="Frame28.mandart" download="Frame28.mandart">Click here to download</a><br>
-!["Frame28"](Frame28.png)
+<a href="../../frame_pix/Frame28.mandart" download="Frame28.mandart">Click here to download</a><br>
+!["Frame28"](../../frame_pix/Frame28.png)

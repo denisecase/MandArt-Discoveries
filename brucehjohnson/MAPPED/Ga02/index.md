@@ -52,13 +52,13 @@ These are taken from the brucehjohnson/MAPPED/Ga02 region.
 
 ## Frame10
 
-<a href="Frame10.mandart" download="Frame10.mandart">Click here to download</a><br>
-!["Frame10"](Frame10.png)
+<a href="../../frame_pix/Frame10.mandart" download="Frame10.mandart">Click here to download</a><br>
+!["Frame10"](../../frame_pix/Frame10.png)
 
 ## Frame11
 
-<a href="Frame11.mandart" download="Frame11.mandart">Click here to download</a><br>
-!["Frame11"](Frame11.png)
+<a href="../../frame_pix/Frame11.mandart" download="Frame11.mandart">Click here to download</a><br>
+!["Frame11"](../../frame_pix/Frame11.png)
 
 ## MamdArt06
 

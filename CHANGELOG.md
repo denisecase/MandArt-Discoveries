@@ -13,12 +13,16 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Restored
 
-- Restored Bruce H. Johnson's historical AAD collection: four definitions and
+- Restored historical AAD collection: four definitions and
   their original artwork, with attribution, historical context, repaired links,
   and AAD collection metadata separate from the computed Ga01 center region.
 
 ### Changed
 
+- Retained original `frame_pix` occurrences in a second deduplication pass,
+  removing 89 byte-identical definitions and 109 duplicate images. Repaired
+  190 link destinations while preserving regional pages, featured artwork,
+  distinct source content, and existing thumbnail associations.
 - Removed 88 byte-identical definition copies in favor of unambiguous named
   collection and artistic form occurrences, and 106 redundant image copies.
   Retained all distinct definition and image contents, contributor attribution,
@@ -33,7 +37,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 ## [1.0.0] - 2026-11-29
 
 Initial catalog release of MandArt Discoveries,
-providing the mathematical and artistic discoveries of Bruce H. Johnson
+providing the original mathematical and artistic discoveries
 and supporting interactive exploration through MandArt Web.
 
 ### Added

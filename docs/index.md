@@ -26,91 +26,91 @@ Click on the links below to view more from each region:
 
 ### [Click here for Region Db01 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Db01/index.md)
 
-![Db01 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Db01/Frame19.png)
+![Db01 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame19.png)
 
 ---
 
 ### [Click here for Region Dd01 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Dd01/index.md)
 
-![Dd01 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Dd01/Frame54.png)
+![Dd01 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame54.png)
 
 ---
 
 ### [Click here for Region Ea01 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ea01/index.md)
 
-![Ea01 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ea01/Frame33.png)
+![Ea01 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame33.png)
 
 ---
 
 ### [Click here for Region Ea02 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ea02/index.md)
 
-![Ea02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ea02/Frame47.png)
+![Ea02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame47.png)
 
 ---
 
 ### [Click here for Region Fd03 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Fd03/index.md)
 
-![Fd03 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Fd03/Frame05.png)
+![Fd03 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame05.png)
 
 ---
 
 ### [Click here for Region Ga02 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ga02/index.md)
 
-![Ga02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ga02/Frame10.png)
+![Ga02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame10.png)
 
 ---
 
 ### [Click here for Region Ga03 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ga03/index.md)
 
-![Ga03 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ga03/Frame40.png)
+![Ga03 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame40.png)
 
 ---
 
 ### [Click here for Region Gd09 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Gd09/index.md)
 
-![Gd09 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Gd09/Frame55.png)
+![Gd09 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame55.png)
 
 ---
 
 ### [Click here for Region Hb10 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Hb10/index.md)
 
-![Hb10 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Hb10/Frame27.png)
+![Hb10 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame27.png)
 
 ---
 
 ### [Click here for Region Hc11 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Hc11/index.md)
 
-![Hc11 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Hc11/Frame53.png)
+![Hc11 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame53.png)
 
 ---
 
 ### [Click here for Region Ia11 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ia11/index.md)
 
-![Ia11 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Ia11/Frame18.png)
+![Ia11 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame18.png)
 
 ---
 
 ### [Click here for Region Id11 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Id11/index.md)
 
-![Id11 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Id11/Frame22.png)
+![Id11 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame22.png)
 
 ---
 
 ### [Click here for Region Kb02 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Kb02/index.md)
 
-![Kb02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Kb02/Frame45.png)
+![Kb02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame45.png)
 
 ---
 
 ### [Click here for Region Kc02 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Kc02/index.md)
 
-![Kc02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Kc02/Frame50.png)
+![Kc02 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame50.png)
 
 ---
 
 ### [Click here for Region Kc06 Discoveries](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Kc06/index.md)
 
-![Kc06 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/MAPPED/Kc06/Frame52.png)
+![Kc06 Example](https://raw.githubusercontent.com/denisecase/MandArt-Discoveries/main/brucehjohnson/frame_pix/Frame52.png)
 
 ---
 

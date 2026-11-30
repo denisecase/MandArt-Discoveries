@@ -102,8 +102,8 @@ Bruce H. Johnson's original `MandArtMap.png` remains authoritative for geometry.
 The following boundary ownership is this project's explicit implementation
 convention, not a historical convention attributed to Bruce:
 
-- x extent [-2.25, 0.75], columns A–L, each subdivided a–d.
-- y extent [-1.25, 1.25], positive rows 01–20 and negative rows -01–-20.
+- x extent [-2.25, 0.75], columns A-L, each subdivided a-d.
+- y extent [-1.25, 1.25], positive rows 01 to 20 and negative rows -01 to -20.
 - Cells are 0.0625 square.
 - Internal vertical boundaries belong to the cell on the right.
 - Internal horizontal boundaries belong farther from the real axis.

@@ -12,10 +12,10 @@ These are taken from the brucehjohnson/MAPPED/Kc06 region.
 
 ## Frame51
 
-<a href="Frame51.mandart" download="Frame51.mandart">Click here to download</a><br>
-!["Frame51"](Frame51.png)
+<a href="../../frame_pix/Frame51.mandart" download="Frame51.mandart">Click here to download</a><br>
+!["Frame51"](../../frame_pix/Frame51.png)
 
 ## Frame52
 
-<a href="Frame52.mandart" download="Frame52.mandart">Click here to download</a><br>
-!["Frame52"](Frame52.png)
+<a href="../../frame_pix/Frame52.mandart" download="Frame52.mandart">Click here to download</a><br>
+!["Frame52"](../../frame_pix/Frame52.png)

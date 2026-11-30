@@ -32,5 +32,5 @@ Not available for download
 
 ## Frame19
 
-<a href="Frame19.mandart" download="Frame19.mandart">Click here to download</a><br>
-!["Frame19"](Frame19.png)
+<a href="../../frame_pix/Frame19.mandart" download="Frame19.mandart">Click here to download</a><br>
+!["Frame19"](../../frame_pix/Frame19.png)

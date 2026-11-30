@@ -12,8 +12,8 @@ These are taken from the brucehjohnson/MAPPED/Hc11 region.
 
 ## Frame53
 
-<a href="Frame53.mandart" download="Frame53.mandart">Click here to download</a><br>
-!["Frame53"](Frame53.png)
+<a href="../../frame_pix/Frame53.mandart" download="Frame53.mandart">Click here to download</a><br>
+!["Frame53"](../../frame_pix/Frame53.png)
 
 ## Round1
 
