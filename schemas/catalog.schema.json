@@ -207,7 +207,14 @@
         "forms": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/label"
+            "anyOf": [
+              {
+                "$ref": "#/$defs/label"
+              },
+              {
+                "$ref": "#/$defs/explicit_form"
+              }
+            ]
           }
         },
         "collections": {
@@ -645,6 +652,26 @@
         "annotations",
         "location",
         "thumbnail"
+      ],
+      "additionalProperties": false
+    },
+    "explicit_form": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "basis": {
+          "const": "human-assigned-configuration"
+        },
+        "source_path": {
+          "const": "config/annotations.toml"
+        }
+      },
+      "required": [
+        "label",
+        "basis",
+        "source_path"
       ],
       "additionalProperties": false
     }

@@ -2,6 +2,8 @@
 
 from pathlib import PurePosixPath
 
+from .configuration import CONFIG_PATH
+
 
 def associate(
     definition: dict, images: list[dict], explicit: str | None = None
@@ -14,7 +16,7 @@ def associate(
             "image_id": selected["id"] if selected else None,
             "url": selected["url"] if selected else None,
             "candidate_ids": [selected["id"]] if selected else [],
-            "evidence": f"config/annotations.json image_associations: {explicit}",
+            "evidence": f"{CONFIG_PATH} image_associations: {explicit}",
         }
     path = PurePosixPath(definition["path"])
     candidates = [a for a in images if PurePosixPath(a["path"]).stem == path.stem]

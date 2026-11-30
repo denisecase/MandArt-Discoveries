@@ -29,7 +29,7 @@ without changing files, use `uv run ruff format --check .`.
 pyproject.toml, uv.lock, .python-version
 .ruff.toml, .pytest.toml    maintained formatting/linting and test settings
 src/mandart_catalog/       implementation and CLI
-config/annotations.json   current classification and image association metadata
+config/annotations.toml   current classification and image association metadata
 schemas/                  versioned JSON Schema
 tests/                   automated tests
 tests/fixtures/          fixed regression data, never production expectations
@@ -74,16 +74,43 @@ Content edits preserve the occurrence ID; renames change it. Duplicate contents
 are linked, not deleted, and labels never silently propagate between copies.
 Human forms, named collections, contributor attribution evidence, and all source
 ancestor directories are recorded separately from computed mathematical locations.
-Maintainers can edit `config/annotations.json` normally to improve classification.
+Maintainers can edit `config/annotations.toml` normally to improve classification.
+TOML is parsed with Python's standard-library `tomllib`; comments are supported.
+The migration from `annotations.json` preserves recognized labels, contributors,
+organization labels, and image associations. JSON configuration is no longer read;
+generated catalogs remain standard JSON. The configuration digest hashes the exact
+TOML bytes, including comments.
+
+To assign one or more forms without moving artwork, add an exact definition path:
+
+```toml
+# Maintainer-assigned forms; independent of the computed mathematical region.
+[discovery_annotations."denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart"]
+forms = ["Seahorses"]
+```
+
+Multiple forms are supported, for example `forms = ["Seahorses", "Swirls"]`.
+Labels must appear in the top-level `forms` array. Paths must use forward slashes,
+match exact filename case, and reference current inventoried definitions. Missing,
+noncanonical, or non-definition paths, unknown forms, and repeated form assignments
+fail generation before artifacts are written. Update an assignment when renaming
+its definition. An empty forms array adds no explicit labels.
+
+Explicit assignments augment rather than replace directory-derived forms. Each
+retains its own evidence: `original-directory` points to the classification folder;
+`human-assigned-configuration` points to `config/annotations.toml` on the affected
+occurrence. If both assign the same form, both evidence entries are retained;
+consumers may deduplicate labels for display. Assignments do not propagate to
+identical copies or images and do not alter occurrence IDs, image associations,
+contributor attribution, or mathematical regions.
 
 One exact-stem image in the same directory is selected automatically. This is path
 evidence, not visual verification. Other same-stem candidates remain ambiguous.
 To associate differently named images explicitly, add repository-relative paths:
 
-```json
-"image_associations": {
-  "brucehjohnson/Example.mandart": "brucehjohnson/Example preview.jpg"
-}
+```toml
+[image_associations]
+"brucehjohnson/Example.mandart" = "brucehjohnson/Example preview.jpg"
 ```
 
 Explicit associations take precedence; missing referenced paths are diagnosed

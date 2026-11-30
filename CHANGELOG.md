@@ -19,6 +19,13 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Migrated human-maintained annotations to commented TOML using standard-library
+  `tomllib`, preserving existing labels, contributors, and image associations.
+  Added validated per-definition artistic forms with explicit human-assigned
+  evidence alongside directory provenance. Assigned SuperiorShores to Seahorses
+  without changing source paths, occurrence identities, or mathematical mapping.
+  Generated catalogs remain JSON; updated schema, integration documentation,
+  and regression coverage for the additional form evidence.
 - Consolidated six byte-identical form-directory definition aliases, retaining
   Diamond3, Left1, Rectangle5, Round1, Spiral1, and Top1 with their matching
   thumbnails. Removed the byte-identical Spiral image alias and repaired four

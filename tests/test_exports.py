@@ -30,6 +30,10 @@ def write(root, path, data):
 @pytest.fixture
 def source(tmp_path):
     shutil.copytree(ROOT / "config", tmp_path / "config")
+    config_path = tmp_path / "config/annotations.toml"
+    config_path.write_text(
+        config_path.read_text().split("[image_associations]")[0], encoding="utf-8"
+    )
     shutil.copytree(ROOT / "schemas", tmp_path / "schemas")
     write(tmp_path, "MandArtMap.png", PNG)
     write(tmp_path, "README.md", b"Maintainer documentation\n")
@@ -88,10 +92,11 @@ def test_edit_add_rename_classify_and_remove_normally(source):
     (source / renamed).write_bytes(b'{"xCenter":0.1,"yCenter":0.0625,"scale":10}')
     fixed = assemble(source)
     assert check(source, fixed) == []
-    config_path = source / "config/annotations.json"
-    config = json.loads(config_path.read_bytes())
-    config["forms"].append("AAA")
-    config_path.write_bytes(encode(config))
+    config_path = source / "config/annotations.toml"
+    config_path.write_text(
+        config_path.read_text().replace("forms = [", 'forms = ["AAA", ', 1),
+        encoding="utf-8",
+    )
     classified = records(assemble(source))
     entry = next(
         d for d in classified["discoveries"] if d["id"] == occurrence_id(renamed)
@@ -102,12 +107,11 @@ def test_edit_add_rename_classify_and_remove_normally(source):
 
 
 def test_gallery_is_current_and_uses_explicit_images(source):
-    config_path = source / "config/annotations.json"
-    config = json.loads(config_path.read_bytes())
-    config["image_associations"] = {
-        "working/Frame.mandart": "brucehjohnson/Diamonds/Diamond.png"
-    }
-    config_path.write_bytes(encode(config))
+    config_path = source / "config/annotations.toml"
+    with config_path.open("a", encoding="utf-8") as file:
+        file.write(
+            '\n[image_associations]\n"working/Frame.mandart" = "brucehjohnson/Diamonds/Diamond.png"\n'
+        )
     documents = assemble(source)
     assert check(source, documents) == []
     catalog = records(documents)
@@ -129,13 +133,11 @@ def test_diagnostics_change_when_source_information_is_fixed(source):
     definition = "brucehjohnson/MAPPED/Db01/Frame.mandart"
     write(source, definition, b'{"xCenter":0,"yCenter":0}')
     write(source, "working/Broken.mandart", b"invalid JSON")
-    config_path = source / "config/annotations.json"
-    config = json.loads(config_path.read_bytes())
-    config["image_associations"] = {
-        "working/Frame.mandart": "missing.png",
-        "missing.mandart": "missing.png",
-    }
-    config_path.write_bytes(encode(config))
+    config_path = source / "config/annotations.toml"
+    with config_path.open("a", encoding="utf-8") as file:
+        file.write(
+            '\n[image_associations]\n"working/Frame.mandart" = "missing.png"\n"missing.mandart" = "missing.png"\n'
+        )
     broken = assemble(source)
     assert (
         check(source, broken) == []
@@ -313,3 +315,123 @@ def test_fixing_jpeg_filename_keeps_image_and_clears_diagnostic(source):
         d["code"] == "extension-media-mismatch"
         for d in json.loads(documents["diagnostics.json"])["diagnostics"]
     )
+
+
+def append_forms(source, path, forms):
+    with (source / "config/annotations.toml").open("a", encoding="utf-8") as file:
+        file.write(
+            "\n# Human classification, independent of region\n"
+            + "[discovery_annotations."
+            + json.dumps(path, ensure_ascii=False)
+            + "]\nforms = "
+            + json.dumps(forms)
+            + "\n"
+        )
+
+
+def test_explicit_forms_preserve_directory_evidence_and_occurrence_state(source):
+    path = "brucehjohnson/Diamonds/Diamond.mandart"
+    before = records(assemble(source))
+    append_forms(source, path, ["Seahorses", "Diamonds"])
+    documents = assemble(source)
+    assert check(source, documents) == []
+    assert documents == assemble(source)
+    after = records(documents)
+    for old, new in zip(before["discoveries"], after["discoveries"], strict=True):
+        if old["id"] != occurrence_id(path):
+            assert old == new  # Identical definition bytes do not propagate labels.
+            continue
+        assert new["annotations"]["forms"] == [
+            {
+                "label": "Diamonds",
+                "basis": "original-directory",
+                "source_path": "brucehjohnson/Diamonds",
+            },
+            {
+                "label": "Diamonds",
+                "basis": "human-assigned-configuration",
+                "source_path": "config/annotations.toml",
+            },
+            {
+                "label": "Seahorses",
+                "basis": "human-assigned-configuration",
+                "source_path": "config/annotations.toml",
+            },
+        ]
+        for key in (
+            "id",
+            "definition_sha256",
+            "definition_url",
+            "thumbnail",
+            "numeric_parameters",
+            "location",
+        ):
+            assert old[key] == new[key]
+        assert old["annotations"]["contributor"] == new["annotations"]["contributor"]
+    assert after["source"]["annotations_sha256"] == sha256(
+        (source / "config/annotations.toml").read_bytes()
+    )
+    assert (
+        before["source"]["annotations_sha256"] != after["source"]["annotations_sha256"]
+    )
+
+
+def test_explicit_forms_handle_quoted_paths_and_comments(source):
+    path = "denisecase/é # 100% art.mandart"
+    write(source, path, DEFINITION)
+    append_forms(source, path, ["Seahorses", "Swirls"])
+    documents = assemble(source)
+    assert check(source, documents) == []
+    discovery = next(
+        d for d in records(documents)["discoveries"] if d["id"] == occurrence_id(path)
+    )
+    assert [f["label"] for f in discovery["annotations"]["forms"]] == [
+        "Seahorses",
+        "Swirls",
+    ]
+    assert discovery["annotations"]["assigned_region"] is None
+    assert discovery["location"]["computed_region"] == "Db01"
+
+
+@pytest.mark.parametrize(
+    "path, forms",
+    [
+        ("missing.mandart", ["Seahorses"]),
+        ("working/Frame.png", ["Seahorses"]),
+        ("working/../working/Frame.mandart", ["Seahorses"]),
+        ("/working/Frame.mandart", ["Seahorses"]),
+        ("working/frame.mandart", ["Seahorses"]),
+        ("working/Frame.mandart", ["Unknown"]),
+        ("working/Frame.mandart", ["Seahorses", "Seahorses"]),
+        ("working/Frame.mandart", "Seahorses"),
+        ("working/Frame.mandart", [42]),
+    ],
+)
+def test_invalid_explicit_forms_fail_without_writing_artifacts(source, path, forms):
+    append_forms(source, path, forms)
+    result = run_cli(source, "build")
+    assert result.returncode == 1
+    assert "config/annotations.toml" in result.stderr
+    assert not (source / "generated/catalog").exists()
+
+
+@pytest.mark.parametrize(
+    "assignment",
+    [
+        '[discovery_annotations."working/Frame.mandart"]\nform = ["Seahorses"]',
+        '[discovery_annotations."working/Frame.mandart"]\nforms = ["Seahorses"]\nregion = "Ga01"',
+        '[discovery_annotations]\n"working/Frame.mandart" = "Seahorses"',
+        '[discovery_annotations."working/Frame.mandart"]\nforms = [',
+    ],
+)
+def test_malformed_configuration_is_rejected(source, assignment):
+    with (source / "config/annotations.toml").open("a", encoding="utf-8") as file:
+        file.write("\n" + assignment + "\n")
+    with pytest.raises(ValueError):
+        assemble(source)
+
+
+def test_empty_explicit_forms_keep_directory_classification(source):
+    before = records(assemble(source))["discoveries"]
+    append_forms(source, "brucehjohnson/Diamonds/Diamond.mandart", [])
+    assert records(assemble(source))["discoveries"] == before

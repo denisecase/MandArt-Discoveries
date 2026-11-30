@@ -9,6 +9,7 @@ from jsonschema import Draft202012Validator
 
 from . import __version__
 from .associations import associate
+from .configuration import CONFIG_PATH, load_configuration
 from .definitions import Number, parse_definition, typed_tree
 from .inventory import IMAGE_EXTENSIONS, inventory, sha256
 from .regions import EXCLUDED, METHOD, locate
@@ -41,8 +42,19 @@ def annotation(path, config):
         ]
 
     assigned = parts[parts.index("MAPPED") + 1] if "MAPPED" in parts[:-2] else None
+    explicit_forms = (
+        config.get("discovery_annotations", {}).get(path, {}).get("forms", [])
+    )
     return {
-        "forms": labels("forms"),
+        "forms": labels("forms")
+        + [
+            {
+                "label": form,
+                "basis": "human-assigned-configuration",
+                "source_path": CONFIG_PATH,
+            }
+            for form in sorted(explicit_forms)
+        ],
         "collections": labels("collections"),
         "source_organization": directories,
         "organization_labels": labels("organization_labels"),
@@ -57,9 +69,8 @@ def annotation(path, config):
 
 def assemble(root: Path):
     """Generate all catalog documents in memory from current source contents."""
-    project = root
-    config = json.loads((project / "config/annotations.json").read_bytes())
     assets = inventory(root)
+    config, config_bytes = load_configuration(root, assets)
     images = [a for a in assets if a["kind"] == "image"]
     definitions = [a for a in assets if a["kind"] == "definition"]
     diagnostics = []
@@ -187,9 +198,7 @@ def assemble(root: Path):
                 "sha256": sha256((root / "MandArtMap.png").read_bytes()),
                 "method": METHOD,
             },
-            "annotations_sha256": sha256(
-                (project / "config/annotations.json").read_bytes()
-            ),
+            "annotations_sha256": sha256(config_bytes),
             "notice_paths": ["LICENSE", "README.md", "brucehjohnson/index.md"],
         },
         "counts": counts,

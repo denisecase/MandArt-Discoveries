@@ -10176,7 +10176,13 @@
           "id": "denisecase",
           "name": "Denise M. Case"
         },
-        "forms": [],
+        "forms": [
+          {
+            "basis": "human-assigned-configuration",
+            "label": "Seahorses",
+            "source_path": "config/annotations.toml"
+          }
+        ],
         "organization_labels": [],
         "source_organization": [
           "denisecase"
@@ -31853,7 +31859,7 @@
         "candidate_ids": [
           "MandArt-Discoveries:brucehjohnson/Examplesstashed/ExamplesMail/MandArt%202.png.png"
         ],
-        "evidence": "config/annotations.json image_associations: brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.png.png",
+        "evidence": "config/annotations.toml image_associations: brucehjohnson/Examplesstashed/ExamplesMail/MandArt 2.png.png",
         "image_id": "MandArt-Discoveries:brucehjohnson/Examplesstashed/ExamplesMail/MandArt%202.png.png",
         "status": "explicit",
         "url": "../../brucehjohnson/Examplesstashed/ExamplesMail/MandArt%202.png.png"
@@ -69962,7 +69968,7 @@
         "candidate_ids": [
           "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-31-016Z.png"
         ],
-        "evidence": "config/annotations.json image_associations: denisecase/AAD1_2026-11-30T18-16-31-016Z.png",
+        "evidence": "config/annotations.toml image_associations: denisecase/AAD1_2026-11-30T18-16-31-016Z.png",
         "image_id": "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-31-016Z.png",
         "status": "explicit",
         "url": "../../denisecase/AAD1_2026-11-30T18-16-31-016Z.png"
@@ -70818,7 +70824,7 @@
         "candidate_ids": [
           "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-34-592Z.png"
         ],
-        "evidence": "config/annotations.json image_associations: denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
+        "evidence": "config/annotations.toml image_associations: denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
         "image_id": "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
         "status": "explicit",
         "url": "../../denisecase/Frame09_2026-11-30T18-18-34-592Z.png"
@@ -70836,7 +70842,13 @@
           "id": "denisecase",
           "name": "Denise M. Case"
         },
-        "forms": [],
+        "forms": [
+          {
+            "basis": "human-assigned-configuration",
+            "label": "Seahorses",
+            "source_path": "config/annotations.toml"
+          }
+        ],
         "organization_labels": [],
         "source_organization": [
           "denisecase"
@@ -71259,7 +71271,7 @@
         "candidate_ids": [
           "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png"
         ],
-        "evidence": "config/annotations.json image_associations: denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
+        "evidence": "config/annotations.toml image_associations: denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
         "image_id": "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
         "status": "explicit",
         "url": "../../denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png"
@@ -71342,7 +71354,7 @@
   "generator_version": "1.0.0",
   "schema_version": "2.0.0",
   "source": {
-    "annotations_sha256": "77e3118b5964cd14a1c8589d4d27da4183b8fb894d3c05cbb7981b5aa3d6d39e",
+    "annotations_sha256": "1dcbe10ccf36d20ff9aa98efcb68acbc21653543597244f029228e2a3df86b9c",
     "asset_manifest_sha256": "21e702cb09347b3820da4da81f7e358a6482e3cc0b395cbdccea01052b62ff96",
     "map": {
       "method": "mandart-map-decimal-v1",

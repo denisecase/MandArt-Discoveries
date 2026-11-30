@@ -93,7 +93,15 @@ annotations
 
 Forms include Diamonds, Dragons, Lefts, Rectangles, Rounds, Seahorses, Spirals,
 Swirls, and Tops. Named collections and configuration can evolve. Labels record
-original-directory evidence; source organization retains every ancestor path.
+`original-directory` evidence; source organization retains every ancestor path.
+Explicit per-definition forms from `config/annotations.toml` use
+`basis: "human-assigned-configuration"` and `source_path: "config/annotations.toml"`.
+The current schema permits either basis for forms; collections and organization
+labels retain directory-only evidence. Consumers must use the updated schema and
+must not assume every form came from a directory. A label may have both evidence
+sources: deduplicate labels for filtering/display while preserving provenance.
+Configuration assignments apply only to the specified occurrence and do not alter
+identity, URLs, contributor attribution, thumbnails, or computed regions.
 Contributor metadata retains attribution and evidence. Null contributor means
 unclassified provenance, not a claim of anonymous authorship. Do not infer
 attribution or copy labels merely because bytes match another occurrence.
