@@ -1,15 +1,15 @@
 {
   "counts": {
-    "definitions": 137,
+    "definitions": 136,
     "images": 166,
     "images_without_definition": 35,
     "jpeg_named_png": 61,
-    "legacy_entries": 137,
+    "legacy_entries": 136,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 6,
+    "missing_images": 5,
     "pairs": 131,
-    "unique_definition_contents": 137,
+    "unique_definition_contents": 136,
     "unique_image_contents": 152
   },
   "diagnostics": [
@@ -446,13 +446,6 @@
       "paths": [
         "brucehjohnson/Rectangle1.png",
         "brucehjohnson/Rectangles/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/DMC1.mandart"
       ]
     },
     {
