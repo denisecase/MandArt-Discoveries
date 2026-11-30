@@ -45,5 +45,8 @@
     "working",
     "to-be-resorted"
   ],
-  "image_associations": {}
+  "image_associations": {
+    "brucehjohnson/_/Round1.mandart": "brucehjohnson/Rounds/Round1.png",
+    "brucehjohnson/_/Top1.mandart": "brucehjohnson/Tops/Top1.png"
+  }
 }

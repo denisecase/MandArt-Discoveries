@@ -1,9 +1,9 @@
 {
   "counts": {
     "definitions": 212,
-    "images": 246,
-    "images_without_definition": 77,
-    "jpeg_named_png": 122,
+    "images": 221,
+    "images_without_definition": 54,
+    "jpeg_named_png": 116,
     "legacy_entries": 212,
     "mapped_definitions": 25,
     "mapped_regions": 6,
@@ -822,48 +822,6 @@
       "code": "extension-media-mismatch",
       "detail": "image/jpeg",
       "paths": [
-        "brucehjohnson/_/ExamplesMailMandArt02.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/_/Image.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/_/MandArt02.png.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/_/Round1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/_/Top1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/_/dmc.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
         "brucehjohnson/dmc.png"
       ]
     },
@@ -1552,167 +1510,6 @@
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
-        "brucehjohnson/_/AAA.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/AAAcopy.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/AAB.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/AAE.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/AAF.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/AAJ.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Diamonds.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Dragons.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/ExamplesMailMandArt02.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Image.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/M11.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/M14.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/M15.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/M8.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/M9.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/MandArt02.png.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Rectangles.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Screenshot2023-03-14at11.02.39AM.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Seahorses.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Spirals.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Swirls.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/Tops.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/_/dmc.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
         "brucehjohnson/dmc.png"
       ]
     },
@@ -1721,8 +1518,7 @@
       "detail": "AAA.png",
       "paths": [
         "brucehjohnson/AAA/AAA.png",
-        "brucehjohnson/MAPPED/Id11/AAA.png",
-        "brucehjohnson/_/AAA.png"
+        "brucehjohnson/MAPPED/Id11/AAA.png"
       ]
     },
     {
@@ -1730,8 +1526,7 @@
       "detail": "AAB.png",
       "paths": [
         "brucehjohnson/AAB/AAB.png",
-        "brucehjohnson/MAPPED/Ia11/AAB.png",
-        "brucehjohnson/_/AAB.png"
+        "brucehjohnson/MAPPED/Ia11/AAB.png"
       ]
     },
     {
@@ -1740,8 +1535,7 @@
       "paths": [
         "brucehjohnson/AAD/AAE.png",
         "brucehjohnson/AAE/AAE.png",
-        "brucehjohnson/MAPPED/Id11/AAE.png",
-        "brucehjohnson/_/AAE.png"
+        "brucehjohnson/MAPPED/Id11/AAE.png"
       ]
     },
     {
@@ -1749,8 +1543,7 @@
       "detail": "AAF.png",
       "paths": [
         "brucehjohnson/AAF/AAF.png",
-        "brucehjohnson/MAPPED/Id11/AAF.png",
-        "brucehjohnson/_/AAF.png"
+        "brucehjohnson/MAPPED/Id11/AAF.png"
       ]
     },
     {
@@ -1758,8 +1551,7 @@
       "detail": "AAJ.png",
       "paths": [
         "brucehjohnson/AAJ/AAJ.png",
-        "brucehjohnson/MAPPED_NOT/AAJ.png",
-        "brucehjohnson/_/AAJ.png"
+        "brucehjohnson/MAPPED_NOT/AAJ.png"
       ]
     },
     {
@@ -1803,22 +1595,6 @@
       "paths": [
         "brucehjohnson/Diamonds/Diamond3.mandart",
         "working/to-be-resorted/P_01/Diamond3.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Diamonds.png",
-      "paths": [
-        "brucehjohnson/Diamonds/Diamonds.png",
-        "brucehjohnson/_/Diamonds.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Dragons.png",
-      "paths": [
-        "brucehjohnson/Dragons/Dragons.png",
-        "brucehjohnson/_/Dragons.png"
       ]
     },
     {
@@ -1985,8 +1761,7 @@
       "paths": [
         "brucehjohnson/Examplesstashed/Image.png",
         "brucehjohnson/Image.png",
-        "brucehjohnson/MAPPED_NOT/Image.png",
-        "brucehjohnson/_/Image.png"
+        "brucehjohnson/MAPPED_NOT/Image.png"
       ]
     },
     {
@@ -2003,16 +1778,7 @@
       "detail": "dmc.png",
       "paths": [
         "brucehjohnson/Examplesstashed/dmc.png",
-        "brucehjohnson/_/dmc.png",
         "brucehjohnson/dmc.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "ExamplesMailMandArt02.png",
-      "paths": [
-        "brucehjohnson/MAPPED/Ga02/ExamplesMailMandArt02.png",
-        "brucehjohnson/_/ExamplesMailMandArt02.png"
       ]
     },
     {
@@ -2020,8 +1786,7 @@
       "detail": "Seahorses.png",
       "paths": [
         "brucehjohnson/MAPPED/Ga03/Seahorses.png",
-        "brucehjohnson/Seahorses/Seahorses.png",
-        "brucehjohnson/_/Seahorses.png"
+        "brucehjohnson/Seahorses/Seahorses.png"
       ]
     },
     {
@@ -2047,8 +1812,7 @@
       "detail": "Round1.png",
       "paths": [
         "brucehjohnson/MAPPED/Hc11/Round1.png",
-        "brucehjohnson/Rounds/Round1.png",
-        "brucehjohnson/_/Round1.png"
+        "brucehjohnson/Rounds/Round1.png"
       ]
     },
     {
@@ -2076,8 +1840,7 @@
       "detail": "Top1.png",
       "paths": [
         "brucehjohnson/MAPPED/Ia11/Top1.png",
-        "brucehjohnson/Tops/Top1.png",
-        "brucehjohnson/_/Top1.png"
+        "brucehjohnson/Tops/Top1.png"
       ]
     },
     {
@@ -2085,56 +1848,7 @@
       "detail": "Tops.png",
       "paths": [
         "brucehjohnson/MAPPED/Ia11/Tops.png",
-        "brucehjohnson/Tops/Tops.png",
-        "brucehjohnson/_/Tops.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "AAAcopy.png",
-      "paths": [
-        "brucehjohnson/MAPPED/Id11/AAAcopy.png",
-        "brucehjohnson/_/AAAcopy.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "M11.png",
-      "paths": [
-        "brucehjohnson/MAPPED_NOT/M11.png",
-        "brucehjohnson/_/M11.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "M14.png",
-      "paths": [
-        "brucehjohnson/MAPPED_NOT/M14.png",
-        "brucehjohnson/_/M14.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "M15.png",
-      "paths": [
-        "brucehjohnson/MAPPED_NOT/M15.png",
-        "brucehjohnson/_/M15.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "M8.png",
-      "paths": [
-        "brucehjohnson/MAPPED_NOT/M8.png",
-        "brucehjohnson/_/M8.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "M9.png",
-      "paths": [
-        "brucehjohnson/MAPPED_NOT/M9.png",
-        "brucehjohnson/_/M9.png"
+        "brucehjohnson/Tops/Tops.png"
       ]
     },
     {
@@ -2160,14 +1874,6 @@
       "paths": [
         "brucehjohnson/Rectangles/Rectangle5copy.mandart",
         "working/to-be-resorted/Q_05/Rectangle5copy.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Rectangles.png",
-      "paths": [
-        "brucehjohnson/Rectangles/Rectangles.png",
-        "brucehjohnson/_/Rectangles.png"
       ]
     },
     {
@@ -2200,22 +1906,6 @@
       "paths": [
         "brucehjohnson/Spirals/Spiral1.mandart",
         "working/to-be-resorted/p_00/Spiral1.mandart"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Spirals.png",
-      "paths": [
-        "brucehjohnson/Spirals/Spirals.png",
-        "brucehjohnson/_/Spirals.png"
-      ]
-    },
-    {
-      "code": "repeated-filename",
-      "detail": "Swirls.png",
-      "paths": [
-        "brucehjohnson/Swirls/Swirls.png",
-        "brucehjohnson/_/Swirls.png"
       ]
     }
   ],

@@ -642,7 +642,7 @@
   {
     "mandart_url": "../../brucehjohnson/_/Round1.mandart",
     "name": "Round1",
-    "png_path": "../../brucehjohnson/_/Round1.png"
+    "png_path": "../../brucehjohnson/Rounds/Round1.png"
   },
   {
     "mandart_url": "../../brucehjohnson/_/Top.mandart",
@@ -652,7 +652,7 @@
   {
     "mandart_url": "../../brucehjohnson/_/Top1.mandart",
     "name": "Top1",
-    "png_path": "../../brucehjohnson/_/Top1.png"
+    "png_path": "../../brucehjohnson/Tops/Top1.png"
   },
   {
     "mandart_url": "../../brucehjohnson/frame_pix/Frame01.mandart",

@@ -19,6 +19,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Removed 25 byte-identical PNG copies from `brucehjohnson/_`, retaining
+  matching source images elsewhere. Added explicit image associations for
+  the remaining `Round1` and `Top1` definitions and regenerated both catalogs.
 - Retained original `frame_pix` occurrences in a second deduplication pass,
   removing 89 byte-identical definitions and 109 duplicate images. Repaired
   190 link destinations while preserving regional pages, featured artwork,
