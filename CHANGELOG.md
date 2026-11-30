@@ -19,6 +19,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Consolidated six byte-identical form-directory definition aliases, retaining
+  Diamond3, Left1, Rectangle5, Round1, Spiral1, and Top1 with their matching
+  thumbnails. Removed the byte-identical Spiral image alias and repaired four
+  links. Both contributor-specific DMC1 occurrences remain intentionally.
 - Removed 19 redundant auxiliary definitions and nine duplicate images in favor
   of their original form directories; repaired ten links and removed two obsolete
   explicit image associations. Retained original form-directory filenames,

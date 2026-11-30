@@ -1,0 +1,112 @@
+{
+  "id": "d9df4a38-3753-43d7-83cd-70a2d2c35c8f",
+  "scale": 430,
+  "huesOptimizedForPrinter": [],
+  "yCenter": 0,
+  "imageWidth": 1100,
+  "nImage": 0,
+  "spacingColorFar": 3,
+  "hues": [
+    {
+      "id": "de54ac0f-9c82-4b6b-894e-3e8cf74c01b3",
+      "num": 1,
+      "r": 37,
+      "g": 54,
+      "b": 79,
+      "color": {
+        "red": 0.1451,
+        "green": 0.2118,
+        "blue": 0.3098
+      }
+    },
+    {
+      "id": "cb4cb3f2-846c-4eef-86ac-b181c2f47cf3",
+      "num": 2,
+      "r": 75,
+      "g": 108,
+      "b": 140,
+      "color": {
+        "red": 0.2941,
+        "green": 0.4235,
+        "blue": 0.549
+      }
+    },
+    {
+      "id": "1b81d039-3649-48b8-bf99-fa2790022a98",
+      "num": 3,
+      "r": 121,
+      "g": 161,
+      "b": 189,
+      "color": {
+        "red": 0.4745,
+        "green": 0.6314,
+        "blue": 0.7412
+      }
+    },
+    {
+      "id": "db126bbc-c173-4f00-9b82-d9d21b315d8a",
+      "num": 4,
+      "r": 172,
+      "g": 205,
+      "b": 223,
+      "color": {
+        "red": 0.6745,
+        "green": 0.8039,
+        "blue": 0.8745
+      }
+    },
+    {
+      "id": "d1e531dc-efe3-442d-8fe3-951ba84ee44c",
+      "num": 5,
+      "r": 221,
+      "g": 237,
+      "b": 243,
+      "color": {
+        "red": 0.8667,
+        "green": 0.9294,
+        "blue": 0.9529
+      }
+    },
+    {
+      "id": "24c91dec-86b9-4027-91b4-81c7912b15ce",
+      "num": 6,
+      "r": 241,
+      "g": 50,
+      "b": 101,
+      "color": {
+        "red": 0.9451,
+        "green": 0.1961,
+        "blue": 0.3961
+      }
+    },
+    {
+      "id": "30d4f715-6623-4768-8adc-67586e274303",
+      "num": 7,
+      "r": 173,
+      "g": 52,
+      "b": 84,
+      "color": {
+        "red": 0.6784,
+        "green": 0.2039,
+        "blue": 0.3294
+      }
+    }
+  ],
+  "leftNumber": 1,
+  "theta": 0,
+  "rSqLimit": 400,
+  "iterationsMax": 10000,
+  "yY": 0.46,
+  "dFIterMin": 0,
+  "spacingColorNear": 25,
+  "imageHeight": 1000,
+  "nBlocks": 60,
+  "xCenter": -0.75,
+  "huesEstimatedPrintPreview": [],
+  "mandColor": [
+    0,
+    0,
+    0
+  ],
+  "mandPowerReal": 2
+}

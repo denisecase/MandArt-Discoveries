@@ -10285,6 +10285,60 @@
           "denisecase"
         ]
       },
+      "byte_size": 2055,
+      "filename": "AAD1_2026-11-30T18-16-00-294Z.mandart",
+      "id": "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart",
+      "kind": "definition",
+      "media_type": "application/json",
+      "path": "denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart",
+      "sha256": "e5bff8dd0ad3d05113fecff127a06407d2239c949b3a57c1055937b09b8ee7d8",
+      "url": "../../denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "byte_size": 725163,
+      "filename": "AAD1_2026-11-30T18-16-31-016Z.png",
+      "id": "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-31-016Z.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "denisecase/AAD1_2026-11-30T18-16-31-016Z.png",
+      "sha256": "aaeef6db8dc15dc886c851793c485e3ae1074bec3b2fcda5e60b6b8334cb8a39",
+      "url": "../../denisecase/AAD1_2026-11-30T18-16-31-016Z.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
       "byte_size": 1175,
       "filename": "DMC1.mandart",
       "id": "MandArt-Discoveries:denisecase/DMC1.mandart",
@@ -10293,20 +10347,74 @@
       "path": "denisecase/DMC1.mandart",
       "sha256": "00f7600af963e82649ba637927a2338d1a1ea8c8c3d3b9f73afa3052f74d9509",
       "url": "../../denisecase/DMC1.mandart"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "byte_size": 1862,
+      "filename": "Frame09_2026-11-30T18-18-29-173Z.mandart",
+      "id": "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart",
+      "kind": "definition",
+      "media_type": "application/json",
+      "path": "denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart",
+      "sha256": "a1bcee85ed4c086df3ad7cf3c00b609a3c7327f978af05769346a09d59db887e",
+      "url": "../../denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "byte_size": 1061090,
+      "filename": "Frame09_2026-11-30T18-18-34-592Z.png",
+      "id": "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
+      "sha256": "e3122cfbf9e735011aff4a8baaf8a67cfdda465332051b953b80472fd613a400",
+      "url": "../../denisecase/Frame09_2026-11-30T18-18-34-592Z.png"
     }
   ],
   "counts": {
-    "definitions": 140,
-    "images": 163,
-    "images_without_definition": 35,
+    "definitions": 142,
+    "images": 165,
+    "images_without_definition": 37,
     "jpeg_named_png": 62,
-    "legacy_entries": 140,
+    "legacy_entries": 142,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 12,
+    "missing_images": 14,
     "pairs": 128,
-    "unique_definition_contents": 133,
-    "unique_image_contents": 148
+    "unique_definition_contents": 135,
+    "unique_image_contents": 150
   },
   "discoveries": [
     {
@@ -72113,6 +72221,487 @@
           "denisecase"
         ]
       },
+      "definition_asset_id": "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart",
+      "definition_sha256": "e5bff8dd0ad3d05113fecff127a06407d2239c949b3a57c1055937b09b8ee7d8",
+      "definition_tree": {
+        "type": "object",
+        "value": {
+          "dFIterMin": {
+            "type": "number",
+            "value": "0"
+          },
+          "hues": {
+            "type": "array",
+            "value": [
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "79"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.3098"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.2118"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.1451"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "54"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "de54ac0f-9c82-4b6b-894e-3e8cf74c01b3"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "1"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "37"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "140"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.549"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.4235"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.2941"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "108"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "cb4cb3f2-846c-4eef-86ac-b181c2f47cf3"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "2"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "75"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "189"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.7412"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.6314"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.4745"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "161"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "1b81d039-3649-48b8-bf99-fa2790022a98"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "3"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "121"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "223"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.8745"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.8039"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.6745"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "205"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "db126bbc-c173-4f00-9b82-d9d21b315d8a"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "4"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "172"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "243"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.9529"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.9294"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.8667"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "237"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "d1e531dc-efe3-442d-8fe3-951ba84ee44c"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "5"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "221"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "101"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.3961"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.1961"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.9451"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "50"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "24c91dec-86b9-4027-91b4-81c7912b15ce"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "6"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "241"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "84"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.3294"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.2039"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.6784"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "52"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "30d4f715-6623-4768-8adc-67586e274303"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "7"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "173"
+                  }
+                }
+              }
+            ]
+          },
+          "huesEstimatedPrintPreview": {
+            "type": "array",
+            "value": []
+          },
+          "huesOptimizedForPrinter": {
+            "type": "array",
+            "value": []
+          },
+          "id": {
+            "type": "string",
+            "value": "d9df4a38-3753-43d7-83cd-70a2d2c35c8f"
+          },
+          "imageHeight": {
+            "type": "number",
+            "value": "1000"
+          },
+          "imageWidth": {
+            "type": "number",
+            "value": "1100"
+          },
+          "iterationsMax": {
+            "type": "number",
+            "value": "10000"
+          },
+          "leftNumber": {
+            "type": "number",
+            "value": "1"
+          },
+          "mandColor": {
+            "type": "array",
+            "value": [
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              }
+            ]
+          },
+          "mandPowerReal": {
+            "type": "number",
+            "value": "2"
+          },
+          "nBlocks": {
+            "type": "number",
+            "value": "60"
+          },
+          "nImage": {
+            "type": "number",
+            "value": "0"
+          },
+          "rSqLimit": {
+            "type": "number",
+            "value": "400"
+          },
+          "scale": {
+            "type": "number",
+            "value": "430"
+          },
+          "spacingColorFar": {
+            "type": "number",
+            "value": "3"
+          },
+          "spacingColorNear": {
+            "type": "number",
+            "value": "25"
+          },
+          "theta": {
+            "type": "number",
+            "value": "0"
+          },
+          "xCenter": {
+            "type": "number",
+            "value": "-0.75"
+          },
+          "yCenter": {
+            "type": "number",
+            "value": "0"
+          },
+          "yY": {
+            "type": "number",
+            "value": "0.46"
+          }
+        }
+      },
+      "definition_url": "../../denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart",
+      "format_keys": [
+        "dFIterMin",
+        "hues",
+        "huesEstimatedPrintPreview",
+        "huesOptimizedForPrinter",
+        "id",
+        "imageHeight",
+        "imageWidth",
+        "iterationsMax",
+        "leftNumber",
+        "mandColor",
+        "mandPowerReal",
+        "nBlocks",
+        "nImage",
+        "rSqLimit",
+        "scale",
+        "spacingColorFar",
+        "spacingColorNear",
+        "theta",
+        "xCenter",
+        "yCenter",
+        "yY"
+      ],
+      "id": "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart",
+      "location": {
+        "agrees": null,
+        "assigned_region": null,
+        "assigned_source_label": null,
+        "computed_region": "Ga01",
+        "exponent": "2",
+        "exponent_basis": "explicit",
+        "hemisphere": "axis",
+        "method": "mandart-map-decimal-v1",
+        "status": "mapped"
+      },
+      "name": "AAD1_2026-11-30T18-16-00-294Z",
+      "numeric_parameters": {
+        "dFIterMin": "0",
+        "imageHeight": "1000",
+        "imageWidth": "1100",
+        "iterationsMax": "10000",
+        "leftNumber": "1",
+        "mandPowerReal": "2",
+        "nBlocks": "60",
+        "nImage": "0",
+        "rSqLimit": "400",
+        "scale": "430",
+        "spacingColorFar": "3",
+        "spacingColorNear": "25",
+        "theta": "0",
+        "xCenter": "-0.75",
+        "yCenter": "0",
+        "yY": "0.46"
+      },
+      "parse_status": "valid",
+      "thumbnail": {
+        "candidate_ids": [],
+        "evidence": "no exact-stem image",
+        "image_id": null,
+        "status": "missing",
+        "url": null
+      }
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
       "definition_asset_id": "MandArt-Discoveries:denisecase/DMC1.mandart",
       "definition_sha256": "00f7600af963e82649ba637927a2338d1a1ea8c8c3d3b9f73afa3052f74d9509",
       "definition_tree": {
@@ -72509,6 +73098,445 @@
         "status": "missing",
         "url": null
       }
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "definition_asset_id": "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart",
+      "definition_sha256": "a1bcee85ed4c086df3ad7cf3c00b609a3c7327f978af05769346a09d59db887e",
+      "definition_tree": {
+        "type": "object",
+        "value": {
+          "dFIterMin": {
+            "type": "number",
+            "value": "0"
+          },
+          "hues": {
+            "type": "array",
+            "value": [
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "17"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.0667"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.0667"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.0667"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "17"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "9d62e600-547f-493f-8c79-f7b1203c996c"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "1"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "17"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "58"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.2275"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.2275"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.2275"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "58"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "5aec93b9-7db5-4fcc-b2e3-ec18d27f3130"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "2"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "58"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "109"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.4275"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.4275"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.4275"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "109"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "5c0fcb6e-eedb-4192-b77f-f96953c713c4"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "3"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "109"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "156"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.6118"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.6118"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.6118"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "156"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "46535212-35de-4cf9-8118-1434f069afbc"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "4"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "156"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "201"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.7882"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.7882"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.7882"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "201"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "61ae3044-6a96-4e6a-bb5d-47b0a0e2fe19"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "5"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "201"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "255"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "1"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "1"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "1"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "255"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "99603ba2-2abb-4cf3-ae65-4f341a255586"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "6"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "255"
+                  }
+                }
+              }
+            ]
+          },
+          "huesEstimatedPrintPreview": {
+            "type": "array",
+            "value": []
+          },
+          "huesOptimizedForPrinter": {
+            "type": "array",
+            "value": []
+          },
+          "id": {
+            "type": "string",
+            "value": "64fb31df-9d0e-479e-b3c6-3c2352661467"
+          },
+          "imageHeight": {
+            "type": "number",
+            "value": "1000"
+          },
+          "imageWidth": {
+            "type": "number",
+            "value": "1000"
+          },
+          "iterationsMax": {
+            "type": "number",
+            "value": "10000"
+          },
+          "leftNumber": {
+            "type": "number",
+            "value": "1"
+          },
+          "mandColor": {
+            "type": "array",
+            "value": [
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              }
+            ]
+          },
+          "mandPowerReal": {
+            "type": "number",
+            "value": "2"
+          },
+          "nBlocks": {
+            "type": "number",
+            "value": "67"
+          },
+          "nImage": {
+            "type": "number",
+            "value": "0"
+          },
+          "rSqLimit": {
+            "type": "number",
+            "value": "400"
+          },
+          "scale": {
+            "type": "number",
+            "value": "1900000000000000"
+          },
+          "spacingColorFar": {
+            "type": "number",
+            "value": "13"
+          },
+          "spacingColorNear": {
+            "type": "number",
+            "value": "26"
+          },
+          "theta": {
+            "type": "number",
+            "value": "155"
+          },
+          "xCenter": {
+            "type": "number",
+            "value": "-0.0495165991675835"
+          },
+          "yCenter": {
+            "type": "number",
+            "value": "0.674605750544184"
+          },
+          "yY": {
+            "type": "number",
+            "value": "0.3"
+          }
+        }
+      },
+      "definition_url": "../../denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart",
+      "format_keys": [
+        "dFIterMin",
+        "hues",
+        "huesEstimatedPrintPreview",
+        "huesOptimizedForPrinter",
+        "id",
+        "imageHeight",
+        "imageWidth",
+        "iterationsMax",
+        "leftNumber",
+        "mandColor",
+        "mandPowerReal",
+        "nBlocks",
+        "nImage",
+        "rSqLimit",
+        "scale",
+        "spacingColorFar",
+        "spacingColorNear",
+        "theta",
+        "xCenter",
+        "yCenter",
+        "yY"
+      ],
+      "id": "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart",
+      "location": {
+        "agrees": null,
+        "assigned_region": null,
+        "assigned_source_label": null,
+        "computed_region": "Id11",
+        "exponent": "2",
+        "exponent_basis": "explicit",
+        "hemisphere": "upper",
+        "method": "mandart-map-decimal-v1",
+        "status": "mapped"
+      },
+      "name": "Frame09_2026-11-30T18-18-29-173Z",
+      "numeric_parameters": {
+        "dFIterMin": "0",
+        "imageHeight": "1000",
+        "imageWidth": "1000",
+        "iterationsMax": "10000",
+        "leftNumber": "1",
+        "mandPowerReal": "2",
+        "nBlocks": "67",
+        "nImage": "0",
+        "rSqLimit": "400",
+        "scale": "1900000000000000",
+        "spacingColorFar": "13",
+        "spacingColorNear": "26",
+        "theta": "155",
+        "xCenter": "-0.0495165991675835",
+        "yCenter": "0.674605750544184",
+        "yY": "0.3"
+      },
+      "parse_status": "valid",
+      "thumbnail": {
+        "candidate_ids": [],
+        "evidence": "no exact-stem image",
+        "image_id": null,
+        "status": "missing",
+        "url": null
+      }
     }
   ],
   "duplicate_content_groups": [
@@ -72644,7 +73672,7 @@
   "schema_version": "2.0.0",
   "source": {
     "annotations_sha256": "364537e7628458ce07f99d97777953324410afe8b7e5644ca9aa1bdeb4898032",
-    "asset_manifest_sha256": "ce5ddd495c60768c92e31e50c1c0a55190f9b415fad28333bbdf74aa2847c2b1",
+    "asset_manifest_sha256": "38e6771fcb17d004a5bc810603daca97d78b8a7c8da417d893ce5ee46f3eef05",
     "map": {
       "method": "mandart-map-decimal-v1",
       "path": "MandArtMap.png",

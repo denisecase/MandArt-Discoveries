@@ -695,8 +695,18 @@
     "png_path": "../../brucehjohnson/frame_pix/Frame60.png"
   },
   {
+    "mandart_url": "../../denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart",
+    "name": "AAD1_2026-11-30T18-16-00-294Z",
+    "png_path": null
+  },
+  {
     "mandart_url": "../../denisecase/DMC1.mandart",
     "name": "DMC1",
+    "png_path": null
+  },
+  {
+    "mandart_url": "../../denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart",
+    "name": "Frame09_2026-11-30T18-18-29-173Z",
     "png_path": null
   }
 ]
