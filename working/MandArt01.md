@@ -6,7 +6,7 @@ MandArt is the ultimate app for creating custom art from the Mandelbrot set.
 
 Read more in the articles below.
 
-![Example](mandart2.jpg)
+Original image unavailable in the repository (`mandart2.jpg`).
 
 The picture shown is an example of what you can find.
 It has Mini-Mands, swirls, and regions that look like bull's-eyes.

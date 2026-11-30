@@ -19,6 +19,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Repaired 90 broken local artwork references across eight documentation pages:
+  redirected 87 to retained source assets and replaced three unavailable targets
+  with explicit notes. Added a local asset-link regression check, including
+  filename case validation for Linux CI, without suppressing Lychee errors.
 - Removed 25 byte-identical PNG copies from `brucehjohnson/_`, retaining
   matching source images elsewhere. Added explicit image associations for
   the remaining `Round1` and `Top1` definitions and regenerated both catalogs.
@@ -132,6 +136,11 @@ uvx prek run --all-files
 uv run ruff format .
 uv run ruff check . --fix
 
+# validate code and documentation
+uv run ty check
+uv run python -m pytest
+uv run python -m zensical build
+
 # recommended automated fixes
 uvx gha-tools autoupdate --pin=all --write .github/workflows
 uvx zizmor@latest .github/ --fix=all
@@ -140,11 +149,6 @@ npx markdownlint-cli2 --fix
 # regenerate and validate catalogs from current source contents
 uv run mandart-catalog build
 uv run mandart-catalog check
-
-# validate code and documentation
-uv run ty check
-uv run python -m pytest
-uv run python -m zensical build
 ```
 
 ### Task 3. Commit, push, tag

@@ -233,7 +233,7 @@ These are taken from the Tops region.
 
 ### MandArt 1
 
-<a href="MandArt1.mandart" download="MandArt1.mandart">Click here to download</a><br>
+<a href="Examplesstashed/MandArt%201.mandart" download="MandArt1.mandart">Click here to download</a><br>
 !["MandArt1"](MandArt1.png)
 
 ### MandArt 2

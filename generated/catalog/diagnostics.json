@@ -1,9 +1,9 @@
 {
   "counts": {
     "definitions": 212,
-    "images": 221,
-    "images_without_definition": 54,
-    "jpeg_named_png": 116,
+    "images": 219,
+    "images_without_definition": 52,
+    "jpeg_named_png": 114,
     "legacy_entries": 212,
     "mapped_definitions": 25,
     "mapped_regions": 6,
@@ -242,13 +242,6 @@
       "detail": "image/jpeg",
       "paths": [
         "brucehjohnson/Bhj1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Bhj1_DUP_1.png"
       ]
     },
     {
@@ -704,13 +697,6 @@
       "detail": "image/jpeg",
       "paths": [
         "brucehjohnson/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
-        "brucehjohnson/Rectangle1_DUP_1.png"
       ]
     },
     {
@@ -1237,13 +1223,6 @@
       "code": "image-without-definition",
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
-        "brucehjohnson/Bhj1_DUP_1.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
         "brucehjohnson/Diamonds/Diamonds.png"
       ]
     },
@@ -1441,13 +1420,6 @@
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
         "brucehjohnson/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "brucehjohnson/Rectangle1_DUP_1.png"
       ]
     },
     {

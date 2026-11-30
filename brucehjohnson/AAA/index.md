@@ -29,7 +29,7 @@ These are taken from the AAA region.
 
 ## AAA4
 
-<a href="AAA4.mandart" download="AAA4.mandart">Click here to download</a><br>
+Definition unavailable in the repository.
 !["AAA4"](AAA4.png)
 
 ## AAA5

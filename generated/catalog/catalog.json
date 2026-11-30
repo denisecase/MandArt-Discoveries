@@ -3242,33 +3242,6 @@
           "brucehjohnson"
         ]
       },
-      "byte_size": 173581,
-      "filename": "Bhj1_DUP_1.png",
-      "id": "MandArt-Discoveries:brucehjohnson/Bhj1_DUP_1.png",
-      "kind": "image",
-      "media_type": "image/jpeg",
-      "path": "brucehjohnson/Bhj1_DUP_1.png",
-      "sha256": "d7800c9c2d25aaed07195a6fc959824035dfe34849915f4dbc4960b3f0352fc7",
-      "url": "../../brucehjohnson/Bhj1_DUP_1.png"
-    },
-    {
-      "annotations": {
-        "assigned_region": null,
-        "assigned_region_evidence": null,
-        "assigned_source_label": null,
-        "collections": [],
-        "contributor": {
-          "basis": "contributor directory and original contributor index",
-          "evidence": "brucehjohnson/index.md",
-          "id": "brucehjohnson",
-          "name": "Bruce H. Johnson"
-        },
-        "forms": [],
-        "organization_labels": [],
-        "source_organization": [
-          "brucehjohnson"
-        ]
-      },
       "byte_size": 1175,
       "filename": "DMC1.mandart",
       "id": "MandArt-Discoveries:brucehjohnson/DMC1.mandart",
@@ -8027,33 +8000,6 @@
       "path": "brucehjohnson/Rectangle1.png",
       "sha256": "033ca0a9ff5e4a9b23f39ef78dfbcd8179dffc2891e6b06d95110b94c9bd0fe5",
       "url": "../../brucehjohnson/Rectangle1.png"
-    },
-    {
-      "annotations": {
-        "assigned_region": null,
-        "assigned_region_evidence": null,
-        "assigned_source_label": null,
-        "collections": [],
-        "contributor": {
-          "basis": "contributor directory and original contributor index",
-          "evidence": "brucehjohnson/index.md",
-          "id": "brucehjohnson",
-          "name": "Bruce H. Johnson"
-        },
-        "forms": [],
-        "organization_labels": [],
-        "source_organization": [
-          "brucehjohnson"
-        ]
-      },
-      "byte_size": 462333,
-      "filename": "Rectangle1_DUP_1.png",
-      "id": "MandArt-Discoveries:brucehjohnson/Rectangle1_DUP_1.png",
-      "kind": "image",
-      "media_type": "image/jpeg",
-      "path": "brucehjohnson/Rectangle1_DUP_1.png",
-      "sha256": "033ca0a9ff5e4a9b23f39ef78dfbcd8179dffc2891e6b06d95110b94c9bd0fe5",
-      "url": "../../brucehjohnson/Rectangle1_DUP_1.png"
     },
     {
       "annotations": {
@@ -14258,9 +14204,9 @@
   ],
   "counts": {
     "definitions": 212,
-    "images": 221,
-    "images_without_definition": 54,
-    "jpeg_named_png": 116,
+    "images": 219,
+    "images_without_definition": 52,
+    "jpeg_named_png": 114,
     "legacy_entries": 212,
     "mapped_definitions": 25,
     "mapped_regions": 6,
@@ -107078,8 +107024,7 @@
       "kind": "image",
       "occurrence_ids": [
         "MandArt-Discoveries:brucehjohnson/Examplesstashed/Rectangle1.png",
-        "MandArt-Discoveries:brucehjohnson/Rectangle1.png",
-        "MandArt-Discoveries:brucehjohnson/Rectangle1_DUP_1.png"
+        "MandArt-Discoveries:brucehjohnson/Rectangle1.png"
       ],
       "sha256": "033ca0a9ff5e4a9b23f39ef78dfbcd8179dffc2891e6b06d95110b94c9bd0fe5"
     },
@@ -107241,7 +107186,6 @@
       "occurrence_ids": [
         "MandArt-Discoveries:brucehjohnson/AAD/AAD1.png",
         "MandArt-Discoveries:brucehjohnson/Bhj1.png",
-        "MandArt-Discoveries:brucehjohnson/Bhj1_DUP_1.png",
         "MandArt-Discoveries:brucehjohnson/Examplesstashed/Bhj1.png",
         "MandArt-Discoveries:brucehjohnson/Examplesstashed/dmc.png",
         "MandArt-Discoveries:brucehjohnson/dmc.png"
@@ -107265,7 +107209,7 @@
   "schema_version": "2.0.0",
   "source": {
     "annotations_sha256": "840137c237ba10b636af579d30c86bc8154fac6c4ba38453edf9c9103b719d4f",
-    "asset_manifest_sha256": "b24d4c85c10fd14cccf5e7846d73e632720582f0b35009376246a6028f30799f",
+    "asset_manifest_sha256": "d433968289f23c174beef99bd09557460196aee1882ee77bb439e5a82d1c8609",
     "map": {
       "method": "mandart-map-decimal-v1",
       "path": "MandArtMap.png",
