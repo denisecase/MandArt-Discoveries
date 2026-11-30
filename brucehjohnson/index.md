@@ -275,22 +275,22 @@ These are taken from the Tops region.
 
 ### Rectangle 1
 
-<a href="Rectangle1.mandart" download="Rectangle1.mandart">Click here to download</a><br>
+<a href="Rectangles/Rectangle1.mandart" download="Rectangle1.mandart">Click here to download</a><br>
 !["Rectangle1"](Rectangle1.png)
 
 ### Rectangle 2
 
-<a href="Rectangle2.mandart" download="Rectangle2.mandart">Click here to download</a><br>
-!["Rectangle2"](Rectangle2.png)
+<a href="Rectangles/Rectangle2.mandart" download="Rectangle2.mandart">Click here to download</a><br>
+!["Rectangle2"](Rectangles/Rectangle2.png)
 
 ### Rectangle 3
 
-<a href="Rectangle3.mandart" download="Rectangle3.mandart">Click here to download</a><br>
+<a href="Rectangles/Rectangle3.mandart" download="Rectangle3.mandart">Click here to download</a><br>
 No image available
 
 ### Rectangle 4
 
-<a href="Rectangle4.mandart" download="Rectangle4.mandart">Click here to download</a><br>
+<a href="Rectangles/Rectangle4.mandart" download="Rectangle4.mandart">Click here to download</a><br>
 No image available
 
 ### Rectangle 5
@@ -301,4 +301,4 @@ No image available
 ### Sea Horse
 
 <a href="Seahorse.mandart" download="Seahorse.mandart">Click here to download</a><br>
-!["Seahorse"](Seahorse.png)
+!["Seahorse"](Seahorses/Seahorse.png)

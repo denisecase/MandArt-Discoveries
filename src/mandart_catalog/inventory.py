@@ -23,6 +23,8 @@ EXCLUDED_ROOTS = {
     ".ruff_cache",
     "build",
     "dist",
+    "site",
+    ".cache",
 }
 
 

@@ -32,8 +32,8 @@ These are taken from the brucehjohnson/MAPPED/Ga03 region.
 
 ## Seahorse
 
-<a href="Seahorse.mandart" download="Seahorse.mandart">Click here to download</a><br>
-!["Seahorse"](Seahorse.png)
+<a href="../../Seahorses/Seahorse.mandart" download="Seahorse.mandart">Click here to download</a><br>
+!["Seahorse"](../../Seahorses/Seahorse.png)
 
 ## Seahorses
 

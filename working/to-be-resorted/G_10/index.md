@@ -12,17 +12,17 @@ These are taken from the G_10 region.
 
 ## AAB1
 
-<a href="AAB1.mandart" download="AAB1.mandart">Click here to download</a><br>
+<a href="../../../brucehjohnson/AAB/AAB1.mandart" download="AAB1.mandart">Click here to download</a><br>
 !["AAB1"](AAB1.png)
 
 ## AAB2
 
-<a href="AAB2.mandart" download="AAB2.mandart">Click here to download</a><br>
+<a href="../../../brucehjohnson/AAB/AAB2.mandart" download="AAB2.mandart">Click here to download</a><br>
 !["AAB2"](AAB2.png)
 
 ## AAB3
 
-<a href="AAB3.mandart" download="AAB3.mandart">Click here to download</a><br>
+<a href="../../../brucehjohnson/AAB/AAB3.mandart" download="AAB3.mandart">Click here to download</a><br>
 !["AAB3"](AAB3.png)
 
 ## Top

@@ -13,22 +13,22 @@ These are taken from the brucehjohnson/MAPPED/Db01 region.
 ## AAC
 
 Not available for download
-!["AAC"](AAC.png)
+!["AAC"](../../AAC/AAC.png)
 
 ## AAC1
 
-<a href="AAC1.mandart" download="AAC1.mandart">Click here to download</a><br>
-!["AAC1"](AAC1.png)
+<a href="../../AAC/AAC1.mandart" download="AAC1.mandart">Click here to download</a><br>
+!["AAC1"](../../AAC/AAC1.png)
 
 ## AAC1_bak
 
 Not available for download
-!["AAC1_bak"](AAC1_bak.png)
+!["AAC1_bak"](../../AAC/AAC1.png)
 
 ## AAC2
 
-<a href="AAC2.mandart" download="AAC2.mandart">Click here to download</a><br>
-!["AAC2"](AAC2.png)
+<a href="../../AAC/AAC2.mandart" download="AAC2.mandart">Click here to download</a><br>
+!["AAC2"](../../AAC/AAC2.png)
 
 ## Frame19
 

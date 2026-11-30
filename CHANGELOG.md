@@ -11,6 +11,17 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Changed
+
+- Removed 88 byte-identical definition copies in favor of unambiguous named
+  collection and artistic form occurrences, and 106 redundant image copies.
+  Retained all distinct definition and image contents, contributor attribution,
+  and ambiguous duplicate groups for review.
+- Repaired affected download and image links in source index pages while
+  retaining regional presentation and source notices; regenerated both catalogs.
+- Excluded documentation build output (`site/`) and cache (`.cache/`) from
+  discovery scanning, with regression coverage.
+
 ---
 
 ## [1.0.0] - 2026-11-29

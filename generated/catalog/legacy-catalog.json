@@ -325,16 +325,6 @@
     "png_path": "../../brucehjohnson/Examplesstashed/MandArt%208.png"
   },
   {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/Rectangle1.mandart",
-    "name": "Rectangle1",
-    "png_path": "../../brucehjohnson/Examplesstashed/Rectangle1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Examplesstashed/Rectangle2.mandart",
-    "name": "Rectangle2",
-    "png_path": "../../brucehjohnson/Examplesstashed/Rectangle2.png"
-  },
-  {
     "mandart_url": "../../brucehjohnson/Lefts/Left.mandart",
     "name": "Left",
     "png_path": null
@@ -348,16 +338,6 @@
     "mandart_url": "../../brucehjohnson/MA.mandart",
     "name": "MA",
     "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Db01/AAC1.mandart",
-    "name": "AAC1",
-    "png_path": "../../brucehjohnson/MAPPED/Db01/AAC1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Db01/AAC2.mandart",
-    "name": "AAC2",
-    "png_path": "../../brucehjohnson/MAPPED/Db01/AAC2.png"
   },
   {
     "mandart_url": "../../brucehjohnson/MAPPED/Db01/Frame19.mandart",
@@ -675,11 +655,6 @@
     "png_path": "../../brucehjohnson/MAPPED/Ga03/Frame43.png"
   },
   {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ga03/Seahorse.mandart",
-    "name": "Seahorse",
-    "png_path": "../../brucehjohnson/MAPPED/Ga03/Seahorse.png"
-  },
-  {
     "mandart_url": "../../brucehjohnson/MAPPED/Gd09/Frame55.mandart",
     "name": "Frame55",
     "png_path": "../../brucehjohnson/MAPPED/Gd09/Frame55.png"
@@ -688,16 +663,6 @@
     "mandart_url": "../../brucehjohnson/MAPPED/Gd09/Frame55_1.mandart",
     "name": "Frame55_1",
     "png_path": "../../brucehjohnson/MAPPED/Gd09/Frame55_1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Hb10/AAG1.mandart",
-    "name": "AAG1",
-    "png_path": "../../brucehjohnson/MAPPED/Hb10/AAG1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Hb10/AAG2.mandart",
-    "name": "AAG2",
-    "png_path": "../../brucehjohnson/MAPPED/Hb10/AAG2.png"
   },
   {
     "mandart_url": "../../brucehjohnson/MAPPED/Hb10/Frame27.mandart",
@@ -723,36 +688,6 @@
     "mandart_url": "../../brucehjohnson/MAPPED/Hc11/Round1.mandart",
     "name": "Round1",
     "png_path": "../../brucehjohnson/MAPPED/Hc11/Round1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ia11/AAB1%20copy.mandart",
-    "name": "AAB1 copy",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ia11/AAB1.mandart",
-    "name": "AAB1",
-    "png_path": "../../brucehjohnson/MAPPED/Ia11/AAB1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ia11/AAB2%20copy.mandart",
-    "name": "AAB2 copy",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ia11/AAB2.mandart",
-    "name": "AAB2",
-    "png_path": "../../brucehjohnson/MAPPED/Ia11/AAB2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ia11/AAB3%20copy.mandart",
-    "name": "AAB3 copy",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Ia11/AAB3.mandart",
-    "name": "AAB3",
-    "png_path": "../../brucehjohnson/MAPPED/Ia11/AAB3.png"
   },
   {
     "mandart_url": "../../brucehjohnson/MAPPED/Ia11/Frame16.mandart",
@@ -793,91 +728,6 @@
     "mandart_url": "../../brucehjohnson/MAPPED/Ia11/Top1.mandart",
     "name": "Top1",
     "png_path": "../../brucehjohnson/MAPPED/Ia11/Top1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA1.mandart",
-    "name": "AAA1",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA10.mandart",
-    "name": "AAA10",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA10.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA12.mandart",
-    "name": "AAA12",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA12.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA13.mandart",
-    "name": "AAA13",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA13.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA2.mandart",
-    "name": "AAA2",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA3.mandart",
-    "name": "AAA3",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA5.mandart",
-    "name": "AAA5",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA5.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAA9.mandart",
-    "name": "AAA9",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAA9.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAE1.mandart",
-    "name": "AAE1",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAE1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAE2.mandart",
-    "name": "AAE2",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAE2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAE3.mandart",
-    "name": "AAE3",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAE3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAE4.mandart",
-    "name": "AAE4",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAE4.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAE5.mandart",
-    "name": "AAE5",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAE5.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAF1.mandart",
-    "name": "AAF1",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAF1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAF2.mandart",
-    "name": "AAF2",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAF2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAF3.mandart",
-    "name": "AAF3",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAF3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/MAPPED/Id11/AAF4.mandart",
-    "name": "AAF4",
-    "png_path": "../../brucehjohnson/MAPPED/Id11/AAF4.png"
   },
   {
     "mandart_url": "../../brucehjohnson/MAPPED/Id11/Frame06.mandart",
@@ -1130,26 +980,6 @@
     "png_path": "../../brucehjohnson/MandArt8.png"
   },
   {
-    "mandart_url": "../../brucehjohnson/Rectangle1.mandart",
-    "name": "Rectangle1",
-    "png_path": "../../brucehjohnson/Rectangle1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Rectangle2.mandart",
-    "name": "Rectangle2",
-    "png_path": "../../brucehjohnson/Rectangle2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Rectangle3.mandart",
-    "name": "Rectangle3",
-    "png_path": "../../brucehjohnson/Rectangle3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Rectangle4.mandart",
-    "name": "Rectangle4",
-    "png_path": "../../brucehjohnson/Rectangle4.png"
-  },
-  {
     "mandart_url": "../../brucehjohnson/Rectangle5.mandart",
     "name": "Rectangle5",
     "png_path": "../../brucehjohnson/Rectangle5.png"
@@ -1195,11 +1025,6 @@
     "png_path": "../../brucehjohnson/Rounds/Round1.png"
   },
   {
-    "mandart_url": "../../brucehjohnson/Sea%20horse.mandart",
-    "name": "Sea horse",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../brucehjohnson/Seahorses/Seahorse.mandart",
     "name": "Seahorse",
     "png_path": "../../brucehjohnson/Seahorses/Seahorse.png"
@@ -1235,126 +1060,6 @@
     "png_path": "../../brucehjohnson/Tops/Top1.png"
   },
   {
-    "mandart_url": "../../brucehjohnson/_/AAA1.mandart",
-    "name": "AAA1",
-    "png_path": "../../brucehjohnson/_/AAA1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAA10.mandart",
-    "name": "AAA10",
-    "png_path": "../../brucehjohnson/_/AAA10.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAA12.mandart",
-    "name": "AAA12",
-    "png_path": "../../brucehjohnson/_/AAA12.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAA13.mandart",
-    "name": "AAA13",
-    "png_path": "../../brucehjohnson/_/AAA13.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAA2.mandart",
-    "name": "AAA2",
-    "png_path": "../../brucehjohnson/_/AAA2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAA3.mandart",
-    "name": "AAA3",
-    "png_path": "../../brucehjohnson/_/AAA3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAA5.mandart",
-    "name": "AAA5",
-    "png_path": "../../brucehjohnson/_/AAA5.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAA9.mandart",
-    "name": "AAA9",
-    "png_path": "../../brucehjohnson/_/AAA9.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAB1.mandart",
-    "name": "AAB1",
-    "png_path": "../../brucehjohnson/_/AAB1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAB2.mandart",
-    "name": "AAB2",
-    "png_path": "../../brucehjohnson/_/AAB2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAB3.mandart",
-    "name": "AAB3",
-    "png_path": "../../brucehjohnson/_/AAB3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAC1.mandart",
-    "name": "AAC1",
-    "png_path": "../../brucehjohnson/_/AAC1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAC2.mandart",
-    "name": "AAC2",
-    "png_path": "../../brucehjohnson/_/AAC2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAE1.mandart",
-    "name": "AAE1",
-    "png_path": "../../brucehjohnson/_/AAE1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAE2.mandart",
-    "name": "AAE2",
-    "png_path": "../../brucehjohnson/_/AAE2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAE3.mandart",
-    "name": "AAE3",
-    "png_path": "../../brucehjohnson/_/AAE3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAE4.mandart",
-    "name": "AAE4",
-    "png_path": "../../brucehjohnson/_/AAE4.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAE5.mandart",
-    "name": "AAE5",
-    "png_path": "../../brucehjohnson/_/AAE5.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAF1.mandart",
-    "name": "AAF1",
-    "png_path": "../../brucehjohnson/_/AAF1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAF2.mandart",
-    "name": "AAF2",
-    "png_path": "../../brucehjohnson/_/AAF2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAF3.mandart",
-    "name": "AAF3",
-    "png_path": "../../brucehjohnson/_/AAF3.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAF4.mandart",
-    "name": "AAF4",
-    "png_path": "../../brucehjohnson/_/AAF4.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAG1.mandart",
-    "name": "AAG1",
-    "png_path": "../../brucehjohnson/_/AAG1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/AAG2.mandart",
-    "name": "AAG2",
-    "png_path": "../../brucehjohnson/_/AAG2.png"
-  },
-  {
     "mandart_url": "../../brucehjohnson/_/Round.mandart",
     "name": "Round",
     "png_path": null
@@ -1363,11 +1068,6 @@
     "mandart_url": "../../brucehjohnson/_/Round1.mandart",
     "name": "Round1",
     "png_path": "../../brucehjohnson/_/Round1.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/_/Seahorse.mandart",
-    "name": "Seahorse",
-    "png_path": "../../brucehjohnson/_/Seahorse.png"
   },
   {
     "mandart_url": "../../brucehjohnson/_/Top.mandart",
@@ -1685,21 +1385,6 @@
     "png_path": null
   },
   {
-    "mandart_url": "../../working/to-be-resorted/G_10/AAB1.mandart",
-    "name": "AAB1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/G_10/AAB2.mandart",
-    "name": "AAB2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/G_10/AAB3.mandart",
-    "name": "AAB3",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../working/to-be-resorted/G_10/Top.mandart",
     "name": "Top",
     "png_path": null
@@ -1710,43 +1395,13 @@
     "png_path": null
   },
   {
-    "mandart_url": "../../working/to-be-resorted/P_01/AAJ1.mandart",
-    "name": "AAJ1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/P_01/AAJ2.mandart",
-    "name": "AAJ2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/P_01/AAJ3.mandart",
-    "name": "AAJ3",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../working/to-be-resorted/P_01/Diamond.mandart",
     "name": "Diamond",
     "png_path": null
   },
   {
-    "mandart_url": "../../working/to-be-resorted/P_01/Diamond1.mandart",
-    "name": "Diamond1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/P_01/Diamond2.mandart",
-    "name": "Diamond2",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../working/to-be-resorted/P_01/Diamond3.mandart",
     "name": "Diamond3",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/Q_05/Rectangle4.mandart",
-    "name": "Rectangle4",
     "png_path": null
   },
   {
@@ -1760,36 +1415,6 @@
     "png_path": null
   },
   {
-    "mandart_url": "../../working/to-be-resorted/p_00/AAL1.mandart",
-    "name": "AAL1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/p_00/AAL2.mandart",
-    "name": "AAL2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/p_00/AAL3.mandart",
-    "name": "AAL3",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/p_00/AAL4.mandart",
-    "name": "AAL4",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/p_00/AAL5.mandart",
-    "name": "AAL5",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/p_00/Dragon1.mandart",
-    "name": "Dragon1",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../working/to-be-resorted/p_00/Spiral.mandart",
     "name": "Spiral",
     "png_path": null
@@ -1797,61 +1422,6 @@
   {
     "mandart_url": "../../working/to-be-resorted/p_00/Spiral1.mandart",
     "name": "Spiral1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_00/AAK1.mandart",
-    "name": "AAK1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_00/AAK2.mandart",
-    "name": "AAK2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_01/Dragon2.mandart",
-    "name": "Dragon2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_01/Rectangle1%20copy.mandart",
-    "name": "Rectangle1 copy",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_01/Rectangle1.mandart",
-    "name": "Rectangle1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_01/Rectangle2%20copy.mandart",
-    "name": "Rectangle2 copy",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_01/Rectangle2.mandart",
-    "name": "Rectangle2",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_01/Rectangle3.mandart",
-    "name": "Rectangle3",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/q_03/Dragons3.mandart",
-    "name": "Dragons3",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/x_02/Swirl1.mandart",
-    "name": "Swirl1",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/x_02/Swirl2.mandart",
-    "name": "Swirl2",
     "png_path": null
   },
   {
@@ -1867,16 +1437,6 @@
   {
     "mandart_url": "../../working/to-be-resorted/y_00/MA.mandart",
     "name": "MA",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/AAA7.mandart",
-    "name": "AAA7",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../working/to-be-resorted/y_01/AAA8.mandart",
-    "name": "AAA8",
     "png_path": null
   },
   {

@@ -204,6 +204,8 @@ def test_all_development_directories_are_excluded(source):
         "generated",
         "build",
         "dist",
+        "site",
+        ".cache",
     ):
         write(source, folder + "/not-art.mandart", DEFINITION)
         write(source, folder + "/not-art.png", PNG)
