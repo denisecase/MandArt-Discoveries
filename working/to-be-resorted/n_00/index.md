@@ -42,8 +42,8 @@ These are taken from the n_00 region.
 
 ## Spiral
 
-<a href="../../../brucehjohnson/Spirals/Spiral.mandart" download="Spiral.mandart">Click here to download</a><br>
-!["Spiral"](../../../brucehjohnson/Spirals/Spiral.png)
+<a href="../../../brucehjohnson/Spirals/Spiral1.mandart" download="Spiral.mandart">Click here to download</a><br>
+!["Spiral"](../../../brucehjohnson/Spirals/Spiral1.png)
 
 ## Spiral1
 

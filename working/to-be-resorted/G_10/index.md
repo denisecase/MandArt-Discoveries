@@ -27,7 +27,7 @@ These are taken from the G_10 region.
 
 ## Top
 
-<a href="../../../brucehjohnson/Tops/Top.mandart" download="Top.mandart">Click here to download</a><br>
+<a href="../../../brucehjohnson/Tops/Top1.mandart" download="Top.mandart">Click here to download</a><br>
 Original image unavailable in the repository (`Top.png`).
 
 ## Top1

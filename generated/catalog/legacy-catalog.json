@@ -210,11 +210,6 @@
     "png_path": null
   },
   {
-    "mandart_url": "../../brucehjohnson/Diamonds/Diamond.mandart",
-    "name": "Diamond",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../brucehjohnson/Diamonds/Diamond1.mandart",
     "name": "Diamond1",
     "png_path": "../../brucehjohnson/Diamonds/Diamond1.png"
@@ -290,11 +285,6 @@
     "png_path": null
   },
   {
-    "mandart_url": "../../brucehjohnson/Lefts/Left.mandart",
-    "name": "Left",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../brucehjohnson/Lefts/Left1.mandart",
     "name": "Left1",
     "png_path": "../../brucehjohnson/Lefts/Left1.png"
@@ -345,16 +335,6 @@
     "png_path": "../../brucehjohnson/Rectangles/Rectangle5.png"
   },
   {
-    "mandart_url": "../../brucehjohnson/Rectangles/Rectangle5copy.mandart",
-    "name": "Rectangle5copy",
-    "png_path": null
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Rounds/Round.mandart",
-    "name": "Round",
-    "png_path": null
-  },
-  {
     "mandart_url": "../../brucehjohnson/Rounds/Round1.mandart",
     "name": "Round1",
     "png_path": "../../brucehjohnson/Rounds/Round1.png"
@@ -363,11 +343,6 @@
     "mandart_url": "../../brucehjohnson/Seahorses/Seahorse.mandart",
     "name": "Seahorse",
     "png_path": "../../brucehjohnson/Seahorses/Seahorse.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Spirals/Spiral.mandart",
-    "name": "Spiral",
-    "png_path": "../../brucehjohnson/Spirals/Spiral.png"
   },
   {
     "mandart_url": "../../brucehjohnson/Spirals/Spiral1.mandart",
@@ -383,11 +358,6 @@
     "mandart_url": "../../brucehjohnson/Swirls/Swirl2.mandart",
     "name": "Swirl2",
     "png_path": "../../brucehjohnson/Swirls/Swirl2.png"
-  },
-  {
-    "mandart_url": "../../brucehjohnson/Tops/Top.mandart",
-    "name": "Top",
-    "png_path": null
   },
   {
     "mandart_url": "../../brucehjohnson/Tops/Top1.mandart",

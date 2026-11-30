@@ -1,14 +1,14 @@
 {
   "counts": {
-    "definitions": 142,
-    "images": 165,
+    "definitions": 136,
+    "images": 164,
     "images_without_definition": 37,
-    "jpeg_named_png": 62,
-    "legacy_entries": 142,
+    "jpeg_named_png": 61,
+    "legacy_entries": 136,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 14,
-    "pairs": 128,
+    "missing_images": 9,
+    "pairs": 127,
     "unique_definition_contents": 135,
     "unique_image_contents": 150
   },
@@ -416,13 +416,6 @@
       "code": "extension-media-mismatch",
       "detail": "image/jpeg",
       "paths": [
-        "brucehjohnson/Spirals/Spiral.png"
-      ]
-    },
-    {
-      "code": "extension-media-mismatch",
-      "detail": "image/jpeg",
-      "paths": [
         "brucehjohnson/Spirals/Spiral1.png"
       ]
     },
@@ -466,21 +459,7 @@
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
-        "brucehjohnson/Diamonds/Diamond.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
         "brucehjohnson/Examplesstashed/FourSinkholes4.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Lefts/Left.mandart"
       ]
     },
     {
@@ -509,27 +488,6 @@
       "detail": "no exact-stem image",
       "paths": [
         "brucehjohnson/MAPPED/Kb02/Frame70.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Rectangles/Rectangle5copy.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Rounds/Round.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Tops/Top.mandart"
       ]
     },
     {
