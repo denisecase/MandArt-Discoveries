@@ -19,6 +19,12 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Removed redundant `Examplesstashed/Examples Mail.zip` after extracting and
+  comparing its contents: all eight images are byte-identical to existing
+  assets, and all eight definitions match existing parsed contents including
+  exact numeric representations (serialization differs). All eight discoveries
+  already map to Ga02; no new artwork was needed. Remaining archive entries
+  were macOS metadata, and no documentation links referenced the archive.
 - Repaired 90 broken local artwork references across eight documentation pages:
   redirected 87 to retained source assets and replaced three unavailable targets
   with explicit notes. Added a local asset-link regression check, including
