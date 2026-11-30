@@ -10163,20 +10163,74 @@
       "path": "denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
       "sha256": "e3122cfbf9e735011aff4a8baaf8a67cfdda465332051b953b80472fd613a400",
       "url": "../../denisecase/Frame09_2026-11-30T18-18-34-592Z.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "byte_size": 1841,
+      "filename": "Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart",
+      "id": "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart",
+      "kind": "definition",
+      "media_type": "application/json",
+      "path": "denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart",
+      "sha256": "955b83ee6a9349d83dbdbab1dab88dc968628d2e88c2531fa93da7cc671abee5",
+      "url": "../../denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "byte_size": 1360282,
+      "filename": "Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
+      "id": "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
+      "sha256": "3249d34df0e0abfa24b4b59066d1f208b2e9acc71ec664e409137c508287447d",
+      "url": "../../denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png"
     }
   ],
   "counts": {
-    "definitions": 136,
-    "images": 164,
-    "images_without_definition": 37,
+    "definitions": 137,
+    "images": 165,
+    "images_without_definition": 35,
     "jpeg_named_png": 61,
-    "legacy_entries": 136,
+    "legacy_entries": 137,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 9,
-    "pairs": 127,
-    "unique_definition_contents": 135,
-    "unique_image_contents": 150
+    "missing_images": 7,
+    "pairs": 130,
+    "unique_definition_contents": 136,
+    "unique_image_contents": 151
   },
   "discoveries": [
     {
@@ -69905,11 +69959,13 @@
       },
       "parse_status": "valid",
       "thumbnail": {
-        "candidate_ids": [],
-        "evidence": "no exact-stem image",
-        "image_id": null,
-        "status": "missing",
-        "url": null
+        "candidate_ids": [
+          "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-31-016Z.png"
+        ],
+        "evidence": "config/annotations.json image_associations: denisecase/AAD1_2026-11-30T18-16-31-016Z.png",
+        "image_id": "MandArt-Discoveries:denisecase/AAD1_2026-11-30T18-16-31-016Z.png",
+        "status": "explicit",
+        "url": "../../denisecase/AAD1_2026-11-30T18-16-31-016Z.png"
       }
     },
     {
@@ -70759,11 +70815,454 @@
       },
       "parse_status": "valid",
       "thumbnail": {
-        "candidate_ids": [],
-        "evidence": "no exact-stem image",
-        "image_id": null,
-        "status": "missing",
-        "url": null
+        "candidate_ids": [
+          "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-34-592Z.png"
+        ],
+        "evidence": "config/annotations.json image_associations: denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
+        "image_id": "MandArt-Discoveries:denisecase/Frame09_2026-11-30T18-18-34-592Z.png",
+        "status": "explicit",
+        "url": "../../denisecase/Frame09_2026-11-30T18-18-34-592Z.png"
+      }
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "definition_asset_id": "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart",
+      "definition_sha256": "955b83ee6a9349d83dbdbab1dab88dc968628d2e88c2531fa93da7cc671abee5",
+      "definition_tree": {
+        "type": "object",
+        "value": {
+          "dFIterMin": {
+            "type": "number",
+            "value": "0"
+          },
+          "hues": {
+            "type": "array",
+            "value": [
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "80"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.3137"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.1765"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.0863"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "45"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "55135a24-9458-46d2-906f-60e2783c3717"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "1"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "22"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "128"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.502"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.3725"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.1725"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "95"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "5fc9bc70-44c2-4ea8-baf4-b757f372a045"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "2"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "44"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "169"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.6627"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.6"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.3608"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "153"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "1fb57c1c-a7c0-4717-8838-2ecc1ac5515e"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "3"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "92"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "199"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.7804"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.7725"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.5961"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "197"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "906d125a-e1d5-4ee0-bd0d-dc277e5ccf9e"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "4"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "152"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "209"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.8196"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.851"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.8118"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "217"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "e9c1f0cd-84f6-4566-b46e-6120b46cc25d"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "5"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "207"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "181"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.7098"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.8314"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.898"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "212"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "e01212b3-de37-4e25-8f00-af53d77e39df"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "6"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "229"
+                  }
+                }
+              }
+            ]
+          },
+          "huesEstimatedPrintPreview": {
+            "type": "array",
+            "value": []
+          },
+          "huesOptimizedForPrinter": {
+            "type": "array",
+            "value": []
+          },
+          "id": {
+            "type": "string",
+            "value": "9b4fccd6-e73e-4fb3-b6a0-b26de62328a6"
+          },
+          "imageHeight": {
+            "type": "number",
+            "value": "686"
+          },
+          "imageWidth": {
+            "type": "number",
+            "value": "1024"
+          },
+          "iterationsMax": {
+            "type": "number",
+            "value": "10000"
+          },
+          "leftNumber": {
+            "type": "number",
+            "value": "1"
+          },
+          "mandColor": {
+            "type": "array",
+            "value": [
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              }
+            ]
+          },
+          "mandPowerReal": {
+            "type": "number",
+            "value": "2"
+          },
+          "nBlocks": {
+            "type": "number",
+            "value": "65"
+          },
+          "nImage": {
+            "type": "number",
+            "value": "0"
+          },
+          "rSqLimit": {
+            "type": "number",
+            "value": "400"
+          },
+          "scale": {
+            "type": "number",
+            "value": "500000"
+          },
+          "spacingColorFar": {
+            "type": "number",
+            "value": "5"
+          },
+          "spacingColorNear": {
+            "type": "number",
+            "value": "15"
+          },
+          "theta": {
+            "type": "number",
+            "value": "0"
+          },
+          "xCenter": {
+            "type": "number",
+            "value": "-0.7435669"
+          },
+          "yCenter": {
+            "type": "number",
+            "value": "0.1314023"
+          },
+          "yY": {
+            "type": "number",
+            "value": "0.04"
+          }
+        }
+      },
+      "definition_url": "../../denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart",
+      "format_keys": [
+        "dFIterMin",
+        "hues",
+        "huesEstimatedPrintPreview",
+        "huesOptimizedForPrinter",
+        "id",
+        "imageHeight",
+        "imageWidth",
+        "iterationsMax",
+        "leftNumber",
+        "mandColor",
+        "mandPowerReal",
+        "nBlocks",
+        "nImage",
+        "rSqLimit",
+        "scale",
+        "spacingColorFar",
+        "spacingColorNear",
+        "theta",
+        "xCenter",
+        "yCenter",
+        "yY"
+      ],
+      "id": "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z.mandart",
+      "location": {
+        "agrees": null,
+        "assigned_region": null,
+        "assigned_source_label": null,
+        "computed_region": "Ga03",
+        "exponent": "2",
+        "exponent_basis": "explicit",
+        "hemisphere": "upper",
+        "method": "mandart-map-decimal-v1",
+        "status": "mapped"
+      },
+      "name": "Seahorse_SuperiorShores_2026-11-30T18-29-04-091Z",
+      "numeric_parameters": {
+        "dFIterMin": "0",
+        "imageHeight": "686",
+        "imageWidth": "1024",
+        "iterationsMax": "10000",
+        "leftNumber": "1",
+        "mandPowerReal": "2",
+        "nBlocks": "65",
+        "nImage": "0",
+        "rSqLimit": "400",
+        "scale": "500000",
+        "spacingColorFar": "5",
+        "spacingColorNear": "15",
+        "theta": "0",
+        "xCenter": "-0.7435669",
+        "yCenter": "0.1314023",
+        "yY": "0.04"
+      },
+      "parse_status": "valid",
+      "thumbnail": {
+        "candidate_ids": [
+          "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png"
+        ],
+        "evidence": "config/annotations.json image_associations: denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
+        "image_id": "MandArt-Discoveries:denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
+        "status": "explicit",
+        "url": "../../denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png"
       }
     }
   ],
@@ -70843,8 +71342,8 @@
   "generator_version": "1.0.0",
   "schema_version": "2.0.0",
   "source": {
-    "annotations_sha256": "364537e7628458ce07f99d97777953324410afe8b7e5644ca9aa1bdeb4898032",
-    "asset_manifest_sha256": "c0f817c527ad039650e3f51497f1ea8a6b5c2904f44b7bc45b36fe57e821d442",
+    "annotations_sha256": "77e3118b5964cd14a1c8589d4d27da4183b8fb894d3c05cbb7981b5aa3d6d39e",
+    "asset_manifest_sha256": "21e702cb09347b3820da4da81f7e358a6482e3cc0b395cbdccea01052b62ff96",
     "map": {
       "method": "mandart-map-decimal-v1",
       "path": "MandArtMap.png",

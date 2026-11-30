@@ -1,16 +1,16 @@
 {
   "counts": {
-    "definitions": 136,
-    "images": 164,
-    "images_without_definition": 37,
+    "definitions": 137,
+    "images": 165,
+    "images_without_definition": 35,
     "jpeg_named_png": 61,
-    "legacy_entries": 136,
+    "legacy_entries": 137,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 9,
-    "pairs": 127,
-    "unique_definition_contents": 135,
-    "unique_image_contents": 150
+    "missing_images": 7,
+    "pairs": 130,
+    "unique_definition_contents": 136,
+    "unique_image_contents": 151
   },
   "diagnostics": [
     {
@@ -494,21 +494,7 @@
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
-        "denisecase/AAD1_2026-11-30T18-16-00-294Z.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
         "denisecase/DMC1.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "denisecase/Frame09_2026-11-30T18-18-29-173Z.mandart"
       ]
     },
     {
@@ -754,20 +740,6 @@
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
         "brucehjohnson/Tops/Tops.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "denisecase/AAD1_2026-11-30T18-16-31-016Z.png"
-      ]
-    },
-    {
-      "code": "image-without-definition",
-      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
-      "paths": [
-        "denisecase/Frame09_2026-11-30T18-18-34-592Z.png"
       ]
     },
     {
