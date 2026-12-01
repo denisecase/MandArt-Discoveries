@@ -81,6 +81,7 @@ urls.Repository = "https://github.com/denisecase/MandArt-Discoveries"
 
 scripts.mandart-catalog = "mandart_catalog.cli:main"
 scripts.mandart-render-check = "mandart_catalog.render_check:main"
+scripts.mandart-generate-previews = "mandart_catalog.generate_previews:main"
 
 # ============================================================
 # === DEPENDENCY GROUPS ===

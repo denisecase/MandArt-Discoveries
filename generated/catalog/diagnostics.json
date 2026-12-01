@@ -1,16 +1,16 @@
 {
   "counts": {
     "definitions": 138,
-    "images": 168,
+    "images": 173,
     "images_without_definition": 35,
     "jpeg_named_png": 61,
     "legacy_entries": 138,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 5,
-    "pairs": 133,
+    "missing_images": 0,
+    "pairs": 138,
     "unique_definition_contents": 138,
-    "unique_image_contents": 154
+    "unique_image_contents": 159
   },
   "diagnostics": [
     {
@@ -446,41 +446,6 @@
       "paths": [
         "brucehjohnson/Rectangle1.png",
         "brucehjohnson/Rectangles/Rectangle1.png"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/Examplesstashed/FourSinkholes4.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/MA.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/MAPPED/Dd01/Frame69.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/MAPPED/Id11/Frame611.mandart"
-      ]
-    },
-    {
-      "code": "image-association-missing",
-      "detail": "no exact-stem image",
-      "paths": [
-        "brucehjohnson/MAPPED/Kb02/Frame70.mandart"
       ]
     },
     {

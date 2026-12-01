@@ -10074,13 +10074,13 @@
           "denisecase"
         ]
       },
-      "byte_size": 1860,
+      "byte_size": 1861,
       "filename": "AAJ3_gold_2026-12-01T02-26-32-666Z.mandart",
       "id": "MandArt-Discoveries:denisecase/AAJ3_gold_2026-12-01T02-26-32-666Z.mandart",
       "kind": "definition",
       "media_type": "application/json",
       "path": "denisecase/AAJ3_gold_2026-12-01T02-26-32-666Z.mandart",
-      "sha256": "defc34c03ed6d4e5ff29be35a5290b2155f33dc16e0d818d8ade170d5a3f6f38",
+      "sha256": "70b9a2f7c468efce1e2c220ae934e8ac7b5f6d6fe5c28502fdf5abd6bada7b83",
       "url": "../../denisecase/AAJ3_gold_2026-12-01T02-26-32-666Z.mandart"
     },
     {
@@ -10331,20 +10331,130 @@
       "path": "denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png",
       "sha256": "3249d34df0e0abfa24b4b59066d1f208b2e9acc71ec664e409137c508287447d",
       "url": "../../denisecase/Seahorse_SuperiorShores_2026-11-30T18-29-38-384Z.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": null,
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "previews"
+        ]
+      },
+      "byte_size": 656417,
+      "filename": "brucehjohnson__Examplesstashed__FourSinkholes4.png",
+      "id": "MandArt-Discoveries:previews/brucehjohnson__Examplesstashed__FourSinkholes4.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "previews/brucehjohnson__Examplesstashed__FourSinkholes4.png",
+      "sha256": "30e48e537efde0dc7d746565ca013809e00c5b290b06bb1584843f871305a8f0",
+      "url": "../../previews/brucehjohnson__Examplesstashed__FourSinkholes4.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": null,
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "previews"
+        ]
+      },
+      "byte_size": 210479,
+      "filename": "brucehjohnson__MA.png",
+      "id": "MandArt-Discoveries:previews/brucehjohnson__MA.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "previews/brucehjohnson__MA.png",
+      "sha256": "1cd88a2710f5cfa0cf5289442f74ce28ef9fee9a721b26eb73ef9e1c0321a455",
+      "url": "../../previews/brucehjohnson__MA.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": null,
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "previews"
+        ]
+      },
+      "byte_size": 261286,
+      "filename": "brucehjohnson__MAPPED__Dd01__Frame69.png",
+      "id": "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Dd01__Frame69.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "previews/brucehjohnson__MAPPED__Dd01__Frame69.png",
+      "sha256": "1f65256ab918a0ee9cb151291992910b1b45c52b364b809296aea8b6d2c3f26b",
+      "url": "../../previews/brucehjohnson__MAPPED__Dd01__Frame69.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": null,
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "previews"
+        ]
+      },
+      "byte_size": 430934,
+      "filename": "brucehjohnson__MAPPED__Id11__Frame611.png",
+      "id": "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Id11__Frame611.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "previews/brucehjohnson__MAPPED__Id11__Frame611.png",
+      "sha256": "c960f90b29bf08c5d79d433644fa7f1de9dd35371b7a0c86936acf266514b7a5",
+      "url": "../../previews/brucehjohnson__MAPPED__Id11__Frame611.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": null,
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "previews"
+        ]
+      },
+      "byte_size": 348654,
+      "filename": "brucehjohnson__MAPPED__Kb02__Frame70.png",
+      "id": "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Kb02__Frame70.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "previews/brucehjohnson__MAPPED__Kb02__Frame70.png",
+      "sha256": "74b92ff50ffd3af2ff84b8b4a426bbf2f4d94bb018b3adc4a3596be7b6795275",
+      "url": "../../previews/brucehjohnson__MAPPED__Kb02__Frame70.png"
     }
   ],
   "counts": {
     "definitions": 138,
-    "images": 168,
+    "images": 173,
     "images_without_definition": 35,
     "jpeg_named_png": 61,
     "legacy_entries": 138,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 5,
-    "pairs": 133,
+    "missing_images": 0,
+    "pairs": 138,
     "unique_definition_contents": 138,
-    "unique_image_contents": 154
+    "unique_image_contents": 159
   },
   "discoveries": [
     {
@@ -34123,11 +34233,13 @@
       },
       "parse_status": "valid",
       "thumbnail": {
-        "candidate_ids": [],
-        "evidence": "no exact-stem image",
-        "image_id": null,
-        "status": "missing",
-        "url": null
+        "candidate_ids": [
+          "MandArt-Discoveries:previews/brucehjohnson__Examplesstashed__FourSinkholes4.png"
+        ],
+        "evidence": "config/annotations.toml image_associations: previews/brucehjohnson__Examplesstashed__FourSinkholes4.png",
+        "image_id": "MandArt-Discoveries:previews/brucehjohnson__Examplesstashed__FourSinkholes4.png",
+        "status": "explicit",
+        "url": "../../previews/brucehjohnson__Examplesstashed__FourSinkholes4.png"
       }
     },
     {
@@ -34962,11 +35074,13 @@
       },
       "parse_status": "valid",
       "thumbnail": {
-        "candidate_ids": [],
-        "evidence": "no exact-stem image",
-        "image_id": null,
-        "status": "missing",
-        "url": null
+        "candidate_ids": [
+          "MandArt-Discoveries:previews/brucehjohnson__MA.png"
+        ],
+        "evidence": "config/annotations.toml image_associations: previews/brucehjohnson__MA.png",
+        "image_id": "MandArt-Discoveries:previews/brucehjohnson__MA.png",
+        "status": "explicit",
+        "url": "../../previews/brucehjohnson__MA.png"
       }
     },
     {
@@ -35506,11 +35620,13 @@
       },
       "parse_status": "valid",
       "thumbnail": {
-        "candidate_ids": [],
-        "evidence": "no exact-stem image",
-        "image_id": null,
-        "status": "missing",
-        "url": null
+        "candidate_ids": [
+          "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Dd01__Frame69.png"
+        ],
+        "evidence": "config/annotations.toml image_associations: previews/brucehjohnson__MAPPED__Dd01__Frame69.png",
+        "image_id": "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Dd01__Frame69.png",
+        "status": "explicit",
+        "url": "../../previews/brucehjohnson__MAPPED__Dd01__Frame69.png"
       }
     },
     {
@@ -35882,11 +35998,13 @@
       },
       "parse_status": "valid",
       "thumbnail": {
-        "candidate_ids": [],
-        "evidence": "no exact-stem image",
-        "image_id": null,
-        "status": "missing",
-        "url": null
+        "candidate_ids": [
+          "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Id11__Frame611.png"
+        ],
+        "evidence": "config/annotations.toml image_associations: previews/brucehjohnson__MAPPED__Id11__Frame611.png",
+        "image_id": "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Id11__Frame611.png",
+        "status": "explicit",
+        "url": "../../previews/brucehjohnson__MAPPED__Id11__Frame611.png"
       }
     },
     {
@@ -36342,11 +36460,13 @@
       },
       "parse_status": "valid",
       "thumbnail": {
-        "candidate_ids": [],
-        "evidence": "no exact-stem image",
-        "image_id": null,
-        "status": "missing",
-        "url": null
+        "candidate_ids": [
+          "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Kb02__Frame70.png"
+        ],
+        "evidence": "config/annotations.toml image_associations: previews/brucehjohnson__MAPPED__Kb02__Frame70.png",
+        "image_id": "MandArt-Discoveries:previews/brucehjohnson__MAPPED__Kb02__Frame70.png",
+        "status": "explicit",
+        "url": "../../previews/brucehjohnson__MAPPED__Kb02__Frame70.png"
       }
     },
     {
@@ -69686,7 +69806,7 @@
         ]
       },
       "definition_asset_id": "MandArt-Discoveries:denisecase/AAJ3_gold_2026-12-01T02-26-32-666Z.mandart",
-      "definition_sha256": "defc34c03ed6d4e5ff29be35a5290b2155f33dc16e0d818d8ade170d5a3f6f38",
+      "definition_sha256": "70b9a2f7c468efce1e2c220ae934e8ac7b5f6d6fe5c28502fdf5abd6bada7b83",
       "definition_tree": {
         "type": "object",
         "value": {
@@ -71821,8 +71941,8 @@
   "generator_version": "1.0.0",
   "schema_version": "2.0.0",
   "source": {
-    "annotations_sha256": "a64919b81b29373ce6bd7a820ae402c1f743ec7bedf306da729a6eed056c6a1b",
-    "asset_manifest_sha256": "f90b48bf389ac115bbb2fc2417387e3b55aef4883bd076812fcf687f1b871618",
+    "annotations_sha256": "00212177e8a60f10b2e222a37f451821a1115a164eadefde6e5fd8b1a033c785",
+    "asset_manifest_sha256": "bef8b053e6f2e35f47157d8a28371c7a8b20f471347f4713c216ea240c6b82c3",
     "map": {
       "method": "mandart-map-decimal-v1",
       "path": "MandArtMap.png",

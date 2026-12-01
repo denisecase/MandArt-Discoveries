@@ -16,6 +16,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - Added `mandart-render-check`, which renders every definition with
   `mandart-cli preview` into a temporary directory and reports files the
   engine rejects. The catalog test suite covers its reporting with a fake engine.
+- Added `mandart-generate-previews`, which renders `previews/` images with
+  `mandart-cli preview` for definitions the catalog lists without an image, and
+  records engine version, dimensions, and SHA-256 in `previews/previews.json`.
 
 ### Restored
 
@@ -183,9 +186,12 @@ npx markdownlint-cli2 --fix
 uv run mandart-catalog build
 uv run mandart-catalog check
 
-# render every definition with the engine
-cargo install mandart-cli --locked
-uv run mandart-render-check
+# render every definition with the engine (as needed)
+# cargo install mandart-cli --locked
+# uv run mandart-render-check
+
+# generate previews for definitions that have no image (as needed)
+# uv run mandart-generate-previews
 ```
 
 ### Task 3. Commit, push, tag

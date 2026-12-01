@@ -1,0 +1,47 @@
+{
+  "brucehjohnson/Examplesstashed/FourSinkholes4.mandart": {
+    "definition_sha256": "c03eb7ede137a6fca29afc91066a736824ba5d1d51709164c33b3223ee0a0b16",
+    "engine": "mandart-cli 0.4.0",
+    "height": 427,
+    "max_edge": 512,
+    "preview": "previews/brucehjohnson__Examplesstashed__FourSinkholes4.png",
+    "sha256": "30e48e537efde0dc7d746565ca013809e00c5b290b06bb1584843f871305a8f0",
+    "width": 512
+  },
+  "brucehjohnson/MA.mandart": {
+    "definition_sha256": "9c608acb84633270542ebe84439bf1f18ca303c5ec4a83276bd3e213478d8798",
+    "engine": "mandart-cli 0.4.0",
+    "height": 465,
+    "max_edge": 512,
+    "preview": "previews/brucehjohnson__MA.png",
+    "sha256": "1cd88a2710f5cfa0cf5289442f74ce28ef9fee9a721b26eb73ef9e1c0321a455",
+    "width": 512
+  },
+  "brucehjohnson/MAPPED/Dd01/Frame69.mandart": {
+    "definition_sha256": "26e262687fa99fcf96ab6b7e0988c7503cb8a7e29eb1a6adecc674ee9f66d960",
+    "engine": "mandart-cli 0.4.0",
+    "height": 288,
+    "max_edge": 512,
+    "preview": "previews/brucehjohnson__MAPPED__Dd01__Frame69.png",
+    "sha256": "1f65256ab918a0ee9cb151291992910b1b45c52b364b809296aea8b6d2c3f26b",
+    "width": 512
+  },
+  "brucehjohnson/MAPPED/Id11/Frame611.mandart": {
+    "definition_sha256": "eba6a1be984327ace28870b729349e8143633268ffbedbac052c819b16ac719e",
+    "engine": "mandart-cli 0.4.0",
+    "height": 288,
+    "max_edge": 512,
+    "preview": "previews/brucehjohnson__MAPPED__Id11__Frame611.png",
+    "sha256": "c960f90b29bf08c5d79d433644fa7f1de9dd35371b7a0c86936acf266514b7a5",
+    "width": 512
+  },
+  "brucehjohnson/MAPPED/Kb02/Frame70.mandart": {
+    "definition_sha256": "a7da0b653b4264a2dd5e817e7a52ae4d9b6840da392a234b9b64b674bedc18f9",
+    "engine": "mandart-cli 0.4.0",
+    "height": 288,
+    "max_edge": 512,
+    "preview": "previews/brucehjohnson__MAPPED__Kb02__Frame70.png",
+    "sha256": "74b92ff50ffd3af2ff84b8b4a426bbf2f4d94bb018b3adc4a3596be7b6795275",
+    "width": 512
+  }
+}
