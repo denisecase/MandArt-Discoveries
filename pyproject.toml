@@ -80,7 +80,7 @@ urls.Repository = "https://github.com/denisecase/MandArt-Discoveries"
 # === 6. PROJECT SCRIPTS ===
 
 scripts.mandart-catalog = "mandart_catalog.cli:main"
-
+scripts.mandart-render-check = "mandart_catalog.render_check:main"
 
 # ============================================================
 # === DEPENDENCY GROUPS ===

@@ -11,6 +11,12 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Added
+
+- Added `mandart-render-check`, which renders every definition with
+  `mandart-cli preview` into a temporary directory and reports files the
+  engine rejects. The catalog test suite covers its reporting with a fake engine.
+
 ### Restored
 
 - Restored historical AAD collection: four definitions and
@@ -176,6 +182,10 @@ npx markdownlint-cli2 --fix
 # regenerate and validate catalogs from current source contents
 uv run mandart-catalog build
 uv run mandart-catalog check
+
+# render every definition with the engine
+cargo install mandart-cli --locked
+uv run mandart-render-check
 ```
 
 ### Task 3. Commit, push, tag

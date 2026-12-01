@@ -73,5 +73,11 @@ if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 uv run mandart-catalog check
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
+# render every definition with the engine
+cargo install mandart-cli --locked
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+uv run mandart-render-check
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
 Write-Host "Validation completed successfully." -ForegroundColor Green
 Write-Host "Review any warnings and generated changes before committing."
