@@ -1,0 +1,88 @@
+{
+  "id": "8212170b-1a55-461d-8ebf-c48ac138f126",
+  "scale": 3607101440,
+  "huesOptimizedForPrinter": [],
+  "yCenter": -2.4542767239848e-9,
+  "imageWidth": 1100,
+  "nImage": 0,
+  "spacingColorFar": 2,
+  "hues": [
+    {
+      "id": "9dab8316-e226-4a7b-97c1-afea424762b2",
+      "num": 1,
+      "r": 24,
+      "g": 46,
+      "b": 37,
+      "color": {
+        "red": 0.0941,
+        "green": 0.1804,
+        "blue": 0.1451
+      }
+    },
+    {
+      "id": "318ee93e-a277-4171-895f-6c5b914ce5a8",
+      "num": 2,
+      "r": 49,
+      "g": 92,
+      "b": 56,
+      "color": {
+        "red": 0.1922,
+        "green": 0.3608,
+        "blue": 0.2196
+      }
+    },
+    {
+      "id": "06d85f87-87a0-4ff3-822e-69e4cde838a9",
+      "num": 3,
+      "r": 120,
+      "g": 152,
+      "b": 74,
+      "color": {
+        "red": 0.4706,
+        "green": 0.5961,
+        "blue": 0.2902
+      }
+    },
+    {
+      "id": "30b3722e-13f3-4904-af00-64167fef2def",
+      "num": 4,
+      "r": 188,
+      "g": 207,
+      "b": 140,
+      "color": {
+        "red": 0.7373,
+        "green": 0.8118,
+        "blue": 0.549
+      }
+    },
+    {
+      "id": "1acc59b1-65c2-427a-9423-e27bb5852cfd",
+      "num": 5,
+      "r": 217,
+      "g": 179,
+      "b": 108,
+      "color": {
+        "red": 0.851,
+        "green": 0.702,
+        "blue": 0.4235
+      }
+    }
+  ],
+  "leftNumber": 1,
+  "theta": 0,
+  "rSqLimit": 400,
+  "iterationsMax": 10000,
+  "yY": 0.25,
+  "dFIterMin": 0,
+  "spacingColorNear": 9,
+  "imageHeight": 1000,
+  "nBlocks": 57,
+  "xCenter": -1.9997740541083513,
+  "huesEstimatedPrintPreview": [],
+  "mandColor": [
+    0,
+    0,
+    0
+  ],
+  "mandPowerReal": 2
+}

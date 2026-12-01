@@ -10290,13 +10290,13 @@
           "denisecase"
         ]
       },
-      "byte_size": 2327,
+      "byte_size": 2328,
       "filename": "Frame28_color_spacing_2026-12-01T02-58-09-013Z.mandart",
       "id": "MandArt-Discoveries:denisecase/Frame28_color_spacing_2026-12-01T02-58-09-013Z.mandart",
       "kind": "definition",
       "media_type": "application/json",
       "path": "denisecase/Frame28_color_spacing_2026-12-01T02-58-09-013Z.mandart",
-      "sha256": "7c349a851a04638fd51595a08fbabc84d56d59d8c5dfc554d4b0abc22bdbe63c",
+      "sha256": "71562db728d8dc01ab5875c3cda5f6d13c6e48fb821630b906d4b3f482adb4d9",
       "url": "../../denisecase/Frame28_color_spacing_2026-12-01T02-58-09-013Z.mandart"
     },
     {
@@ -10379,6 +10379,60 @@
       "path": "denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.png",
       "sha256": "3488796a2ef7d6b3e06795252843ed37ffc940ea029fded7206f9cb0d24ef772",
       "url": "../../denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.png"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "byte_size": 1640,
+      "filename": "Left1_cucumber_spike_2026-12-01T03-13-16-588Z.mandart",
+      "id": "MandArt-Discoveries:denisecase/Left1_cucumber_spike_2026-12-01T03-13-16-588Z.mandart",
+      "kind": "definition",
+      "media_type": "application/json",
+      "path": "denisecase/Left1_cucumber_spike_2026-12-01T03-13-16-588Z.mandart",
+      "sha256": "104397e7990b445af1eebf0606038ed020518088b36ec8eb6168ce2ce29f03a5",
+      "url": "../../denisecase/Left1_cucumber_spike_2026-12-01T03-13-16-588Z.mandart"
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "byte_size": 992263,
+      "filename": "Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png",
+      "id": "MandArt-Discoveries:denisecase/Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png",
+      "kind": "image",
+      "media_type": "image/png",
+      "path": "denisecase/Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png",
+      "sha256": "ccc2192e5d2467727f2810bb94d39d51ae3901faa719c498f7644f9104629e44",
+      "url": "../../denisecase/Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png"
     },
     {
       "annotations": {
@@ -10552,17 +10606,17 @@
     }
   ],
   "counts": {
-    "definitions": 140,
-    "images": 175,
+    "definitions": 141,
+    "images": 176,
     "images_without_definition": 35,
     "jpeg_named_png": 61,
-    "legacy_entries": 140,
+    "legacy_entries": 141,
     "mapped_definitions": 3,
     "mapped_regions": 3,
     "missing_images": 0,
-    "pairs": 140,
-    "unique_definition_contents": 140,
-    "unique_image_contents": 161
+    "pairs": 141,
+    "unique_definition_contents": 141,
+    "unique_image_contents": 162
   },
   "discoveries": [
     {
@@ -71552,7 +71606,7 @@
         ]
       },
       "definition_asset_id": "MandArt-Discoveries:denisecase/Frame28_color_spacing_2026-12-01T02-58-09-013Z.mandart",
-      "definition_sha256": "7c349a851a04638fd51595a08fbabc84d56d59d8c5dfc554d4b0abc22bdbe63c",
+      "definition_sha256": "71562db728d8dc01ab5875c3cda5f6d13c6e48fb821630b906d4b3f482adb4d9",
       "definition_tree": {
         "type": "object",
         "value": {
@@ -72511,6 +72565,405 @@
           "id": "denisecase",
           "name": "Denise M. Case"
         },
+        "forms": [],
+        "organization_labels": [],
+        "source_organization": [
+          "denisecase"
+        ]
+      },
+      "definition_asset_id": "MandArt-Discoveries:denisecase/Left1_cucumber_spike_2026-12-01T03-13-16-588Z.mandart",
+      "definition_sha256": "104397e7990b445af1eebf0606038ed020518088b36ec8eb6168ce2ce29f03a5",
+      "definition_tree": {
+        "type": "object",
+        "value": {
+          "dFIterMin": {
+            "type": "number",
+            "value": "0"
+          },
+          "hues": {
+            "type": "array",
+            "value": [
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "37"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.1451"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.1804"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.0941"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "46"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "9dab8316-e226-4a7b-97c1-afea424762b2"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "1"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "24"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "56"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.2196"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.3608"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.1922"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "92"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "318ee93e-a277-4171-895f-6c5b914ce5a8"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "2"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "49"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "74"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.2902"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.5961"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.4706"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "152"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "06d85f87-87a0-4ff3-822e-69e4cde838a9"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "3"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "120"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "140"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.549"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.8118"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.7373"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "207"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "30b3722e-13f3-4904-af00-64167fef2def"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "4"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "188"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "value": {
+                  "b": {
+                    "type": "number",
+                    "value": "108"
+                  },
+                  "color": {
+                    "type": "object",
+                    "value": {
+                      "blue": {
+                        "type": "number",
+                        "value": "0.4235"
+                      },
+                      "green": {
+                        "type": "number",
+                        "value": "0.702"
+                      },
+                      "red": {
+                        "type": "number",
+                        "value": "0.851"
+                      }
+                    }
+                  },
+                  "g": {
+                    "type": "number",
+                    "value": "179"
+                  },
+                  "id": {
+                    "type": "string",
+                    "value": "1acc59b1-65c2-427a-9423-e27bb5852cfd"
+                  },
+                  "num": {
+                    "type": "number",
+                    "value": "5"
+                  },
+                  "r": {
+                    "type": "number",
+                    "value": "217"
+                  }
+                }
+              }
+            ]
+          },
+          "huesEstimatedPrintPreview": {
+            "type": "array",
+            "value": []
+          },
+          "huesOptimizedForPrinter": {
+            "type": "array",
+            "value": []
+          },
+          "id": {
+            "type": "string",
+            "value": "8212170b-1a55-461d-8ebf-c48ac138f126"
+          },
+          "imageHeight": {
+            "type": "number",
+            "value": "1000"
+          },
+          "imageWidth": {
+            "type": "number",
+            "value": "1100"
+          },
+          "iterationsMax": {
+            "type": "number",
+            "value": "10000"
+          },
+          "leftNumber": {
+            "type": "number",
+            "value": "1"
+          },
+          "mandColor": {
+            "type": "array",
+            "value": [
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              },
+              {
+                "type": "number",
+                "value": "0"
+              }
+            ]
+          },
+          "mandPowerReal": {
+            "type": "number",
+            "value": "2"
+          },
+          "nBlocks": {
+            "type": "number",
+            "value": "57"
+          },
+          "nImage": {
+            "type": "number",
+            "value": "0"
+          },
+          "rSqLimit": {
+            "type": "number",
+            "value": "400"
+          },
+          "scale": {
+            "type": "number",
+            "value": "3607101440"
+          },
+          "spacingColorFar": {
+            "type": "number",
+            "value": "2"
+          },
+          "spacingColorNear": {
+            "type": "number",
+            "value": "9"
+          },
+          "theta": {
+            "type": "number",
+            "value": "0"
+          },
+          "xCenter": {
+            "type": "number",
+            "value": "-1.9997740541083513"
+          },
+          "yCenter": {
+            "type": "number",
+            "value": "-2.4542767239848e-9"
+          },
+          "yY": {
+            "type": "number",
+            "value": "0.25"
+          }
+        }
+      },
+      "definition_url": "../../denisecase/Left1_cucumber_spike_2026-12-01T03-13-16-588Z.mandart",
+      "format_keys": [
+        "dFIterMin",
+        "hues",
+        "huesEstimatedPrintPreview",
+        "huesOptimizedForPrinter",
+        "id",
+        "imageHeight",
+        "imageWidth",
+        "iterationsMax",
+        "leftNumber",
+        "mandColor",
+        "mandPowerReal",
+        "nBlocks",
+        "nImage",
+        "rSqLimit",
+        "scale",
+        "spacingColorFar",
+        "spacingColorNear",
+        "theta",
+        "xCenter",
+        "yCenter",
+        "yY"
+      ],
+      "id": "MandArt-Discoveries:denisecase/Left1_cucumber_spike_2026-12-01T03-13-16-588Z.mandart",
+      "location": {
+        "agrees": null,
+        "assigned_region": null,
+        "assigned_source_label": null,
+        "computed_region": "Ba-01",
+        "exponent": "2",
+        "exponent_basis": "explicit",
+        "hemisphere": "lower",
+        "method": "mandart-map-decimal-v1",
+        "status": "mapped"
+      },
+      "name": "Left1_cucumber_spike_2026-12-01T03-13-16-588Z",
+      "numeric_parameters": {
+        "dFIterMin": "0",
+        "imageHeight": "1000",
+        "imageWidth": "1100",
+        "iterationsMax": "10000",
+        "leftNumber": "1",
+        "mandPowerReal": "2",
+        "nBlocks": "57",
+        "nImage": "0",
+        "rSqLimit": "400",
+        "scale": "3607101440",
+        "spacingColorFar": "2",
+        "spacingColorNear": "9",
+        "theta": "0",
+        "xCenter": "-1.9997740541083513",
+        "yCenter": "-2.4542767239848e-9",
+        "yY": "0.25"
+      },
+      "parse_status": "valid",
+      "thumbnail": {
+        "candidate_ids": [
+          "MandArt-Discoveries:denisecase/Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png"
+        ],
+        "evidence": "config/annotations.toml image_associations: denisecase/Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png",
+        "image_id": "MandArt-Discoveries:denisecase/Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png",
+        "status": "explicit",
+        "url": "../../denisecase/Left1_cucumber_spike_2026-12-01T03-13-39-296Z.png"
+      }
+    },
+    {
+      "annotations": {
+        "assigned_region": null,
+        "assigned_region_evidence": null,
+        "assigned_source_label": null,
+        "collections": [],
+        "contributor": {
+          "basis": "contributor directory; no attribution inferred for working copies",
+          "evidence": "denisecase",
+          "id": "denisecase",
+          "name": "Denise M. Case"
+        },
         "forms": [
           {
             "basis": "human-assigned-configuration",
@@ -73015,8 +73468,8 @@
   "generator_version": "1.0.0",
   "schema_version": "2.0.0",
   "source": {
-    "annotations_sha256": "1f7e2902f1a5767eaaedac7dc6735ebade47b704383e093ebf21304e3d5b2ca2",
-    "asset_manifest_sha256": "f7cd65cb30ac8cacfd8bcee97ad09ef55404cd8c258cf7f9df32f06e46b02ec8",
+    "annotations_sha256": "96d648ced1bb2ab703e9f1b01796570551145b4895dab8400cc43c5b61125d81",
+    "asset_manifest_sha256": "a43eea9e02fccaebc428c2904b490a4c2d680b8011da29f8077ea82411d9013d",
     "map": {
       "method": "mandart-map-decimal-v1",
       "path": "MandArtMap.png",
