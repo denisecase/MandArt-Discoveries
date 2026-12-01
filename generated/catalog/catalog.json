@@ -10182,13 +10182,13 @@
           "denisecase"
         ]
       },
-      "byte_size": 1866,
+      "byte_size": 1867,
       "filename": "Frame70_mods_2026-12-01T02-16-11-467Z.mandart",
       "id": "MandArt-Discoveries:denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.mandart",
       "kind": "definition",
       "media_type": "application/json",
       "path": "denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.mandart",
-      "sha256": "622e76a0c550c3a265531f5861a0b8d4f0f2992b9bef21da5d2e159ec8ec6a09",
+      "sha256": "6517e3ed85a54bef4e4e500e79bfe0a83fab28ad881afcf77330430d894dee45",
       "url": "../../denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.mandart"
     },
     {
@@ -70388,7 +70388,7 @@
         ]
       },
       "definition_asset_id": "MandArt-Discoveries:denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.mandart",
-      "definition_sha256": "622e76a0c550c3a265531f5861a0b8d4f0f2992b9bef21da5d2e159ec8ec6a09",
+      "definition_sha256": "6517e3ed85a54bef4e4e500e79bfe0a83fab28ad881afcf77330430d894dee45",
       "definition_tree": {
         "type": "object",
         "value": {
@@ -71325,7 +71325,7 @@
   "schema_version": "2.0.0",
   "source": {
     "annotations_sha256": "8132862d6c842b860eda9de8e3dcef3c1870c40dcd133b6d6a99b42ae85781b3",
-    "asset_manifest_sha256": "e6e9c56bfdc59d3b26fb96f38d7623d3cd6538b0f53326f2a0b35ea3fe9db307",
+    "asset_manifest_sha256": "0f81abdc660ea7d61f3979eb1a17a8b123d425368758300eddfaa2080da7a123",
     "map": {
       "method": "mandart-map-decimal-v1",
       "path": "MandArtMap.png",
