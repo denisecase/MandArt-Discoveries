@@ -1,16 +1,16 @@
 {
   "counts": {
-    "definitions": 141,
-    "images": 176,
+    "definitions": 142,
+    "images": 177,
     "images_without_definition": 35,
     "jpeg_named_png": 61,
-    "legacy_entries": 141,
+    "legacy_entries": 142,
     "mapped_definitions": 3,
     "mapped_regions": 3,
     "missing_images": 0,
-    "pairs": 141,
-    "unique_definition_contents": 141,
-    "unique_image_contents": 162
+    "pairs": 142,
+    "unique_definition_contents": 142,
+    "unique_image_contents": 163
   },
   "diagnostics": [
     {
