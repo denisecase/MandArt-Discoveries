@@ -1,16 +1,16 @@
 {
   "counts": {
-    "definitions": 136,
-    "images": 166,
-    "images_without_definition": 35,
+    "definitions": 137,
+    "images": 167,
+    "images_without_definition": 36,
     "jpeg_named_png": 61,
-    "legacy_entries": 136,
+    "legacy_entries": 137,
     "mapped_definitions": 3,
     "mapped_regions": 3,
-    "missing_images": 5,
+    "missing_images": 6,
     "pairs": 131,
-    "unique_definition_contents": 136,
-    "unique_image_contents": 152
+    "unique_definition_contents": 137,
+    "unique_image_contents": 153
   },
   "diagnostics": [
     {
@@ -449,6 +449,13 @@
       ]
     },
     {
+      "code": "image-association-invalid-explicit",
+      "detail": "config/annotations.toml image_associations: denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.png",
+      "paths": [
+        "denisecase/Frame70_mods_2026-12-01T02-16-11-467Z.mandart"
+      ]
+    },
+    {
       "code": "image-association-missing",
       "detail": "no exact-stem image",
       "paths": [
@@ -726,6 +733,13 @@
       "detail": "No same-directory exact-stem definition; may be an illustration or resource",
       "paths": [
         "brucehjohnson/Tops/Tops.png"
+      ]
+    },
+    {
+      "code": "image-without-definition",
+      "detail": "No same-directory exact-stem definition; may be an illustration or resource",
+      "paths": [
+        "denisecase/Frame70_mods_2026-12-01T02-17-31-440Z.png"
       ]
     },
     {

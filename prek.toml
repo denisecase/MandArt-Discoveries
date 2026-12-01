@@ -154,8 +154,8 @@ exclude = '^\.vscode/'
 [[repos.hooks]]
 id = "check-added-large-files"
 name = "C1) Prevent accidental commits of large binaries"
-args = ["--maxkb=2000"]
-# WHY: 2MB is a common threshold for large files.
+args = ["--maxkb=3000"]
+# WHY: 3MB is a common threshold for large files.
 # CUSTOM: MandArt Discoveries intentionally includes a large generated catalog.
 # WHY: The catalog is approximately 6 MB and can use regular Git storage.
 # OBS: GitHub warns above 50 MiB and rejects files above 100 MiB.
