@@ -1,0 +1,124 @@
+{
+  "id": "8d99fb7c-f9ff-40ec-b96a-828886462253",
+  "scale": 840000000000000,
+  "huesOptimizedForPrinter": [],
+  "yCenter": 0.6239693235130613,
+  "imageWidth": 1400,
+  "nImage": 0,
+  "spacingColorFar": 6,
+  "hues": [
+    {
+      "id": "84082750-ffcf-4faa-930b-2ab9da2524f8",
+      "num": 1,
+      "r": 22,
+      "g": 45,
+      "b": 80,
+      "color": {
+        "red": 0.0863,
+        "green": 0.1765,
+        "blue": 0.3137
+      }
+    },
+    {
+      "id": "c573634a-3648-4393-a85c-ce32303739e7",
+      "num": 2,
+      "r": 38,
+      "g": 80,
+      "b": 114,
+      "color": {
+        "red": 0.149,
+        "green": 0.3137,
+        "blue": 0.4471
+      }
+    },
+    {
+      "id": "61cbc006-1a30-4dab-9fb1-94bf3a0c3ecd",
+      "num": 3,
+      "r": 60,
+      "g": 118,
+      "b": 147,
+      "color": {
+        "red": 0.2353,
+        "green": 0.4627,
+        "blue": 0.5765
+      }
+    },
+    {
+      "id": "857c65d5-2fdf-475e-97ee-d6bbde26889e",
+      "num": 4,
+      "r": 100,
+      "g": 161,
+      "b": 174,
+      "color": {
+        "red": 0.3922,
+        "green": 0.6314,
+        "blue": 0.6824
+      }
+    },
+    {
+      "id": "43d6d982-1a8d-42f5-ad69-0b9a980ac575",
+      "num": 5,
+      "r": 143,
+      "g": 193,
+      "b": 196,
+      "color": {
+        "red": 0.5608,
+        "green": 0.7569,
+        "blue": 0.7686
+      }
+    },
+    {
+      "id": "74b80827-f245-42dd-ae1a-a6536247c36b",
+      "num": 6,
+      "r": 189,
+      "g": 213,
+      "b": 212,
+      "color": {
+        "red": 0.7412,
+        "green": 0.8353,
+        "blue": 0.8314
+      }
+    },
+    {
+      "id": "c73a9466-582e-49e6-9226-9059afac5218",
+      "num": 7,
+      "r": 213,
+      "g": 215,
+      "b": 201,
+      "color": {
+        "red": 0.8353,
+        "green": 0.8431,
+        "blue": 0.7882
+      }
+    },
+    {
+      "id": "bda39487-d1f3-48f1-af38-6a627eda441a",
+      "num": 8,
+      "r": 229,
+      "g": 212,
+      "b": 181,
+      "color": {
+        "red": 0.898,
+        "green": 0.8314,
+        "blue": 0.7098
+      }
+    }
+  ],
+  "leftNumber": 1,
+  "theta": 35,
+  "rSqLimit": 400,
+  "iterationsMax": 24800,
+  "yY": 0.33,
+  "dFIterMin": 0,
+  "spacingColorNear": 59,
+  "imageHeight": 1000,
+  "nBlocks": 55,
+  "xCenter": -0.3870701221179783,
+  "huesEstimatedPrintPreview": [],
+  "mandColor": [
+    247,
+    8,
+    227
+  ],
+  "mandPowerReal": 2
+}
